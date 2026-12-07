@@ -1,9 +1,783 @@
 [
   {
     "source": "Reuters",
+    "title": "Dollar stands tall as traders turn to the Fed - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
+    "published": "Mon, 07 Dec 2026 06:53:21 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Ukraine's Zelenskiy in Britain for talks with PM, meeting of Crimea Platform - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5",
+    "published": "Mon, 07 Dec 2026 06:29:36 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Taiwan working with US to investigate transshipment of AI servers to China - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+    "published": "Mon, 07 Dec 2026 06:25:47 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "US stocks begin 23-hour trading in new era for Wall Street - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+    "published": "Mon, 07 Dec 2026 06:19:59 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "China touts new era of military capability at air show as US officers look on - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5",
+    "published": "Mon, 07 Dec 2026 06:19:07 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMVZfY29yYzNodGpEYXRVVF85TE52LXRSRURtdmVoVGpmNnotSXFJSzdtX3YweDdrZ0VLUG1mLUNvY1lURW5ZdUc4QzkyU2x5Ri15cVp1Q21ub3BUeGoyZWNxV0dqeHl3VVBtaVlJVEVubGc2QUR0R2IzdXJVc3M?oc=5",
+    "published": "Mon, 07 Dec 2026 06:17:09 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Standard Chartered restores digital banking services in some countries after outage - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+    "published": "Mon, 07 Dec 2026 06:11:09 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+    "published": "Mon, 07 Dec 2026 05:57:09 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "ADNOC's XRG, MidOcean explore joint bid for Australia's Santos, Bloomberg News reports - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXVOTEttSFhpazlCOXVrYkp3SDA4eGMtWl9BcF9GRGloS1VRLVdrUEVfbC1LZzhfeUhCVHNqWDVpb0tvYkRQbEJUUjBWUk03WGE2WWVlU3hUSzRHeng3TnRUMXBtamVKMkhmbHZZNlpEWDJwSnB1OG5QU2NVSUN0eVE3SlRSRDFIUUpNR0tvM3Jtd243REw4YnJidzlTWFh1Y0l1QWJuMWVLdi1OUjc4aEptRTVwYjRhWVVqQ3lwVnlQWk1xRXdQNE9oeU0?oc=5",
+    "published": "Mon, 07 Dec 2026 05:55:15 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Breaking Ukraine’s Will",
+    "url": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+    "published": "Mon, 07 Dec 2026 05:46:06 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZk9ScWxERlQ0UUItenNUY0N4M0t3eDhiZmZxNlZ1ak9lOElsbHBidjJFcm4yeDJBcnhobjUyWEljVnZ2Y3I5ZVBERC00VENqbUVtRGVOS1dqSjNzWDg2bG9rRHIxZXFfTG9DUzdIN0lBdmVyd0NtbE1uOXhfYTF2Wl9DNWwtM2JuUHYzaGNxU292dTJ2UDcxNkFnQTBKNHEwTzUzZzBGV3hCUQ?oc=5",
+    "published": "Mon, 07 Dec 2026 05:45:58 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "India’s Quota for Women in Parliament to Test History of Inequality",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
+    "published": "Mon, 07 Dec 2026 05:44:18 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "Malaysia repatriates more Myanmar nationals as rights groups question process - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVzdKU2R3d2FvYThNclMxZG9UejM4VXFzLUllS29zVEYybmhRcnpfdzVjVld6WVpHRUFNTkZ6aVZ4YV9PQXFad0hKX3loaWFWNTVBc3FBVmVsX3pWaWZCZEZTdWI5M3J3YmJzWXFqUXR3dzlBeEQ2TF9IZk9pd01EZ0QwVVVZT011dk9DQ2R5dVRTV3Z1b1p4NHhDRzJzNVpDNWRLNV9tTW9EdjVPS3UzRVpUa0FURWpQaUdFUGZ4TXFZY0t1emJYdmpLX2RHQQ?oc=5",
+    "published": "Mon, 07 Dec 2026 05:43:16 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Gold falls as firm dollar shifts focus to Fed meeting - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
+    "published": "Mon, 07 Dec 2026 05:33:11 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "EXCLUSIVE: Bain-backed software firm WHI pulls IPO after cyberattack - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5",
+    "published": "Mon, 07 Dec 2026 05:22:19 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+    "published": "Mon, 07 Dec 2026 05:17:17 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5",
+    "published": "Mon, 07 Dec 2026 05:16:33 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Healthcare stocks prove an antidote to tech tremors - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3Jqc1oyemdfMmM3d2FHWGVneUZabUhpOFg3TjhPOVZNU3JQT3lUUlBWQmZ1eUltN2haanpQSFFGaXpXVWkxT0hoSkVJc1ZhNUxJaHlZaGM0cFdhNnpOWkJhM3NBNnF0Rmt4Y3ZSNkhuemlzczhGcUMyUnpVSkMwZkwzb0tQV3EzZHAycjVNaGdrTXhxUWd4Q3JPcWZOYVRlRTF3?oc=5",
+    "published": "Mon, 07 Dec 2026 05:11:57 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Cyberattack shuts LG Energy Solution plants worldwide, other LG firms report intrusions - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+    "published": "Mon, 07 Dec 2026 05:11:13 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+    "published": "Mon, 07 Dec 2026 05:10:39 GMT"
+  },
+  {
+    "source": "Reuters",
     "title": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZElYeEhOYnNJQjdYT29GQS02SjlVWV9FTXd2V0VYbDh3Z0JaSldZVmZMZm9hRlpPeEZ6Zkt0ekdyQTVReFF3bWp4NjJnWGRhQVdsUzNmaXZMSXo5enJ3d1UtNnJKU25ZcGthQ3RsdnFMTDhCQmpudjN3UlFtaS0yX3J5bmhjUVByYnJ4MlZIalIxX2F3c09pbA?oc=5",
-    "published": "Sun, 06 Dec 2026 05:02:13 GMT"
+    "published": "Mon, 07 Dec 2026 05:08:02 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
+    "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+    "published": "Mon, 07 Dec 2026 05:04:36 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "UN raises 2027 aid appeal to $37 billion as Ebola, El Niño fuel needs - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX3VOLW9aNC1zLVkxX3lfRXFCTkpzQlFjNWxoYWQyQ2dCN2pRZDNpSTQySjdlNEI5dGxyeUZkaTJMYUY3T0tlMUFSaXcybHB6UmxtU1E3cmZNLTlwa2lYTVhVYktGUXJTSkFKTUhtLTNqbDMzYWlzQ2xlcVl2U1BwV1BsQ1d0U2tvUGEtb196OVZtQTc1YVl1N0I0YndXZjRTUmxTUzNFSUJmc1lHN3czMnJoTVdRLS1t?oc=5",
+    "published": "Mon, 07 Dec 2026 05:04:09 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
+    "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
+    "published": "Mon, 07 Dec 2026 05:01:16 +0000"
+  },
+  {
+    "source": "New York Times",
+    "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+    "url": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
+    "published": "Mon, 07 Dec 2026 05:01:07 +0000"
+  },
+  {
+    "source": "Follow the Money",
+    "title": "Hedgefondsen zorgen voor schommelingen op de graanmarkt en zetten boeren in de VS onder druk",
+    "url": "https://www.ftm.nl/artikelen/speculeren-op-marktprijzen-graan-brengt-boeren-vs-in-het-nauw",
+    "published": "Mon, 07 Dec 2026 06:00:00 +0100"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Maasvlakte volledig afgesloten vanwege onzichtbare waterstofbrand, grote verkeershinder verwacht",
+    "url": "https://www.volkskrant.nl/binnenland/maasvlakte-volledig-afgesloten-vanwege-onzichtbare-waterstofbrand-grote-verkeershinder-verwacht~bb2d7af60/",
+    "published": "Mon, 07 Dec 2026 04:58:00 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Bitcoin hovers near lowest in almost 3 years, hurt by AI threat to encryption - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1dYQlJkOVNtblhNVUxuT1FaTDU2NVBIaUpKRnFfUUtRbWgzeFZIZGlMMDVKVE5zeTdaS3VoVVdJajVVTzJ1aTJWR0p3V25wbXZteEx1WEFvQy1XQkFlNkJZeDlvdmNDbjNuSXRyRzlGV1YySEF1Yy1IZWNORlZWcXotRzBIbGdJVi1YQWFsS1g0SXhYN1RkcWNaTV9GcEJJMXM1V1FtZUFrSWtLMno3NXRGWQ?oc=5",
+    "published": "Mon, 07 Dec 2026 04:50:03 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Shares slip in Asia, Nvidia reporting deadline looms - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+    "published": "Mon, 07 Dec 2026 04:49:54 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "US farm bill text released, calls for food-aid program renewal - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajVwM25nYjhoZ0NoOTFsWWpfRXpST2lBRlQ0UHkxXzVlcm4zWTEydEFMUGk1Y2dlVGhzUlJQQVZDTXN1NEduUXZtUmNiXzZkaGpEaTR6WXJjREZQbGFGNlFlVTZCaXh2cGgtTnZDdHpZZlJTNHg5VGZzWUtSTjBkelgzNDJzTGZLNTZVR2xrWW9RZ3l6bjZ1bWZQeXFONzR4eWZQV09sNkdJcEw4VmFj?oc=5",
+    "published": "Mon, 07 Dec 2026 04:49:06 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Revenue at China military firms turns the corner after graft crackdown - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoSkJnQ1N6SUU4d3BfS3c4NzItZ09xMWhvNjNiWk41VXRyRHBZVC1IQUQxVUFmMlBKODZ0Vk5rUmJBek1rZXpiU2FEWUE5MkVVRXVyMTNTQkJMYTBJbDdPckwwOWlBLW9TNHlRUHU5QWNYUXB2ZHQ3RTNCZG5RVE12dk41OVJiSHBYdnJoNUh5Mm9JcXdyc0FaUG1GTTV3VDNhRHBDX3psYnB0b21CNmdIOA?oc=5",
+    "published": "Mon, 07 Dec 2026 04:38:31 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Indian shares inch higher, driven by IT amid Asia slide - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODROUGJWeHRmaGE4WHI0R01kUzA3NzlrVFpMYmk0YWdIS1dCVDJJaWt0RWt4MFcxb3hhaWhLcHpzZVo4RmlWaGh4eWZOMjJ3dHdyRlNlSEpDVDFpM0NYZ2lWc2VrQU5wNGFnV3lTb1NVZkxudTAzWEo5Wk9sM3dBTE5neWs4NU9XYlB0SzcyVUZIR2lLUjJITUM5dTAyWVdCc3NsSkhWUmhmd0ppR1RR?oc=5",
+    "published": "Mon, 07 Dec 2026 04:25:03 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Chatbots geven je gelijk, maar de rechter niet – en dat is een risico voor de rechtsstaat",
+    "url": "https://www.volkskrant.nl/columns-opinie/opinie-chatbots-geven-je-gelijk-maar-de-rechter-niet-en-dat-is-een-risico-voor-de-rechtsstaat~bffd42ca/",
+    "published": "Mon, 07 Dec 2026 04:00:36 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Wapenfabrikanten doen wereldwijd goede zaken door toegenomen oorlogsdreiging",
+    "url": "https://www.volkskrant.nl/economie/wapenfabrikanten-doen-wereldwijd-goede-zaken-door-toegenomen-oorlogsdreiging~bf862870/",
+    "published": "Mon, 07 Dec 2026 04:00:35 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Erdogans droom van een vrome generatie loopt vast: nog maar 8 procent kiest islamitisch onderwijs",
+    "url": "https://www.volkskrant.nl/buitenland/erdogans-droom-van-een-vrome-generatie-loopt-vast-nog-maar-8-procent-kiest-islamitisch-onderwijs~b74730f4/",
+    "published": "Mon, 07 Dec 2026 04:00:33 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Omringd door conservatieve denkers mikt Mona Keijzer op de verweesde radicaal-rechtse kiezer",
+    "url": "https://www.volkskrant.nl/politiek/omringd-door-conservatieve-denkers-mikt-mona-keijzer-op-de-verweesde-radicaal-rechtse-kiezer~b4e5a9df/",
+    "published": "Mon, 07 Dec 2026 04:00:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "‘Ik wilde een groot gezin met acht kinderen. Ik heb erg mijn best gedaan, maar het is niet gelukt’",
+    "url": "https://www.volkskrant.nl/binnenland/ton-thuis-smit-100-ik-wilde-een-groot-gezin-met-acht-kinderen-ik-heb-erg-mijn-best-gedaan-maar-het-is-niet-gelukt~b33cf61d/",
+    "published": "Mon, 07 Dec 2026 04:00:00 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+    "published": "Mon, 07 Dec 2026 03:43:30 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "US lawmakers question Lutnick's oversight amid Nvidia scandal - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk50UVlkMmtXZTNDRG00Q1ZDbXIySVlVa25xS0pibldsZEVXaFV5bnFnOEMxMEY2MC1qcWRtWElrZVdPZUdsVW0tc09GM1RiT0o3dGwwdGlzZ05jV2s4SlREbXVkZC1QM21jczZVNW1oQ0JEbzc2OWhrSURqRS1ZbFNQdnVuSDZxNVZBejJ3aF9IMlp6cVRVVGZaZmdzdzdmR1NDZW1yTERVODRUUGFiZV90QQ?oc=5",
+    "published": "Mon, 07 Dec 2026 03:39:52 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Oyo parent PRISM seeks $2.5 billion valuation in India IPO - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTM5Q0hLbWhOLTk2MXNtVld6QmRDeGF5ODRCWkxtVi12TEE0aXdMUGF4bFFOTGRNR0xUTEpzaHhpbHFJVzI5OTJNdEhuRmExdFo2bDdfRlJsYWtHbGItQktvcmR5eHFONE1xMUVlRExzRjJfRlI1TFVJZnFFZUpZRlBTaFlhajVNQlB2TnNLdGFLWDFiOWhnS2hGRkdob0Q0V2ZJUEVRRzJqMTJzc3VkUVNIdlpfQ3RRWHk5TUZUbDNpTnc?oc=5",
+    "published": "Mon, 07 Dec 2026 03:10:37 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Ukraine's Zelenskiy urges US to change tactics on Russia - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTZqcjBiWVZSazd0TVBLaHcyR3pSZEViekJDd2lCdWF0VXFmUmxCTUlsQTZaeVFta09FRGs4SGZ3SzRLSE5uZ2NlSTQtNWJ2djg4b0J5ZldDWl83YVphX25CdnJ6N0dSUWh2dFhtd281bVQ2YW13YVNtTkVqN0ZER2dvUWJqNWs2UjBudWpWV19LMXJxbUw0S0VzMEszWWM4MkNMTGo3Z3NLdlhjeUdHcDVR?oc=5",
+    "published": "Mon, 07 Dec 2026 02:59:15 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+    "published": "Mon, 07 Dec 2026 02:47:48 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
+    "published": "Mon, 07 Dec 2026 02:28:09 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Search for missing MH370 plane resumes, families say - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3lVbHBFTERjZTdaTWd2SUpTZ3BKcHVjbFVadmNkX083anhTUW5tci0zWHdZb1AxRUhGZjVmV3FXRklwNFRSVWU4aTZPZDZWOVlUSUxRTno5dnRwcC1Ma2lzbi1maDJGc3FIQUpXUk1Vd2x4dzFfMHA2amRSZTB3V0NIVFRpYWo1ZG10Qjc2aGp2NDR5TUVjemtiVQ?oc=5",
+    "published": "Mon, 07 Dec 2026 02:21:04 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
+    "published": "Mon, 07 Dec 2026 02:18:54 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "FBI investigating Alice Huang for foreign agent violations, CBS News reports - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmV5d2F4N3hOT2ZVYXdjZU94ZmpDY2piTFZwcnlfcHNSanNpZkEteldYMmI0OTZiWm80RlJOVTJYaS0xSlVVSnV5aHM4eUY0YzM0SEZVOHlnSXpQek1QdV9wX19WMkJmRnRRX1RFSXBnVzlhYi02bFY0NGtmZkZxRkZ0QjlTa0xWUWtrXzVkREJhdTJBekZpVFFscVZzMzRSX01aeHU5aEtpaVRfMVdkUXNCdzNzRm8?oc=5",
+    "published": "Mon, 07 Dec 2026 02:11:44 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Australia's Woolworths says customer data sample published online after cyber attack - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
+    "published": "Mon, 07 Dec 2026 01:47:43 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+    "url": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+    "published": "Mon, 07 Dec 2026 01:44:22 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+    "published": "Mon, 07 Dec 2026 01:29:51 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+    "published": "Mon, 07 Dec 2026 01:28:11 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "India supertanker among vessels attacked off UAE over the weekend - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONjdlTHo4X3JFLU5yN1VpaHUzNjJhWWxGbmhWTDZBeXVtUE5kWXNnSkVXeFFGcC1mMS1YLUFXa2EzdnFSMThQN2l5ZzFkOUtYWE9sOHFudmF6VjJsY1JXa3REMDFWb2NERjZuNmVkY3hieGxaN2xmWEdSclFLekxhekxWT3JJVElVNFg2dDRHSHlvSHB2ck84cEVDaEdSa2FpUTloU3gwNW8tNF80cVE?oc=5",
+    "published": "Mon, 07 Dec 2026 00:18:24 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHpmTnI1ZUl3SmVJRFZtSjlKWHVjd0t6M2JLRFlWVUNxTGVGb1VJVDhoMGxRZ0I4VGhPWmFRV3NPYmJZMkVWSzV4RjB3dkhpbGd6Nk96N25vNjVJdlQ2WDc5QV9IWmJLakE0X3ZLMWx2MktteEpWS3JVdXlBamN0S2lPQ0lUNnNTcTdOUUhaRE1TbU5fTGt2bWx4Q2xIZmY0aDhCeEdOOEV3N3FvWmo0cUtQTVEyaUU?oc=5",
+    "published": "Mon, 07 Dec 2026 00:09:20 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Nieuwe Oekraïense legerchef: aantal dode en vermiste soldaten met kwart gedaald sinds zijn aantreden",
+    "url": "https://www.volkskrant.nl/buitenland/nieuwe-oekraiense-legerchef-aantal-dode-en-vermiste-soldaten-met-kwart-gedaald-sinds-zijn-aantreden~b1338fef6/",
+    "published": "Sun, 06 Dec 2026 23:50:00 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+    "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+    "published": "Sun, 06 Dec 2026 23:34:57 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "Ukraine cut troop losses by a quarter while holding back Russia, commander says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWDFWS0padlFuMjlCVGJUQS0xRHpQcUNNbU5PRldQME95NHZzQ0FGcmkzR21RdklhcmduVlJIZVhRQXM1cm9zR1VWV0ZQYlNtbXljSU1jajgyclQxeEI0SzV1TWlTOXZrczFYUkJ5R0NOWkg5UUdLblpVU254U3pWNDVwN0ZxWjc1Y0NyeW9wNy1MY1hWZDRZUXJCWThjRWp2N0lVWXVlZ1AyREViSjM2YTMzQlBnZG9LN0g4cWRydG52S3R2dEZoaDM3ZU9lRWtlZnlkcFpn?oc=5",
+    "published": "Sun, 06 Dec 2026 23:10:10 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Gambia's Barrow holds off six challengers to win third term as president - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUMyOHBLaFFZZTZwbUFNTVFVc3lRd284RV8yVDVONEZjRFk5YzN1MmlwYXlZZG52THMySnV4dENBcGZsbXlaODdpWC1HVXk1d3dhck5VLVo2TS1tRmVFaGhFbGMtbWVaTEJwYnBEVnZDMHQzU2pKUDRIdWhMQVRPdnVhMkVLLW5kV0NWdG5TTEFTRktydHlCVl9LeldDbWpaRFhVcGprTlg1Z2VVXzBmY2ViOTk?oc=5",
+    "published": "Sun, 06 Dec 2026 23:10:09 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+    "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+    "published": "Sun, 06 Dec 2026 23:09:18 +0000"
+  },
+  {
+    "source": "New York Times",
+    "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+    "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+    "published": "Sun, 06 Dec 2026 23:01:32 +0000"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Opnieuw twee opvarenden vermeende drugboot gedood bij aanval VS in Caribisch gebied",
+    "url": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
+    "published": "Sun, 06 Dec 2026 22:35:00 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Eisenkot still has work to do before he can become prime minister.",
+    "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+    "published": "Sun, 06 Dec 2026 21:53:22 +0000"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Amerikaanse F-16 neergehaald door eigen vliegtuig, meldt leger VS",
+    "url": "https://www.volkskrant.nl/buitenland/amerikaanse-f-16-neergehaald-door-eigen-vliegtuig-meldt-leger-vs~bf49a3cc/",
+    "published": "Sun, 06 Dec 2026 21:37:00 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+    "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+    "published": "Sun, 06 Dec 2026 21:15:58 +0000"
+  },
+  {
+    "source": "New York Times",
+    "title": "Here’s the latest.",
+    "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
+    "published": "Sun, 06 Dec 2026 21:06:36 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "Arsenal salvage draw at Tottenham, Sunderland beat Newcastle - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUZXVVJhQlR3MzB6cEQyRXVVcklfU0xpY2U4enZhaUU4UFpYbTljMlRtX1d0Slk4RTc2LTZwLU85aGtEZUlobU5taW5DTGpvX2ZoN0hEUVh5LXVsNmU4S0lHdU92cVFOYi1xRjJabFFpcU1oTmUxeVI3T18tM3R3U2swU1VGd1VHbXN3eGEzRGM2MXQzTXN4RnZVYzVvUTh4YmZ1TGhRdGk?oc=5",
+    "published": "Sun, 06 Dec 2026 20:14:05 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Eisenkot krijgt minderheidsregering rond: einde in zicht voor Netanyahu",
+    "url": "https://www.volkskrant.nl/buitenland/eisenkot-krijgt-minderheidsregering-rond-einde-in-zicht-voor-netanyahu~b6e2519d/",
+    "published": "Sun, 06 Dec 2026 20:12:00 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc095NnlLdjFMSUJUN09ULVdlWTZkUUFpQVYyMW1VYXpONVNVNmV4TjY5UllTVUxrOGoxSi1GWHRONy1TTnNQcVh1cTNQbG5ULTlaTEcyUzRCNmc3UWxoaWVjNmxSelQta3RXeDhDU29tNmVDYlhhWXlYRWtmcHV5am4tR1lxZThDUmdlREtqQllzVGpoMXg3OWJLZU54bTNJYzh4aXJ1aTJkWVdTdjZzR0JUTmEtSnY0Rzl2LTEyZTFzZVNoQ2F4MA?oc=5",
+    "published": "Sun, 06 Dec 2026 20:03:07 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Complotmiljonairs zijn een nog altijd onderschat element in het radicaal-rechtse ecosysteem",
+    "url": "https://www.volkskrant.nl/columns-van-de-dag/complotmiljonairs-zijn-een-nog-altijd-onderschat-element-in-het-radicaal-rechtse-ecosysteem~b11f5181/",
+    "published": "Sun, 06 Dec 2026 19:56:11 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Here are 5 things to know about Gadi Eisenkot.",
+    "url": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+    "published": "Sun, 06 Dec 2026 19:55:10 +0000"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Noord-Londense derby tussen Spurs en Arsenal eindigt in 1-1 – met een wondergoal van Kudus",
+    "url": "https://www.volkskrant.nl/sport/noord-londense-derby-tussen-spurs-en-arsenal-eindigt-in-1-1-met-een-wondergoal-van-kudus~bfb1f642/",
+    "published": "Sun, 06 Dec 2026 19:54:41 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Free-market Lisnard gains in French presidential race, Le Pen still ahead, poll shows - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbndUTGRKQVpCejFPMWNnYjdGc2s1VlZ3NmpfcmZCNXZpakFjMjhWdE14RE9OU2RwOC0tanpvWnBKN1drR25IeENTV3QyTG5LY3Rmd3QwTHQ3WUgycllCNDBJUThPYmFIUkQ2Yk5VMkxFN09GaEdrZXg1aXY3NmRaSnBSdTNGSUlSeDdsNVA4TUNhZXJUTzZ2UEx5d1BhNlJuR1BNTV9GNHE0VEdSLUFwcG5VRTFmYkpNU2h5aUl6WQ?oc=5",
+    "published": "Sun, 06 Dec 2026 19:33:43 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
+    "published": "Sun, 06 Dec 2026 19:23:02 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "US-registered government plane leaves Moscow after brief stop, flight data show - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
+    "published": "Sun, 06 Dec 2026 19:17:22 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+    "published": "Sun, 06 Dec 2026 19:12:09 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Pudding",
+    "url": "https://www.volkskrant.nl/columns-van-de-dag/pudding~b3307122/",
+    "published": "Sun, 06 Dec 2026 19:00:07 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Mannen kunnen leren van kordate voetbalvrouwen",
+    "url": "https://www.volkskrant.nl/sport/mannen-kunnen-leren-van-kordate-voetbalvrouwen~b534e878/",
+    "published": "Sun, 06 Dec 2026 19:00:02 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "De nieuwe rechtse ‘vriendinnen’ Meloni en Le Pen kunnen elkaar opeens goed gebruiken",
+    "url": "https://www.volkskrant.nl/buitenland/de-nieuwe-rechtse-vriendinnen-meloni-en-le-pen-kunnen-elkaar-opeens-goed-gebruiken~b2bd6438/",
+    "published": "Sun, 06 Dec 2026 19:00:00 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Thousands flood Mexico streets in protest over election rules - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNrZFEtSk1hZC1ISHZNZ0xvNUwyeHZ5eGdRQktoR1Fxby1pMnJWMG5NcEh2ckEwVTJXZHIyT21sMXZHWjZXaS13aGY5bTVkODF4ekk1eDJ3amZwdlYyc3NCdGNxRXllMEtmb0w1THpPazh5YVpXaWFHbDJWT0xOeHdGdDlfb1A1NGdUVnMzVWl5ZHh4TzZDVkpqMjJ6WHpneWc3NkJlbFNYY2dFY0E?oc=5",
+    "published": "Sun, 06 Dec 2026 18:53:58 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Verstappen passes Piastri on penultimate lap to seal Abu Dhabi thriller - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelc1ZEg1LUtyTU5oWkhTVkZmaEVMcnVFSkNOa3l1UnE0cnRNSEhRRVJNY213SW1lelh0MlA5LTNPMlpmc2d0YlJHdjB1VFQtc2ptS19BT0R0V29TbGtIZEF1dnhXc3V2RFdmUVhFT0xkRlNmOWxfT3BKcUNfUThHOHBQRFNmZldHUHR2MUViMjFDNUs1SlV4UGFSMjV6djZ3Sm50Wnp3NG1JS0E?oc=5",
+    "published": "Sun, 06 Dec 2026 18:26:02 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Authentic Brands lines up banks for New York IPO, Sky News reports - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUhfblpfZF8tSVVaYjBlNzgtNndKN3ctakNGRTJ6VkxmUGFHMW1XMGMzTDZ6TzRScFlNV2hsd1M5UXhzMVBjODg2Umc0NUN4U0RidUFONEI0WWZtMW0xNFlDTXJ4VnpKek0wVlBTMDl6dVg4RkFOV1RxV0NrejlhdWVqa2dPa2F5ZHo0WEJURmFfSktPTFNwNlFIci1lTTJNWDJ0V29uQVVFZTFTeE5VWTdXcWtXUlpq?oc=5",
+    "published": "Sun, 06 Dec 2026 18:14:55 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Meloni and Le Pen meet to mend ties as Europe's right seeks gains - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW1XMVAzbVB3UHNLeE53cTF0WlRCWXExb1VHMWdWb3hQYlZqRFdkTE1ZSnZTN0VJcVVlSzlHV1dDS3BNNVNxWXRtNndmVGJjOFg1SlZDQWhIbnNpTzhYYmRRSnNpTTFNYm51cVRpUTdDU2ZiYl94WEN3cW5NLUNKU1BvU0NxWHZ5OThWVDJQVkpYbkJiTXBMSnlDZ3huM0JtSXRibXJJQnE?oc=5",
+    "published": "Sun, 06 Dec 2026 18:08:25 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Winnend Ajax draait rond de planeet Tolu",
+    "url": "https://www.volkskrant.nl/sport/winnend-ajax-draait-rond-de-planeet-tolu~b292686a/",
+    "published": "Sun, 06 Dec 2026 17:54:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Iraanse vrouwen kunnen voortaan motorrijbewijs halen",
+    "url": "https://www.volkskrant.nl/buitenland/iraanse-vrouwen-kunnen-voortaan-motorrijbewijs-halen~b4e74d82/",
+    "published": "Sun, 06 Dec 2026 16:59:35 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+    "published": "Sun, 06 Dec 2026 16:51:43 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+    "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+    "published": "Sun, 06 Dec 2026 16:46:40 +0000"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Opnieuw schaatst Angel Daleman naar het podium. Waar komt haar enorme progressie vandaan?",
+    "url": "https://www.volkskrant.nl/sport/opnieuw-schaatst-angel-daleman-naar-het-podium-waar-komt-haar-enorme-progressie-vandaan~beccf797/",
+    "published": "Sun, 06 Dec 2026 16:39:40 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Zestien doden bij bloedige gijzeling bij Pakistaanse goudmijn door separatisten",
+    "url": "https://www.volkskrant.nl/buitenland/zestien-doden-bij-bloedige-gijzeling-bij-pakistaanse-goudmijn-door-separatisten~b086af7e1/",
+    "published": "Sun, 06 Dec 2026 16:31:31 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Vuurwerk, strijd en euforie in Friese derby die door Heerenveen wordt gewonnen: 2-1",
+    "url": "https://www.volkskrant.nl/sport/vuurwerk-strijd-en-euforie-in-friese-derby-die-door-heerenveen-wordt-gewonnen-2-1~b01c2ff2/",
+    "published": "Sun, 06 Dec 2026 16:14:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "‘Ruim zelf je afval op’ geldt ook in de trein",
+    "url": "https://www.volkskrant.nl/columns-opinie/ruim-zelf-je-afval-op-geldt-ook-in-de-trein~b8aeeb68/",
+    "published": "Sun, 06 Dec 2026 16:00:06 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Max Verstappen wint na inhaalrace in slotfase GP van Abu Dhabi",
+    "url": "https://www.volkskrant.nl/sport/max-verstappen-wint-na-inhaalrace-in-slotfase-gp-van-abu-dhabi~b6bef8a5/",
+    "published": "Sun, 06 Dec 2026 15:56:00 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Douglass smashes third 50m freestyle world record, U.S. caps dominant worlds - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdjltMUViY1ZaazZFb0JITEpsTndhMXA3c29mSTZzZ1pqc0dtWG1sZS1ldkNoQTlBNXBubElZRHpMOUl4clVkRU5fVkNwTUVQdGxfREREQi1QRHZ3VUVYUlhOMkg0X1J1cjZ0TzlPVF9zWlFzZGlOTlFLUkNocnU3ZDBrNU9QX0RxZkhjNkc5MjIwV0Y5NlNTbjVyNUlnY01kZm5jNUxOcGJlV3lySFpnaXB6Vmx2cmM?oc=5",
+    "published": "Sun, 06 Dec 2026 15:45:35 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "PODCAST: Witnessing the Fort Hood execution, Schumer and Oman's smugglers coves - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb1h4NTNUODhCYkZENDNYQ0RvRElmQWpSVWpVWUVVRzdMREptRVNYNVVYS1ZFcld0amJkN1dVS2ZFX2p5dWJpLVB5UWpRZDJ3VnFuVnRSYlBNdTJreTFxVkNiclByTTM5TThkdFk5eGZDaXJ2elBPLXE2U3pyMGZqTV9qTHE5ZExJQWpzRTJqbnZKaHh6WlJqRy0yejdmb3FvbFg4MXZLRTM?oc=5",
+    "published": "Sun, 06 Dec 2026 15:26:48 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Majority of Brazil's top court backs law that could reduce ex-president Bolsonaro's prison term - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQckJLVFZVVERha3dYSWVwRVNHWWxqbEUxbDVGZWtzb1ZTcUVaV2MtYjhjTmFyVnNxSVB5STc2RVZOMXRwZHVCS1FCaXdLMHhhWUFIX0twZFpZcVpGOEJLQld3ZEowSkkzQkR2Q2x6N3lEM1Fva25oOTdPVktwTVowX0NCVngtc3AyUU43UGM1ZzMtVGY5djRUX20yazhLbFVNR1VCWnVrTlEyX3hzc2FhaDl1UEtaQkJNMmd6ektUUDFkWEJERkZVcw?oc=5",
+    "published": "Sun, 06 Dec 2026 15:21:43 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+    "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+    "published": "Sun, 06 Dec 2026 15:05:08 +0000"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "De zorg moet meer aandacht hebben voor eenzaamheid",
+    "url": "https://www.volkskrant.nl/columns-opinie/opinie-de-zorg-moet-meer-aandacht-hebben-voor-eenzaamheid~b55d894d/",
+    "published": "Sun, 06 Dec 2026 15:00:23 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Blanche says US is investigating Nvidia 'because of who they are' - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
+    "published": "Sun, 06 Dec 2026 14:48:32 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWV6UEUxUy1hOU9YazFvcTFBeTNCcGNDVjhrQTlSb1czbE8wM3I5SldlQzV5OHBaODZfWWdxZzhBSHZMLTFSTHh1RGtRdmdmY1JuTHRwXzg1QTBhVFJTTkxCam9sT19DQl9sQjJseGdCdExyUktpeGVnM0txVTZmc1pXYl92OGRvMFZZdXVUdw?oc=5",
+    "published": "Sun, 06 Dec 2026 14:30:40 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Het lichaam kan de vouwfiets afstoten, maar de geest is de baas",
+    "url": "https://www.volkskrant.nl/columns-van-de-dag/het-lichaam-kan-de-vouwfiets-afstoten-maar-de-geest-is-de-baas~b74c7def/",
+    "published": "Sun, 06 Dec 2026 14:16:37 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Excelsior virus outbreak forces postponement of Eredivisie match - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTdaV183LWpheDdPT3E0ZnF4ek5LZTJ2WENiTHVoNFM1eVRNMWNfQUtOZDJaWEQwd0poaTcySmlKOXBLLXBNSnlxcXd0cmlBTllZOXNjejBESzl0V1ZtVXRSMzdBYXp0cEhYSkV2RThidmRPZDJoaU5aXy16NHB2bllxajE1Y3pVaDBuNzJkVHkySFcyU0FDV1NNMlJwUVlsTFJWblJMa3JhbklUeml0UHU1SDRlbzVKTk44Z3RIUU15T1Zvbk55ajhZSGhWZw?oc=5",
+    "published": "Sun, 06 Dec 2026 14:02:28 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Bitcoin maakt duikvlucht na alarm: is de cryptomunt in gevaar door AI?",
+    "url": "https://www.volkskrant.nl/buitenland/bitcoin-maakt-duikvlucht-na-alarm-is-de-cryptomunt-in-gevaar-door-ai~b11c1b57/",
+    "published": "Sun, 06 Dec 2026 13:52:39 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Saudi-Houthi hostilities weigh on most Gulf markets - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXpEd2hwQ1BXenNYTm54V0VtTGEyRl9tTU5kN1RJdUJIM09vYlYtZlY4Z1pQNHNUZnR5ZlhqcXpVdl9KQW9mVHRVYUdUVUlLWU1jVmtSNmN6dXZsV2ZLOHFjd1dQVE1xVEQ0aDJTZnBPVEw2aEpGU3cwRWNpc1hwdWRiQzFsU3VvOE5yUkh6UWx0NVhQQ1FWSUJBbFk3WXJ1T0tGdw?oc=5",
+    "published": "Sun, 06 Dec 2026 13:19:44 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "De Russen zijn terug op het zwemtoneel, met volkslied en al",
+    "url": "https://www.volkskrant.nl/sport/de-russen-zijn-terug-op-het-zwemtoneel-met-volkslied-en-al~b0e901c9/",
+    "published": "Sun, 06 Dec 2026 13:06:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "‘Geen ebola’, stelde de fotograaf de collega’s gerust. ‘Ik heb tyfus’",
+    "url": "https://www.volkskrant.nl/columns-opinie/geen-ebola-stelde-de-fotograaf-de-collega-s-gerust-ik-heb-tyfus~b73e4c32/",
+    "published": "Sun, 06 Dec 2026 13:00:06 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Death toll from attacks in central Nigeria rises to 80, local official says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbU1Id3JPWC1uYkZIcE4yUjNCMkswN1BUUXRSX1VRckE1cUNmM25mSVM3c3MtOEkzWVR2S2tYbFBrejNpb3lEQlhNRFB4R3ZqOGkzTjVsT2NVRGFMN3hzSUNvc1M0ZUFWT2wwVkpuRS1Ka2I0Q1YxVl9scTRvS1BzT3JTelh2eUNJOEZROG1ocDdfMFFFZE5Ral9GODNyakFldi0yNmlMTWZqUG5pUE5vRDVwUnhLU0piRW5mby02QlhQQQ?oc=5",
+    "published": "Sun, 06 Dec 2026 12:40:23 GMT"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "Chuck Schumer’s Exit Strategy",
+    "url": "https://www.newyorker.com/news/the-political-scene/chuck-schumers-exit-strategy",
+    "published": "Sun, 06 Dec 2026 12:32:39 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "Spanish police seize 98 smuggled elephant ivory figurines - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmdMQ3NHT3ZzZlNDYjU2cHpvdmh2dXZNZUNqbklza21xQ0RtMU9qNG1rNnE4aHNpeEN5Rl9aYTVVX0swN1BXOGxZTFhjdVB3cWlQX0ZLdTdhZHhCOE5iS2N4dlhiZ2RFSE9qYmpQMm1pX2VJczZ1NS1hVFVIck9IODhLbFIybjctVm1XWXlxam1URG40Vl9XTTVNWlBzd2Ni?oc=5",
+    "published": "Sun, 06 Dec 2026 12:12:24 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "South Africa's Transnet declares force majeure after cybersecurity incident - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
+    "published": "Sun, 06 Dec 2026 12:09:03 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUI0bGs1czhVRjRNMm5fRXBKczFjV1QzN05ENC1XTkRIM1g2NktHZk1GRDdFbDYtaVEyZkFRSWUzQ0tlU1cxbUhIZ05Md3AtMXJZbzFtQnIyOE5qZWF3OGMyRGtWYU5WRk1FYlZzRFhxYUk2VkFtaXY0aWtKQ1dXbkt4RjFWTEcxOUg5NnBlVk5iYWxzSUFnNnR3NExFZDc5aHlxOS0xX3Rha0ZIU3lSTTFRbHkybU9nTEZLb0tjcXFsZk5tYkE?oc=5",
+    "published": "Sun, 06 Dec 2026 11:57:37 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNnZ2M1BzZlZSOEs4ZmpTQTZvQmxKZXA1NzdFbS1mTUVEclJfcXpqQjBoRnFCcnY0RG5sT2wwdENCQkRCNnRyX214eVk5a0pIOUtDZ1phem9yb3lqTnY0Qi1nMy1sMklGWlB1WWg0YWJHZ0xNaFAwdlpFLUYyQ0k0dlhwVThFNzJnQ3lOam42dlR6Yl90QXhUejRWczhIc3pMR05OMjZJdlJIcG42d01acQ?oc=5",
+    "published": "Sun, 06 Dec 2026 11:55:43 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "WHO's Tedros says two workers killed carrying Congo relief supplies - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSlpzVWdPX1BRQms5VnVDdGVEbUU0U3JfSUhSR2VrdkxIdVoxZWw3eWFjREwtcldsOUp4azZrMFFKd0t3WVJCYTNJaS04TllHVm9kWUptZkRvaDREVHVxOWNRcDFfMjFtV0Fka1U3YXI3cEJfQVQ5NzFHN29XSnQ0Qm9BUlFYdFhka0pEMi1tQ1oxOERXeUExUXVFQUxKelp5cGMwdDFlYnp3UW9vZlhpNEltdmI5RXpOVmpBbHM2VEhXUzQ?oc=5",
+    "published": "Sun, 06 Dec 2026 11:52:26 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "In Baarle-Hertog lijkt niemand bang voor vuurwerkcontroles – ‘Haha, geloven ze het zelf?’",
+    "url": "https://www.volkskrant.nl/binnenland/in-baarle-hertog-lijkt-niemand-bang-voor-vuurwerkcontroles-haha-geloven-ze-het-zelf~b0a50dfe/",
+    "published": "Sun, 06 Dec 2026 11:27:00 GMT"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "Helen, Help Me: Who Owns a Recipe?",
+    "url": "https://www.newyorker.com/culture/the-food-scene/helen-help-me-who-owns-a-recipe",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "“Brood XIX,” by Ansel Elkins",
+    "url": "https://www.newyorker.com/magazine/2026/12/14/brood-xix-ansel-elkins-poem",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "“The Tourist,” by Hala Alyan",
+    "url": "https://www.newyorker.com/magazine/2026/12/14/the-tourist-fiction-hala-alyan",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "Transplanting “Mrs. Dalloway” to Nigeria",
+    "url": "https://www.newyorker.com/magazine/2026/12/14/transplanting-mrs-dalloway-to-nigeria",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "Play Catalogues: Sunday, December 6, 2026",
+    "url": "https://www.newyorker.com/puzzles-and-games-dept/catalogues/2026/12/06",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "Play Laugh Lines: Sunday, December 6, 2026",
+    "url": "https://www.newyorker.com/puzzles-and-games-dept/laugh-lines/2026/12/06",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "Play Shuffalo: Sunday, December 6, 2026",
+    "url": "https://www.newyorker.com/puzzles-and-games-dept/shuffalo/2026/12/06",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "“Divided by One,” by Forrest Gander",
+    "url": "https://www.newyorker.com/magazine/2026/12/14/divided-by-one-forrest-gander-poem",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "The New Yorker",
+    "title": "Hala Alyan on the Contrast Between Escapist Luxury and Brutal Reality",
+    "url": "https://www.newyorker.com/books/this-week-in-fiction/hala-alyan-12-14-26",
+    "published": "Sun, 06 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "Syria's Aleppo to draw up to 500 MW of electricity from Turkish grid - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlRuc2RpYmNvYml0enR6b3dQNjhqZ1dNZmdDQk1GNC1RSGFJUTQwMjA3bVg2RzJUX3R4VWZESTNXRXlNbFZhZDNrd1lTM2Ezd0xzRElNZlFtSUR1Y0dpakNNVlMxUW5XRXhSdG5vNjhDNzJhOU43Wl85T0M3VlJtNE5ZN2wzczRBdEdJc2l1aUVJRFJIZ25Mc1BNd0FDdUtGMmNzMWlGc3E?oc=5",
+    "published": "Sun, 06 Dec 2026 10:53:25 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "De ledeneis voor partijen haalt veel overhoop en D66 en Pro verwachten daar te veel van",
+    "url": "https://www.volkskrant.nl/columns-opinie/de-ledeneis-voor-partijen-haalt-veel-overhoop-en-d66-en-pro-verwachten-daar-te-veel-van~bcdd4024/",
+    "published": "Sun, 06 Dec 2026 10:13:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Influencers vertellen op SGP-congres hoe abortus vrouwen ongewild tot ‘kattenvrouwtjes’ maakt",
+    "url": "https://www.volkskrant.nl/politiek/influencers-vertellen-op-sgp-congres-hoe-abortus-vrouwen-ongewild-tot-kattenvrouwtjes-maakt~b363b6f8/",
+    "published": "Sun, 06 Dec 2026 10:06:00 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Ukrainian drones strike factory in Russia's Tver region - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWljd2E1QzB2b3ljSTdfZGlXUkczd3RzTmQ3Qm12ak5zc3RKWUpYQjE1TWl6V2FjVkd3cWdIaVo1M2x1bl9iX3kzd2w4cGplWkpLd3I4alB0QUQxNnh4R2t0RlJnQXNNaGRzcWZ1Q0o1VjZtUk5TNjdCcEdobGRmNzkxTXBPOU1teFVUdVBLRzRmR2Vnd3FlTA?oc=5",
+    "published": "Sun, 06 Dec 2026 10:05:30 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
+    "published": "Sun, 06 Dec 2026 09:20:07 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjJvd1VEaHFrTnFhVzg0NUJYYmtVQmtXSVJ4RTR2Ni11S2R0RFpQbExQSmhlQWdUWk1vTDEtQWJxS3laa2JTbXZwcnItbzNFVGIyc2trSTZYVHlNRk1DUGlQaURNQ3EzMHRvVHVpWUJoRVRLUUsxczQ0RmZuRWwzX3Mza1BEU3RRb2JvUkNsNUV6YXBXZmNmQnNSa2tyNlgtb3gyYXdPbjRQTllRVW15Rk9QV0FiMGU0TVdXWE9hcDBoNE1kbXlDTE5jOA?oc=5",
+    "published": "Sun, 06 Dec 2026 09:12:10 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWk0b2Z4WXdaWTBUanhFbXlFZ1JFNk95bnpqN3M1QlRldnhhVDExbjZhc1FnUC1xYzZZNzB3eWFpdWZ3OUpNYktKN1pHTGVTNHhjYTlpNU5ZbVY4OUIyNDZYMzFYSW54MXFFbi1DenhKdkE4T0xORVFONEJ6bDVhM3A2LUgzWFRFZEozZjVpRl9QUVQ4V0N4eXdvbEFGVmEzMlY4N25HVXVsYjA2eGdJSVFOci14TkJ3NmlrNjNzVQ?oc=5",
+    "published": "Sun, 06 Dec 2026 09:07:09 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "De islamitische rituelen bij het overlijden werken therapeutisch voor de nabestaanden",
+    "url": "https://www.volkskrant.nl/columns-opinie/de-islamitische-rituelen-bij-het-overlijden-werken-therapeutisch-voor-de-nabestaanden~b664c6b1/",
+    "published": "Sun, 06 Dec 2026 09:00:13 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZEY1X3c5SGVqclBVbW1vS09EbGt2a293Y09tS0kySGhlNXRpTG9ldmNnd0VJczZWaldNdUQ1NlVCWnV0Q2lRNUxYanEyLTV2WXNObUlvRk5iOWdHVkFFZERQRTByem9wbTVRZDZKMGFtbHJKc3BhOEJCY3k1eEkxbnlmOWMxSTgtVzZYM3Q3Z29sTFBqeHFPNVk3Xy1oU2dkNnQtZUN0RlFTMFB2ZGNGSUw2aE5HbFk?oc=5",
+    "published": "Sun, 06 Dec 2026 08:29:16 GMT"
+  },
+  {
+    "source": "New York Times",
+    "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+    "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+    "published": "Sun, 06 Dec 2026 08:05:31 +0000"
+  },
+  {
+    "source": "Reuters",
+    "title": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEFDSk81UmdBdU9rVU05UDl2RzA4V3VickZnRU9rUzh4VHMtYm5SQW11aGFBTXZsYVBRRS1TQkFzWlZtcmZUaEtJWm5HbkJoenUtbkZ3aEFXM0d5RnFHRlBEaTFUVWUxTElxLS0xRnNNbHBoT3RyMERrVC1GY1BNZ1Nmb1Y4THlJbnRWSW1qNl9YM1RnN0FCSkRsNWc4QXZLN1d2UDNTLW40TXpxUTd4SHVoTEZiNFZsb2hMZlVyWG8xQQ?oc=5",
+    "published": "Sun, 06 Dec 2026 07:37:28 GMT"
   },
   {
     "source": "New York Times",
@@ -43,9 +817,9 @@
   },
   {
     "source": "Reuters",
-    "title": "China fires water cannon at Philippine vessel in South China Sea - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
-    "published": "Sun, 06 Dec 2026 03:22:53 GMT"
+    "title": "New Zealand acting Prime Minister Luxon to be acting finance minister - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnFGeUludldTSVFyVF9qQ2FMSnpHQmJhZmN2ZnRPaWd6MmZwMWRJUklyR0V0S0tjVXdPdmZYU050b1g2WWhOS2s0TnJPNDFqYm9kTGNvZnBwREhKc21tbzkwczFGb0pDZ2lwSFVpQUR4V294bTB1U0VILXE4TFhNeklBSERnVVotY2hrZGdjQ2J1YUR1MnBFb1Zaamt0S09BdlRuZkJCU3VycXhKSzl4ejVUNDZFaFdPN043MzJR?oc=5",
+    "published": "Sun, 06 Dec 2026 03:45:19 GMT"
   },
   {
     "source": "Reuters",
@@ -55,33 +829,21 @@
   },
   {
     "source": "Reuters",
-    "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
-    "published": "Sun, 06 Dec 2026 02:08:10 GMT"
-  },
-  {
-    "source": "Reuters",
     "title": "Man Utd end winless run after protest delays kickoff, Man City and Liverpool slip up - Reuters",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0NWOGp4RXIxSnVnQ2N5UU91a0EwTDlVejZ5UWJHeXJVS1RzeVpqcUxCbnJ0dnp3UVJ5U0ZWYUFMTFYzQVo1bHBJVGVIYWw2c0FubFVCS3FZX2g0UVFkOXR4VUlibGZhWWtZYUttN1NtaTlhSkdmbGVtTUN2WC1GWWtHSk1Ua0ctd0x2UFU1QlNrQkJqaFU5NDI0Z3ZWQlJJQ3p6V1NDYw?oc=5",
     "published": "Sun, 06 Dec 2026 02:07:47 GMT"
   },
   {
-    "source": "de Volkskrant",
-    "title": "Defensieminister VS: Congres moet 1,5 biljoen vrijmaken voor militair budget",
-    "url": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/",
-    "published": "Sun, 06 Dec 2026 01:50:00 GMT"
+    "source": "Reuters",
+    "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3hkbkpLRXlkUUxIb09NTnlUQlYzbllNOVVMMmZUaWh6TDBJb3ZKTkZaOTlNb0VpMF9vcjJEMGY1N0tPMlNQYnRBbmFGTUNsd0Naa1ZNZzZLdlU0RHl1bU9LMDlOQy01R2dRU1FYaEU2cERIb1pUYXpHWmR2ZkVuUWNFTWxRZExRLWFLdS1UbW1LNnhMWnJfSEtDQVRTbEVCMFNMS055aXRZVGVYX3NKWHBFN09kLXBBaC1B?oc=5",
+    "published": "Sun, 06 Dec 2026 02:07:00 GMT"
   },
   {
     "source": "Reuters",
-    "title": "As crisis bites, Cuba’s endangered sea turtles fend for themselves - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDhOQlQ0TDl0UVR1ajZVc1lMR1p0Wk16VUZKXzZYVXVIUE1DdXZtN2lmVjJKcm9EaHdNNXJEN1JYMm1VbVJaQmpEbERxZjNQLVNPaUhzTmNQcWlUM3FtMVdlSE5PUjRoX3Q5Sm5jSzBDTElhQUotQ2J2SFZKVWxhZ1RHVWYwUkEwVFV6dWdlSFNpUGFvbl9MOGJDU1dfcUI5dDlWWDVUcVFxbnZRSzdXVzk5TGk?oc=5",
-    "published": "Sun, 06 Dec 2026 01:49:58 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-    "published": "Sun, 06 Dec 2026 01:22:17 GMT"
+    "title": "New Zealand's Labour wins second recount in setback for National - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRTQ0QW1sZXp5VG9jRFN4YjlJUGRIV3pzclJLU1BhWG5pMWxMZDhTUXJBTHlEOHJUVVlnby1DSVE3dTBtTkVlV1BfS1U1UEVkd0FROFNtX1RQQV80dk1DSndlcV95UzVoMXprWlR2ZTI0YWUzc1d5NFM1RVN2RkF1eV9Ha0hDd3h1LXBEbnRkWFF1OUlxWkctY3JOVlBJTUsyU0QyUTlRTGNDbkkyNXo5dw?oc=5",
+    "published": "Sun, 06 Dec 2026 01:22:46 GMT"
   },
   {
     "source": "Reuters",
@@ -93,13 +855,7 @@
     "source": "Reuters",
     "title": "US defense chief presses for massive Pentagon spending boost - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
-    "published": "Sun, 06 Dec 2026 00:25:18 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians, PM says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNUI0bGs1czhVRjRNMm5fRXBKczFjV1QzN05ENC1XTkRIM1g2NktHZk1GRDdFbDYtaVEyZkFRSWUzQ0tlU1cxbUhIZ05Md3AtMXJZbzFtQnIyOE5qZWF3OGMyRGtWYU5WRk1FYlZzRFhxYUk2VkFtaXY0aWtKQ1dXbkt4RjFWTEcxOUg5NnBlVk5iYWxzSUFnNnR3NExFZDc5aHlxOS0xX3Rha0ZIU3lSTTFRbHkybU9nTEZLb0tjcXFsZk5tYkE?oc=5",
-    "published": "Sun, 06 Dec 2026 00:12:25 GMT"
+    "published": "Sun, 06 Dec 2026 00:25:00 GMT"
   },
   {
     "source": "Reuters",
@@ -127,6 +883,18 @@
   },
   {
     "source": "Reuters",
+    "title": "Raphinha scores his 100th Barca goal in 4-1 victory over Celta Vigo - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDJnZ29vTXlSSVRES3JlMmJiY1hZYlJxdjVXUE5nT2JEVVRydTVnV25Wdm5qc0M1MmxXdkZrZk9ZaUtRajk2VDNQOEx4X0l4Q1NXemE1MEZ1WVRsOEpxV1NpLWlRZjJuS0gzVTFWMVF6SzVMSE9IeUd6OGNJRkxvUnQ2NS1iWGxibl9yNjNWalJjWkN1NG9wYjB5NDlKS3l3WFZQZWh6MjR3cjRPQVpjdXFIQlY?oc=5",
+    "published": "Sat, 05 Dec 2026 22:54:28 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
+    "published": "Sat, 05 Dec 2026 22:39:23 GMT"
+  },
+  {
+    "source": "Reuters",
     "title": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5",
     "published": "Sat, 05 Dec 2026 22:30:34 GMT"
@@ -135,6 +903,12 @@
     "source": "de Volkskrant",
     "title": "PSV steelt diep in blessuretijd overwinning bij AZ (1-2)",
     "url": "https://www.volkskrant.nl/sport/psv-steelt-diep-in-blessuretijd-overwinning-bij-az-1-2~b136262e/",
+    "published": "Sat, 05 Dec 2026 22:13:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "De spitsen Meerdink en Pepi jagen op meer doelpunten: ‘Ik moet mijn brein in de kleedkamer achterlaten’",
+    "url": "https://www.volkskrant.nl/sport/de-spitsen-meerdink-en-pepi-jagen-op-meer-doelpunten-ik-moet-mijn-brein-in-de-kleedkamer-achterlaten~b136262e/",
     "published": "Sat, 05 Dec 2026 22:13:00 GMT"
   },
   {
@@ -157,12 +931,6 @@
   },
   {
     "source": "Reuters",
-    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
-    "published": "Sat, 05 Dec 2026 19:58:12 GMT"
-  },
-  {
-    "source": "Reuters",
     "title": "Hezbollah chief vows more protests against Lebanese government - Reuters",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
     "published": "Sat, 05 Dec 2026 19:36:54 GMT"
@@ -181,9 +949,27 @@
   },
   {
     "source": "de Volkskrant",
+    "title": "Na racisme-rel hebben Nederlandse voetbalsters geen enkele moeite om zich te kwalificeren voor WK",
+    "url": "https://www.volkskrant.nl/sport/na-racisme-rel-hebben-nederlandse-voetbalsters-geen-enkele-moeite-om-zich-te-kwalificeren-voor-wk~b9a3a984/",
+    "published": "Sat, 05 Dec 2026 19:26:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
     "title": "Een wereldrecordrace die doet denken aan Sven Kramer: ‘Dezelfde pure wilskracht’",
     "url": "https://www.volkskrant.nl/sport/een-wereldrecordrace-die-doet-denken-aan-sven-kramer-dezelfde-pure-wilskracht~b670acff/",
     "published": "Sat, 05 Dec 2026 19:13:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Een wereldrecordrace die doet denken aan die van Sven Kramer: ‘Dezelfde pure wilskracht’",
+    "url": "https://www.volkskrant.nl/sport/een-wereldrecordrace-die-doet-denken-aan-die-van-sven-kramer-dezelfde-pure-wilskracht~b670acff/",
+    "published": "Sat, 05 Dec 2026 19:13:00 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+    "published": "Sat, 05 Dec 2026 18:44:00 GMT"
   },
   {
     "source": "de Volkskrant",
@@ -210,6 +996,12 @@
     "published": "Sat, 05 Dec 2026 18:16:00 GMT"
   },
   {
+    "source": "Reuters",
+    "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+    "published": "Sat, 05 Dec 2026 17:59:29 GMT"
+  },
+  {
     "source": "de Volkskrant",
     "title": "Een onafhankelijk Papoea is er nog steeds niet: waarom laait het geweld juist nu weer op?",
     "url": "https://www.volkskrant.nl/buitenland/een-onafhankelijk-papoea-is-er-nog-steeds-niet-waarom-laait-het-geweld-juist-nu-weer-op~b5aa1a43/",
@@ -220,6 +1012,12 @@
     "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe' - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckI0NVNLSmk2MGMtbUxzV05HZFYzZ1g2TEVJdThORjFYY0l4Z2xZcDM0UThXUC1oaHhzOUZtMTBhdU9sdDh3MGlhdFdxNVgyTW85eDRkUkpKbW9RdmplVnBUaDNPRG5RYTB4Vm9JT29UeHlCRGN1SjBDa1Y0NmtCVHAxWFhZM2p2REdDVVc4RU1EcDE0UEVtZzVMck0wZ1M1NE82aXlEVWZCTTVkSGZpYU1iRF9WaDVjUUhaRUFwY0Q?oc=5",
     "published": "Sat, 05 Dec 2026 17:28:26 GMT"
+  },
+  {
+    "source": "Reuters",
+    "title": "China fires water cannon at Philippine vessel in South China Sea - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
+    "published": "Sat, 05 Dec 2026 17:25:00 GMT"
   },
   {
     "source": "Reuters",
@@ -307,6 +1105,12 @@
   },
   {
     "source": "Reuters",
+    "title": "PODCAST: US pilot rescued, Gambia votes, heat storms create monster fires - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjhsSF94UGQzMjNOT3JtZXRGbHlwYU5GZzEwTFNzN1VVdFdSTVNVMWNwVkUzcjRibTQtT1poQ2Q4a1kyOHpJUldFc05tdUlHU2V6WDJvblZxQ0RNMHYxUnpHcmg4RS1oU3VNSTM1N21BQWFXWGl2Sk94emtZLU1PcUpENTl4MndLbGxabTNwOVNkMzM5aDlKR1YwZEN0dXhYenY2VTYyZm1hYkk?oc=5",
+    "published": "Sat, 05 Dec 2026 14:12:00 GMT"
+  },
+  {
+    "source": "Reuters",
     "title": "India's finance minister confident of meeting FY27 fiscal deficit target - Reuters",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQkJMakpZR3JFZ19QeFhuYzZRUlAtcFlGMVVLZTB3X25VUk5jREFDemxZRElYVS1NclhTYmVUUEgxMktCYkRqTnFwN0k1YXRDTFk5M01aUjhJdFBvTk5TdlhXa3NjUXNqM0s1dTJzc08zMTZQeDNyWG9Ud3N3d3hpQjdZY3FqQ1Rtb3dQVUhHMzhYWGpmanFnLUtVTEtGVHM1dVNZekR5RGdlZVBlNVVlTFpvZTkxRkk?oc=5",
     "published": "Sat, 05 Dec 2026 13:36:02 GMT"
@@ -384,6 +1188,12 @@
     "published": "Sat, 05 Dec 2026 11:19:20 GMT"
   },
   {
+    "source": "Reuters",
+    "title": "As crisis bites, Cuba’s endangered sea turtles fend for themselves - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDhOQlQ0TDl0UVR1ajZVc1lMR1p0Wk16VUZKXzZYVXVIUE1DdXZtN2lmVjJKcm9EaHdNNXJEN1JYMm1VbVJaQmpEbERxZjNQLVNPaUhzTmNQcWlUM3FtMVdlSE5PUjRoX3Q5Sm5jSzBDTElhQUotQ2J2SFZKVWxhZ1RHVWYwUkEwVFV6dWdlSFNpUGFvbl9MOGJDU1dfcUI5dDlWWDVUcVFxbnZRSzdXVzk5TGk?oc=5",
+    "published": "Sat, 05 Dec 2026 11:01:00 GMT"
+  },
+  {
     "source": "de Volkskrant",
     "title": "Waarom kan de Nobelprijscommissie geen baanbrekende vrouwen vinden?",
     "url": "https://www.volkskrant.nl/columns-opinie/opinie-waarom-kan-de-nobelprijscommissie-geen-baanbrekende-vrouwen-vinden~bf18f6ef8/",
@@ -393,7 +1203,7 @@
     "source": "New York Times",
     "title": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
     "url": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
-    "published": "Sat, 05 Dec 2026 11:00:07 +0000"
+    "published": "Sat, 05 Dec 2026 11:00:08 +0000"
   },
   {
     "source": "The New Yorker",
@@ -499,6 +1309,12 @@
   },
   {
     "source": "Reuters",
+    "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+    "published": "Sat, 05 Dec 2026 08:51:00 GMT"
+  },
+  {
+    "source": "Reuters",
     "title": "Germany's AfD in push to appoint first-ever state premier in Saxony-Anhalt - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRGFlMi1NZGg3Z182NTJISnloRTRSdHd2Rl84RzdJaUlEdGhpaXN3VWRPRHJFaDEzeVlCWHJOODJUMlBKWVN0aDVsSm1USjNfeTgwNEk0N2plRUFOTWdXbVJkRzVKNVNDU0NIUGZSRUpnekxrQUxTOU05UHJDaDQ4M2Q3ZEM5SlBGVGhPd3VkX1NhX3YtUVE5QkNZTWJlVkJCLWVkQklqZFFqODRyNHJNNDVLcw?oc=5",
     "published": "Sat, 05 Dec 2026 08:09:43 GMT"
@@ -583,6 +1399,18 @@
   },
   {
     "source": "de Volkskrant",
+    "title": "Poetin wil de Navo testen en verdelen, maar de alliantie wil zich niet laten provoceren",
+    "url": "https://www.volkskrant.nl/buitenland/poetin-wil-de-navo-testen-en-verdelen-maar-de-alliantie-wil-zich-niet-laten-provoceren~b4a74113/",
+    "published": "Sat, 05 Dec 2026 04:00:07 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Familie over de tragische dood van scheidsrechter Dieperink: ‘Het is moeilijk dat hij zijn verhaal niet bij ons kwijt kon’",
+    "url": "https://www.volkskrant.nl/sport/familie-over-de-tragische-dood-van-scheidsrechter-dieperink-het-is-moeilijk-dat-hij-zijn-verhaal-niet-bij-ons-kwijt-kon~b8f5b435/",
+    "published": "Sat, 05 Dec 2026 04:00:05 GMT"
+  },
+  {
+    "source": "de Volkskrant",
     "title": "Meer euro’s, minder CO2: Nederland koppelt economische groei los van uitstoot broeikasgas",
     "url": "https://www.volkskrant.nl/columns-van-de-dag/meer-euro-s-minder-co2-nederland-koppelt-economische-groei-los-van-uitstoot-broeikasgas~b225cf8f/",
     "published": "Sat, 05 Dec 2026 04:00:03 GMT"
@@ -601,7 +1429,7 @@
   },
   {
     "source": "de Volkskrant",
-    "title": "Nederland kan voorlopig nog wel even in de zooi zitten: ‘We tekenen niet voor een cao waarvan we nu al weten dat we armer worden’",
+    "title": "Nederland kan voorlopig nog wel even in de zooi zitten: stakende schoonmakers hebben een lange adem",
     "url": "https://www.volkskrant.nl/economie/nederland-kan-voorlopig-nog-wel-even-in-de-zooi-zitten-stakende-schoonmakers-hebben-een-lange-adem~b76634be/",
     "published": "Sat, 05 Dec 2026 04:00:00 GMT"
   },
@@ -694,12 +1522,6 @@
     "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
     "published": "Sat, 05 Dec 2026 00:02:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-    "published": "Fri, 04 Dec 2026 23:28:00 GMT"
   },
   {
     "source": "de Volkskrant",
@@ -862,12 +1684,6 @@
     "title": "Trump says will look at Epstein bill, warns of 'very tricky territory' - Reuters",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVHk0clNDSW9fVEpoeUczS2NGVHFKSnE1cXJiSDI4Z2JaMTFPbXRBWEJhWGV6eVlfaHRVQmdWS05IYTR4VkxmSDNHVHlOU0pYNWR4d2wtT20yeUxjcHA1bEV2NjBLR004a1FyakR0dkxhOUNXVTZJY2FUV2k3TG9oWW03NmJwVWNxSlVGd2RUQjJwaUFKN1poclR1VmF2RzlkM1dNM0trcw?oc=5",
     "published": "Fri, 04 Dec 2026 20:12:55 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-    "published": "Fri, 04 Dec 2026 20:11:00 GMT"
   },
   {
     "source": "Reuters",
@@ -1342,6 +2158,12 @@
     "title": "Venezuelan crude keeps flowing to Spain at record pace - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTZ5b28yQjlYcHAxT1VyUTlDTm82N1Zac2VWa1ViOEpFZzdxcnRPbXlGSUZkWUhGaFVfMlJNbm5ySHhxUjluTGRCZm1KbGkzcnJjbFJvcE1QdnpaWWNoZy1GS0wwYWpnaUotUXlfTVJYeHJUVENrRHlwVzAtdXloS0ZWaGtqdE4wZDFNT21HYmRCNVI1R1JVMDZmcS1Jbl9PSFE?oc=5",
     "published": "Fri, 04 Dec 2026 10:27:43 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Met lede ogen stelt de Kamer vast dat over de sociale zekerheid even weinig te zeggen is",
+    "url": "https://www.volkskrant.nl/politiek/met-lede-ogen-stelt-de-kamer-vast-dat-over-de-sociale-zekerheid-even-weinig-te-zeggen-is~b19fd11f/",
+    "published": "Fri, 04 Dec 2026 10:20:00 GMT"
   },
   {
     "source": "Reuters",
@@ -1944,6 +2766,12 @@
     "published": "Thu, 03 Dec 2026 17:55:39 +0000"
   },
   {
+    "source": "de Volkskrant",
+    "title": "Musk droomt van een megafusie. Maar wat moeten Tesla en SpaceX eigenlijk met elkaar?",
+    "url": "https://www.volkskrant.nl/economie/musk-droomt-van-een-megafusie-maar-wat-moeten-tesla-en-spacex-eigenlijk-met-elkaar~b2dcc953/",
+    "published": "Thu, 03 Dec 2026 17:54:00 GMT"
+  },
+  {
     "source": "Reuters",
     "title": "Hershey to expand protein bar market share with $2.8 billion Built Brands acquisition - Reuters",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0FLUVVpQUl1RlJBZDNDdFRycjd4V3lubzlvZnJsUjdoek9jWTN3MDBEOEgtbExmRmliSXZHZkUtNXNXMW5KUlJ1QnI5RVl5N1hTQ0dwQkp0X2tPZHRMOUUtSUlEVGZlZmlwakRHeEx3Um9XN3lHemVfRXl0a3ZHR1lMWi1vaFRneGFyZGpFOVk3UHlnc29Fd2NJcGdoaGhBeW0zZ3ozMVRHbDFtSTlBZ1JhNXBGS1ZJU1c3SWZldEtTdw?oc=5",
@@ -2023,6 +2851,12 @@
   },
   {
     "source": "de Volkskrant",
+    "title": "De oorsprong van het leven? Het begon allemaal met een paar druppels, volgens Nijmeegse scheikundige",
+    "url": "https://www.volkskrant.nl/wetenschap/de-oorsprong-van-het-leven-het-begon-allemaal-met-een-paar-druppels-volgens-nijmeegse-scheikundige~bac24d37/",
+    "published": "Thu, 03 Dec 2026 17:00:46 GMT"
+  },
+  {
+    "source": "de Volkskrant",
     "title": "Wie leert ons nog dat je een pestvogel niet moet doodknuffelen?",
     "url": "https://www.volkskrant.nl/wetenschap/wie-leert-ons-nog-dat-je-een-pestvogel-niet-moet-doodknuffelen~b4da9e8a/",
     "published": "Thu, 03 Dec 2026 17:00:45 GMT"
@@ -2031,6 +2865,12 @@
     "source": "de Volkskrant",
     "title": "Of u knuffelt over de linker- of rechter­schouder zegt iets over hoe uw hersenen werken",
     "url": "https://www.volkskrant.nl/wetenschap/of-u-knuffelt-over-de-linker-of-rechter-schouder-zegt-iets-over-hoe-uw-hersenen-werken~b57785fb/",
+    "published": "Thu, 03 Dec 2026 17:00:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "Musk en Bezos creëren een barrière van ruimtepuin rond de aarde: ‘Voor toekomstige generaties een onherroepelijk probleem’",
+    "url": "https://www.volkskrant.nl/wetenschap/een-miljoen-satellieten-erbij-raakt-de-ruimte-niet-te-vol-door-de-plannen-van-musk-en-bezos~b584463c/",
     "published": "Thu, 03 Dec 2026 17:00:00 GMT"
   },
   {
@@ -2143,6 +2983,12 @@
   },
   {
     "source": "de Volkskrant",
+    "title": "‘Ik had het overal druk mee behalve met tante Ien. Waarom heb ik haar verdomme nooit meer opgezocht?’",
+    "url": "https://www.volkskrant.nl/volkskrant-magazine/ik-had-het-overal-druk-mee-behalve-met-tante-ien-waarom-heb-ik-haar-verdomme-nooit-meer-opgezocht~be43adead/",
+    "published": "Thu, 03 Dec 2026 15:00:20 GMT"
+  },
+  {
+    "source": "de Volkskrant",
     "title": "Thrillerauteur S.A. Cosby en gids: ‘Je kunt met een Virginian alle kanten op, maar pak nooit zijn auto af’",
     "url": "https://www.volkskrant.nl/volkskrant-magazine/thrillerauteur-s-a-cosby-en-gids-je-kunt-met-een-virginian-alle-kanten-op-maar-pak-nooit-zijn-auto-af~b186a9e1/",
     "published": "Thu, 03 Dec 2026 15:00:19 GMT"
@@ -2175,6 +3021,12 @@
     "source": "de Volkskrant",
     "title": "‘Ver-schrik-kelijk’, zegt een vriend, als ik vertel over de locatieapp. ‘Je wilt toch niet dat er iemand continu meekijkt?’",
     "url": "https://www.volkskrant.nl/volkskrant-magazine/ver-schrik-kelijk-zegt-een-vriend-als-ik-vertel-over-de-locatieapp-je-wilt-toch-niet-dat-er-iemand-continu-meekijkt~b9e890a9/",
+    "published": "Thu, 03 Dec 2026 15:00:00 GMT"
+  },
+  {
+    "source": "de Volkskrant",
+    "title": "‘Je lichaam weet niet dat je een acteur bent’: intimiteitscoördinatoren worden steeds gewoner bij seksscènes",
+    "url": "https://www.volkskrant.nl/volkskrant-magazine/je-lichaam-weet-niet-dat-je-een-acteur-bent-intimiteitscoordinatoren-worden-steeds-gewoner-bij-seksscenes~be3c1bf18/",
     "published": "Thu, 03 Dec 2026 15:00:00 GMT"
   },
   {
@@ -5428,713 +6280,5 @@
     "title": "Spain's swing to the right puts Vox centre stage on policy - Reuters",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWF9VR19GWHRLa3IwWVNwdDJ1aDRHeXJWaDlRT0IwMGVTMWxLQ2tpQWhUcGo5TTdPZ1BEdndaaEE0U2VfMGFiTi10bTlNeFF2X1dveHdyYWtfelhFR0hsT2J4cFlReHY2cFJadUgtVlphYjFZbUJUN3U1VFZRTG0xS2lvWGtldlljaWpCdmpnUUxnYXByeURYczEzVXE?oc=5",
     "published": "Mon, 30 Nov 2026 07:43:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "How China's BYD laid groundwork for first European car plant deal - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzk0b2xWbWtZWW1OZ2RSQndqNUd5a3lBbGFEVFpRcWEwWEVCSmhORWxWWHFha1RUbTR6QU9FQzVJQndzUFpaeW1EMFBqcC1qZUlUQUpnMDc0RVRBUzNwZkpQY2ktWnh4UG4wRUZVZ2ZCdURDRW5fUG94U2Y0WE9GcWR0c190T3hLRzZ5cnVuc1BIbGFQbVdMRTRtY2M1d3BWZHRGZHg0VHljaDI1?oc=5",
-    "published": "Mon, 30 Nov 2026 06:03:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1BUNmZPU0E1N01NeloydURXTjVDRFlXNEVTNzZtUGZiNm1uRlZPd24wWmVzWW8tclRTYklRczRiMHVUMVU2WG1jVkkzeldySXRBb2ZTcjg4VFdLek1zUTJRUGZIc1RBLXB1NUZYekt1Smw3WTRDX0FmVTlFUHZSalVMMFpsRWcxMkN5TVF4QjgySDBrOEZrWWt2Y1NUaHhST2o5cy0yelNLeDVvRjZKZFZ4ZkZkcW5CcXNVbm01Vm9uVkxFWVE?oc=5",
-    "published": "Mon, 30 Nov 2026 06:02:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Giant AI stock listings undercut key source of support for US stocks - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVWJFYnV3dDJQSUd2X0RwWnlSUnBhN21KWlZLWlMzbDNxQTlEN01YOWgtOUdnSUJYTE9Xc1pFX2dvUEVBS01PeW5sb2VPQjBFRzhubS1ZMXhfQjRmbmFmNGZjNFlqczItbFpObjRvaDJqSjJLdlpwNDlIX2pub2dUQkQ0dk5NZXljV0U3c0xSNGNEc1lmZTNoaXVsS3ZCaXpmZmJSYkJKNHcydHZVZ2VJc3RfZ3FvcTFE?oc=5",
-    "published": "Mon, 30 Nov 2026 06:02:00 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Saudi Warplanes and Cardamom Tea",
-    "url": "https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html",
-    "published": "Mon, 30 Nov 2026 05:45:32 +0000"
-  },
-  {
-    "source": "Reuters",
-    "title": "Morning Bid: Mr Huang goes to Washington - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjRHNmVIUUlGVmJ2Rm1heTI2Mk5aNEwxQVFFZUgzREpjNVpmRW52WlRTTDVBMXFnWmViaHZvcm9VN1ZtN21FSlhBZUVTTUxSLWRRN1pHR01HUzVBalRSa2h1bDBxX296dUlYN0JtUWVKNXpCZjJJWmwtMHlObjdDZkxIQQ?oc=5",
-    "published": "Mon, 30 Nov 2026 05:31:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Sarkozy loses appeal against conspiracy conviction, will go to top court - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc2N0QXhNR210dGEwUmJORE5yUkNLanRfczMwZ0ZCVWQyM0h3Ty1WYTZQZ2VlSU9oTFN4ODE4SnpQNUFsZnZJVWdidjJCWFRPaUlzZU9KRVBXa2NMVm1XTjdiRkpQWXdBaDJtZWJNWnFzcGJlYjU5VFpkWlZFQkgtN2NBUlhCMTJJY3ZfekpFMEJDWmtqZDdEVnhoMzYwNlNJSEdnLXJmUjlLQk1t?oc=5",
-    "published": "Mon, 30 Nov 2026 05:02:00 GMT"
-  },
-  {
-    "source": "Follow the Money",
-    "title": "Terwijl Jetten ons opriep om korter te douchen, ging het gasverbruik van het Catshuis door het dak",
-    "url": "https://www.ftm.nl/artikelen/terwijl-jetten-ons-opriep-om-korter-te-douchen-ging-het-gasgebruik-van-het-catshuis-door-het-dak",
-    "published": "Mon, 30 Nov 2026 06:00:00 +0100"
-  },
-  {
-    "source": "Reuters",
-    "title": "Trump says he is working on legislation to bring film, TV production back to US - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5",
-    "published": "Mon, 30 Nov 2026 04:11:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Hij liep op blote voeten, zij op steunzolen. Nu runnen ze de grootste barefootwinkel ter wereld",
-    "url": "https://www.volkskrant.nl/economie/hij-liep-op-blote-voeten-zij-op-steunzolen-nu-runnen-ze-de-grootste-barefootwinkel-ter-wereld~bd112bff/",
-    "published": "Mon, 30 Nov 2026 04:01:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Landmijnen eisen steeds meer levens, landen trekken zich terug uit historisch verdrag",
-    "url": "https://www.volkskrant.nl/buitenland/landmijnen-eisen-steeds-meer-levens-landen-trekken-zich-terug-uit-historisch-verdrag~b6da699a/",
-    "published": "Mon, 30 Nov 2026 04:00:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Gold heads for third monthly drop on higher dollar and rate-hike bets - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
-    "published": "Mon, 30 Nov 2026 03:50:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Indonesia's Prabowo alleges former police chief tried to remove him from office and 'kill' him - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU0RHUE93RnE1cGdkbFJKNkY2TGlHVkxZQm56Um55Sm1EQzl1TFJfbnk0SGNiWkZTZjNkVm52cHF0T0NzUVF1bVV2dXR3NFdnQ1I1dGxSRGt4blpHTW5VaXo4ekZwc0dKUG5vRU1hSVZ5U2lVTl9kR01kZEFZbFRZTXhadDBWYlh0NnM5S3NLbXFUMGktOXJQRTh2TVJSbTN2d0NaTkVmeEZPd3dHYmF2UWZlbk80Wm8yUndqejlET2s2RnFvZzR2Q1lEY05STzQ?oc=5",
-    "published": "Mon, 30 Nov 2026 03:44:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Gold's bullish outlook remains bright, but rebound likely to be slow - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5",
-    "published": "Mon, 30 Nov 2026 03:39:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHhBeFdkSUpDWGRiQkdxLU5CNnQzSzFwRnh1R09aTng2b25GeVJkVzJ0U2tyZ0tfRERwS0FhbndTRV9ZWTFjbVNnN1hUN2M3VmJrVDZJbmZLNUpuRm5fQmtzLWFXX2VsSjFQLXVnSzJWU08ySjQ3Q1lSeVd4NUFxYTZnZk9LTDMyLXZBZlBxWjRjSWstdWxFQzlZWVRyWFJNRGRYMUxxOFY4VTB3b0ZFdmVHeXlYb1V2?oc=5",
-    "published": "Mon, 30 Nov 2026 03:30:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Alaska tsunami advisory lifted after powerful 7.5 magnitude offshore quake - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGFLTFFlYTNxNVRTMERGUHlhVkVmcFExbnpuTDk3YXN3eXBMMHVyazY3ZlJtaTdnU0pBbU5YZlItUW5zVUVHcVZGLWNsTWl3WjFnVkF6aWliTWhHUFZFclo2RDhTZGVCQmhWT1luQTBlVmR4Y2JUcnh2VldySUxBNTI5b0lSR0FqbmRvcGpVb0xMNFhwNzByVnk2TjViVnpYb25LQzBlblI3ZUY5ZnlkSERmR182UFNQT2k4dEZ2Tm1jZw?oc=5",
-    "published": "Mon, 30 Nov 2026 03:22:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0M5M1o3am1oVU9wUGRWZ09zVGJqR2tWNU44ZG9aSkFBOE5FemE1UnkzT29SS1ZoRjNuS202N1c1djFaX29aMUZyY01SR3VmWjFZZkl6cHZjQTZqNkQ1YUVIdnA3QWdNeHozVzBIbTJHR0dQdkdGRUlrWmdzUUR0cHhCS1ViNTlNYnRhdExWeE04bEdtOUhyNTlRNkpXekN4MGY2MnhrSEhRcjR2NXpYS2VnUmhfODRF?oc=5",
-    "published": "Mon, 30 Nov 2026 03:06:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPd0taYkdnbWxuMlYzTlRnWGlKZldtczhrNlpndkdudlA5ZWV1eVcyWVVtMGhObXlPSTVTUkZXSkkwWHFNb3dPUjdXbDc0VjFSN1h2ZVBNUEczamhGMGZwblI3M1FoRVJsaVU0Q1VKS2hXZWdRVkxPMUg0cGZfcHhWT0xhanp1SlE2TTRKbl9rc0lqVHJWZVlCUGF2R2x5bjhuc3pfM3ZFQkh3TzJZa05YV0xB?oc=5",
-    "published": "Mon, 30 Nov 2026 03:05:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "South Korea to increase size of stock stabilisation fund after market slump - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWpseVhjVi1YaGVPUVE2UEg1ZURxdC1KUzBndXU3cFl3TWw3Qnhaa0E0RDlDbGRwWGtDeVhIWGpvdjIySW9hbU5WZXlXWnZ0Y0VRb2RtUkZYVzJaNUdkTG9PcHJYU1RHVnZqaUJib1U4b0FnTUlCMm5kVC14SmNXLWNqaGxhanAwdlZKd1I0NDV1TmQ3YW1YdlExUUJMcHI4WTBVSEZXSQ?oc=5",
-    "published": "Mon, 30 Nov 2026 02:37:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Indian shares advance as markets head for best month in six years - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzE1eXRnR1JUWkdFTHlYbnFXR05WWFdmNkJVZEItMVRBR05NOVRjbVJqUHlCMlExeDRTTndMdVFVV3dZN3NZQ0thOWo0WXFBWVgxRm5kRUY0NC1zWHVUUkVGeXBFVXBIbWVaRHJXV3ZmSkJ4YVRNTkVoTkdwV2w3SGNRbkd4R1J0NTJaYUt1NEphSzVXd0xNMElHMWNYYi0xM1ZDdk1DWWtlUEw0ZW9oMA?oc=5",
-    "published": "Mon, 30 Nov 2026 02:25:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Australia's financial system faces rising risks from AI, central banker says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGZ0WnJDTVhCb2hmcXJneXRsd21mbzNNWE5uUDJHWGRDVzBKLWl1WjY1ZURXb2VaVl9CVUZSb3NwNlc0YnZ4djk4MUtxdDVKdDlqUWVhWWlUTEpxc0sxT251VDZYd1Y1dnN5dEc5T1FteWlsMFlFMDdIRkVWeEkwYjdBUXpERy1GN3R3VVN5UjBCV0w3c2JOUm5fY1NFMzhaQjYwTzJNVjQxR3RpQ3BYdFNudlNVNmxmTWNwR1JfMA?oc=5",
-    "published": "Mon, 30 Nov 2026 02:22:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmVVWUZvcy1mZ0ptNVcwSlN4bDR3R19WRm9UeW9rMHhQcERDNXRlYVlCUkZ5V1RDSTVwcDZHX1RuTnF2NVIyMTFGX05kOXZoMTBSenlBMklNYlVLYWtudnVKcXdUNEFPVGZjLW1VWHpUR0xZTmc0dTh0RUFtMk1lcXh6VlRpalZSNmpYZnM4NkFpODJicnFnUmpJUVdwbWh4R190MC01Y3NmSW8?oc=5",
-    "published": "Mon, 30 Nov 2026 01:44:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Oil falls and marks first monthly loss since June on Middle East exports - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
-    "published": "Mon, 30 Nov 2026 01:43:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "China's factory sector stays in reverse, contracts for fourth time in five months - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXFpSy1QczVpei1MQXNXYVpSNzF4anpXVTh5SkhwcFo2QVh1VDdDVThaS0RHdHVHcDBoRG9RZDBad1B4eHVXR1ltbHNwZm1adEdPNElFUVpFd3BzYXJORkxIQ1R5LXFzT2hhclNRa3Vtd2FfRWRVeUQtVlRQelljODl0N284OWFObUxTaFlWa2E2VS1hZnR2QUNYZUhtenFJQnRZ?oc=5",
-    "published": "Mon, 30 Nov 2026 01:38:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "BOJ chief signals strong chance of December rate hike - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
-    "published": "Mon, 30 Nov 2026 01:26:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWUwtTmhSZXFLMFo2U2hURlFQX0lJcUUxUDFHRGJOeHdZelNkeDcyX0Z5VnVwOGpQdzczT0ZZXy1IcF9GcWpDTlYwLTdaVkRpUmJiSFF4MEtvMURFZ1N1Z0wxVmpFSjlWQzZBRUxHbE54ODBIZm5YY19QTk9xR2E2TEZhaHYxYWNVbUxxdko1VlhpdzdzaUl6NVBGWk5acE5K?oc=5",
-    "published": "Mon, 30 Nov 2026 01:22:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "North Korean leader Kim Jong Un will visit China, Xinhua reports - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXgyM0tqZ1lJTVVWUWZOeGlfX3Eya3FCcE9WajlFamhiM3d1V201cVpITDA0LW9DT2RBWktteDBBRGptSWt3ek5UMFhGc1M5d3R6MmY1Mmd5TTlQZkhIbk1tbktNRDJkOXZuYjZqTXBvV0JYWWhHRG1jN01MTkRzNjN0eVZ4SldZNmMwVTNfT01uWGJJTFV2ekhDenowS1pmcG1OX1UydE1Ra2EwVEpibA?oc=5",
-    "published": "Mon, 30 Nov 2026 01:12:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "International Criminal Court meets under cloud of US sanctions - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
-    "published": "Mon, 30 Nov 2026 01:03:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Stocks end rough November on a positive note - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
-    "published": "Mon, 30 Nov 2026 00:59:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Na acht jaar oppositie grijpt rechts weer de macht in Spanje: ‘Eindelijk verandering, ik was zo klaar met al die corruptie’",
-    "url": "https://www.volkskrant.nl/buitenland/na-acht-jaar-oppositie-grijpt-rechts-weer-de-macht-in-spanje-eindelijk-verandering-ik-was-zo-klaar-met-al-die-corruptie~bac29c19c/",
-    "published": "Mon, 30 Nov 2026 00:58:00 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Pedro Sánchez Loses Re-election in Spain to Conservatives",
-    "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-    "published": "Mon, 30 Nov 2026 00:35:26 +0000"
-  },
-  {
-    "source": "Reuters",
-    "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
-    "published": "Mon, 30 Nov 2026 00:32:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Rising cost pressures crimp UK business optimism, surveys show - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVdpQndFTUhGMFFBN2RKbkptSHItMXM3R3h2YnRYTWlVYXliVGhnSEdjbUxwYlVDaWZKdVZtdmNfYTQ2VzMyZDRzb2ctd3M5VWh2YUhzSUxwSTJENTc2UWdxSWFnOHNzVXlycm9JRUw5QlJmeXJubFRoUG9IQjdhZjV4bjF0cC1VWTJBS2tVdWR2Z3JHRHdCelFXLTdsLXZBRDlTR2xnS0dhdw?oc=5",
-    "published": "Mon, 30 Nov 2026 00:04:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Ex-Philippine leader Duterte faces ICC murder trial - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ0ZwNl9DOTkxOS01RmZQbGVYaURGYkJpeXFoOUo1bzU0T2RfWWhlZ1VDSW01akpvcnY4R0VRbHE1eXF6ZF93RE1WWHUtSW9WeldrVnJkMW1PNXhpekFNQnUzLUNXNG5mRnNxRmlHMmNoRWo5MnU2bDZNeDhXaWRHWXV3T2Y3c21CZUY0anZxQk05VWJGLW5oZmtmaHlTN0VXQm9SdWtWVTI1Zw?oc=5",
-    "published": "Mon, 30 Nov 2026 00:02:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU5fM1QtNjJheGFlakk3SkhaRTVmSldNcGJsNWRvSWtkcWgwUEVpbWtFQ0FlNGRvRXRZSDN0cVh6SHl4RkVZQTVqTXJCVUlmUkN0NkJCcE5RMDJYb0lPZ1VIN2lQTmU4Ujc0d1lMTzBwME9FdC1hSTc1Z1B4RmRTSUVrVllub3dNUUVRQmJGa2xTeVRpRld4TnBoNVhFTmNSSlg1Sy0yTnRJTkppeHBRRw?oc=5",
-    "published": "Sun, 29 Nov 2026 23:53:01 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Reaction to Spain's People's Party winning the election - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRmJjc3BzZE0tSkVMUDZ1VUp0UDgxMXdpV0p0cXVPZk4tajF4ZDJteC1kTWFLeUxPSTFpX3VmRmxvUWQtSGgteG5lMkdGR0UwdUpOTW90Q29GSFY0WFg1VGRSa3pMcUY1ajkxc0NGZmxNSFczaC1KVVJoN0FlTWE3TVR2dW5sZmZWOElxRFgySFB5MDhKcVRuR2RqZw?oc=5",
-    "published": "Sun, 29 Nov 2026 23:39:51 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
-    "published": "Sun, 29 Nov 2026 23:27:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "What happens now after Spain's general election? - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkczRllSNDhiWHFTbEZ1aEdSVzc2bEljRk1rNnEzaEJLX3l1ZEotM0tkMV82UzJHTEtIRm5MS05rY2hQZGpLTUVjSTJZdzFmcF9nTUNEeVRlV1ZFZVZLYUFSTk9ZaHk5UDBVcGI0emtXZTlTaC1ZcFA4SnluSXl5OEZ4TlVIQWFsQVBOajg2Zk9EQ09aTDREU0s1bw?oc=5",
-    "published": "Sun, 29 Nov 2026 23:12:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Moldova's pro-Russian Gagauzia region elects proponent of president's EU campaign - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0xwR1ZabHRNa3hfQ3VuNE5RQnQ5SHFsY1RwUU4tY3VodVQzVU5BV2V0T2dvOTlGb0Y4ZXBGeXo1cnBUR1plTDJ0b3JXTkw4aVBUZlRtSnR3OG0taThvNmlfRmJOelBDVERtYnRmekEtdVh0M0pPZEFMN3hWMWFSVl9NaUQ5QU9ieDUtZzhIcFFueUg3S0lybFUwMF8?oc=5",
-    "published": "Sun, 29 Nov 2026 22:58:05 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
-    "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
-    "published": "Sun, 29 Nov 2026 22:57:23 +0000"
-  },
-  {
-    "source": "Reuters",
-    "title": "Europe loses its loudest left-wing leader as Spain's Sanchez defeated - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUJVMEE4TVBjODVWZGxxR2UtNnZwNFdVdWdCWUpSb1B5bzk0OFB0c2hBWnVIMnpBRnp4UFVhQW5OU05fUHQ2UVlEaF9MWHJ2elMwMTFvWFc5M3N1a0tyZW9JNGFHS1p1SzNmdDQteDRFRGRsekdzTFI2bWh0QXZfMk9ERTNUd1p4V3g3blpNUWJsR3JzVHc0YWVaRXNZM0pTR25NRk1pQWptRUZrdjBwSE5RQ1A?oc=5",
-    "published": "Sun, 29 Nov 2026 22:50:36 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Turnout reaches levels rarely seen in 50 years.",
-    "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
-    "published": "Sun, 29 Nov 2026 22:29:19 +0000"
-  },
-  {
-    "source": "New York Times",
-    "title": "Here’s the latest.",
-    "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest",
-    "published": "Sun, 29 Nov 2026 22:10:25 +0000"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Spaanse premier Sánchez verliest verkiezingen, radicaal-rechts komt mogelijk voor het eerst in kabinet",
-    "url": "https://www.volkskrant.nl/buitenland/spaanse-premier-sanchez-verliest-verkiezingen-radicaal-rechts-komt-mogelijk-voor-het-eerst-in-kabinet~b41228b0/",
-    "published": "Sun, 29 Nov 2026 22:10:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Dichte mist zorgt voor problemen op de weg en op het water, duwboot botst tegen brug",
-    "url": "https://www.volkskrant.nl/binnenland/dichte-mist-zorgt-voor-problemen-op-de-weg-en-op-het-water-duwboot-botst-tegen-brug~b4e6cd3e/",
-    "published": "Sun, 29 Nov 2026 22:10:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Italy beat Spain to win Davis Cup for fourth successive year - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjlCTkxDRnMtVlNjRURlNkgzN2NmUU1oUDBKb2t6RkczTDZIbWxjZWhONHhQaGhqYWs2c0xpbkRFbWNvVDZzVXZnQkNxUnVIOElSWHN0MDhrZFBPNC1iVFJvdjBUSEpJN2xhbWI3TUdSSlRILWhtUzREcE1LaDZlR0paLW5leUdldHZENGZwSGt4ZkM4U29tazg2RjNZV18xTV96NWlB?oc=5",
-    "published": "Sun, 29 Nov 2026 22:03:44 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Spain's PM Sanchez concedes defeat in election, EFE reports - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVlKampCb0wxclQ1VkZNX0pQNHJpbmVmc0NoaXNNUFNVYVIyajIzS05BSENZVUFHTkNNWi1ZWXlTYnU4c0lEa1kteGtxcEhhRC11RnhpbXNROTltYi1RemFIcGItTUxUUEY1OTZIQjNKbUpCX3RvdFpScF9GWjdqem9CWnpFaC1nUVVzVlEwcWlSNU92REhxRTFBbWlGSEtqSjRfSWp3?oc=5",
-    "published": "Sun, 29 Nov 2026 21:59:43 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
-    "published": "Sun, 29 Nov 2026 21:56:14 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Antonelli wins in Qatar as debris dashes Russell's hopes - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZSYmR5dW9tOUpYLXNMVHBhODUwcFFHTGJqSlJKNWFtUFUzZTZmMFBKOUlZWUZBRmJVTEJFU1M5OHNPS0I3R0VhcDExY2lvNllPOVJfSnVTWThreGpRVUJJdDBGSEx2eFZDSTRzTGUwRnJWMHRZMVhkLTVNck1sSWFMdnFGdGhRanV6eVNFSVpSMkRGRXVRTUV2bVhDVmtMa2xF?oc=5",
-    "published": "Sun, 29 Nov 2026 21:23:49 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Kremlin says Europe hindering Ukraine peace prospects - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjRGR0tZREt5WndKaGFGNnF1U0EtVTIxdlRqQkZtN0xkeGZfSkRIeEhOdlpITmpydkFRN2UtWDJjdVZJTkVDRGxtaXF4bmE5MGJvOTd0ejE3VzUyWHBPZ1k0ejY4ZW5BVHU1bzl6bjNuQzQ5YXp4Qk5idm14YVNIcG5wVVE3MTlWYVhCb3I4ZlVUZ3N6dW5mZlpodw?oc=5",
-    "published": "Sun, 29 Nov 2026 21:07:48 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Israël zegt eerste militairen van internationale troepenmacht toe te laten in Gaza, maar details nog onduidelijk",
-    "url": "https://www.volkskrant.nl/buitenland/israel-zegt-eerste-militairen-van-internationale-troepenmacht-toe-te-laten-in-gaza-maar-details-nog-onduidelijk~b7968ae6/",
-    "published": "Sun, 29 Nov 2026 20:52:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Greece faces 'most difficult' migrant influx as hundreds rescued or arrive on Crete - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjFoNFlYVXRyMHA2czI5aWZzdUZmTE1jb24yTGtFUDdBQnhhVHVRd1A2c3FhOE56ODZLNEg0T0dpeDZ0TkpXNEJzQnhzSWhaazlMdGlEcTU3WWhZMXJFYmROV1VTM0FjWVBBX2N2dzhFQmI5OUJZdUR0MS1SN3lzUFNpdldXWXF5RkRxa1R5cVNPWllFdzdwZ1gxTUlJVUloRWFHMzY3dzdCb0diNEpRa1B3N0hiS192N1E?oc=5",
-    "published": "Sun, 29 Nov 2026 20:37:08 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Israel approves limited International Stabilization Force mission to enter Gaza - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
-    "published": "Sun, 29 Nov 2026 20:24:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Arsenal survive late VAR drama to draw 2-2 with Man City - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUzBoNWNYWDYwdkhZUVd4a2VRQ3gzd3JsVkFkRU16R2w2clFPS2pLdG02NXFrMGdLUTQySHl2LWVfbjAyZ3RVWWM3RE1oZDF2cUxRZGhtbHpld1pLSU1BQThzbXBhTFJpLTNKRHUyZFlXOVdfYkFDMVhNLWdBMExxNWg1T0NvRnVkNjNha2NaT0toSExOZmRCYktLdk0tcnRO?oc=5",
-    "published": "Sun, 29 Nov 2026 20:22:11 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Jurriën Timber redt Arsenal in beladen topper tegen Manchester City",
-    "url": "https://www.volkskrant.nl/sport/jurrien-timber-redt-arsenal-in-beladen-topper-tegen-manchester-city~b5b30ff2/",
-    "published": "Sun, 29 Nov 2026 20:19:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "‘Geld verdienen vond ik niet belangrijk, liever hielp ik mensen die het moeilijk hadden’",
-    "url": "https://www.volkskrant.nl/mensen/geld-verdienen-vond-ik-niet-belangrijk-liever-hielp-ik-mensen-die-het-moeilijk-hadden~b6a521df/",
-    "published": "Sun, 29 Nov 2026 20:00:11 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Nu de rust in de coalitie lijkt wedergekeerd, is het tijd om ook de winst van dit minderheidskabinet te zien",
-    "url": "https://www.volkskrant.nl/columns-van-de-dag/nu-de-rust-in-de-coalitie-lijkt-wedergekeerd-is-het-tijd-om-ook-de-winst-van-dit-minderheidskabinet-te-zien~b6ae90ed/",
-    "published": "Sun, 29 Nov 2026 20:00:10 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Mieke van Asbeck-de Jong (100): ‘Niets in mijn jeugd heeft mij zo diep geraakt als de verhouding van mijn vader met Paula’",
-    "url": "https://www.volkskrant.nl/mensen/mieke-van-asbeck-de-jong-100-niets-in-mijn-jeugd-heeft-mij-zo-diep-geraakt-als-de-verhouding-van-mijn-vader-met-paula~b6a521df/",
-    "published": "Sun, 29 Nov 2026 20:00:00 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-    "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-    "published": "Sun, 29 Nov 2026 19:23:39 +0000"
-  },
-  {
-    "source": "Reuters",
-    "title": "Spain's right appears on course for majority in election, survey shows - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLV9MNkg3RmRYc3ROTGQzMVBrTmdfaTVhRUVEdW5sZ3VjemZhbmNkMjF4Mnp6WUVGYjVUTUJsclMxRmVGQzN2cGEzaHZqX2d6OTc1NjFSdjN6NVpReW92RnhKbkRpN1dQVjdNcFFIUkNIc3hSUmN3OURBc2hELXZicE8wZU4zdF8xVFVYNHF3M2Y3LU1QcHJCekNRZ05oQWNWUWtheEtGQlEtLW8?oc=5",
-    "published": "Sun, 29 Nov 2026 19:09:43 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "We kunnen ons leedvermaak voorlopig weer opbergen",
-    "url": "https://www.volkskrant.nl/columns-van-de-dag/we-kunnen-ons-leedvermaak-voorlopig-weer-opbergen~bc147331/",
-    "published": "Sun, 29 Nov 2026 19:00:32 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
-    "published": "Sun, 29 Nov 2026 19:00:29 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
-    "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-    "published": "Sun, 29 Nov 2026 18:41:42 +0000"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Rusland claimt aanval op Philip Morris-fabriek in Charkiv",
-    "url": "https://www.volkskrant.nl/buitenland/rusland-claimt-aanval-op-philip-morris-fabriek-in-charkiv~b34eb585/",
-    "published": "Sun, 29 Nov 2026 18:37:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Heerenveen stunt door in extremis een achterstand tegen Fortuna Sittard om te buigen naar 1-2",
-    "url": "https://www.volkskrant.nl/sport/heerenveen-stunt-door-in-extremis-een-achterstand-tegen-fortuna-sittard-om-te-buigen-naar-1-2~b5c8b23e/",
-    "published": "Sun, 29 Nov 2026 18:29:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Veertig jaar na het bloedbad in Moiwana door het Surinaamse leger komt het gerechtelijk onderzoek op gang",
-    "url": "https://www.volkskrant.nl/binnenland/veertig-jaar-na-het-bloedbad-in-moiwana-door-het-surinaamse-leger-komt-het-gerechtelijk-onderzoek-op-gang~b6d335cc/",
-    "published": "Sun, 29 Nov 2026 18:25:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Israel to seek death penalty for Palestinian in first case under amended law - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXdheGFsRlAwR1htU3RiZXlJTkdtN2E4dmh6NGI0ZFhVV1kyTWlPMWt5cnZqTGY5aXlodGNyUTJ0cnRIRHV3aFhtTDdjYWo0UFBteV8wa1JZUHFhSHBtVnRiZXhoMmd2RmZ2cktmYWQyX2otQmt6T3lYcVZPZXk5RUhibFNvTUVqZkkyNjJ1UlN5Z2thSXA4SHhfQWRWc0p1eU9tcUpwcmRGZEQ1SDAyNXUxaGRUNUtQSUxkSQ?oc=5",
-    "published": "Sun, 29 Nov 2026 18:12:13 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-    "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-    "published": "Sun, 29 Nov 2026 18:03:32 +0000"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Een pluim voor Ajax-trainer Míchel, die open durft te zijn over zijn mentale problemen",
-    "url": "https://www.volkskrant.nl/sport/een-pluim-voor-ajax-trainer-michel-die-open-durft-te-zijn-over-zijn-mentale-problemen~b7080b5fe/",
-    "published": "Sun, 29 Nov 2026 18:00:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Om het Strafhof te redden van Trump, zet kopgroep in op uitstel. Maar heeft dat zin? ‘Over het fundament van het ICC moet je niet in discussie’",
-    "url": "https://www.volkskrant.nl/buitenland/om-het-strafhof-te-redden-van-trump-zet-kopgroep-in-op-uitstel-maar-heeft-dat-zin-over-het-fundament-van-het-icc-moet-je-niet-in-discussie~b3e389f1/",
-    "published": "Sun, 29 Nov 2026 17:43:32 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
-    "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-    "published": "Sun, 29 Nov 2026 17:40:33 +0000"
-  },
-  {
-    "source": "Reuters",
-    "title": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44?oc=5",
-    "published": "Sun, 29 Nov 2026 17:39:21 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Italy close in on fourth consecutive Davis Cup title as Musetti wins opener - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjA2YmZ1WW1WOWc3RWxKb3k0ZEZteGNfOVlTRmdCdmN4R0gzdm04SWtiRGp1N25QVXE0NTlkTW04Y1cyZEZMWjFXc2NmUkhTUGxUaXhvZC1hb3ZMcUZ1Q05Qc0hDMHdjNnFJOXhtM1FXaFZOdWNRLTVXU0JGT1RrbUZOWVFiRnRoVWhWeGVyTThfR1dVdXR4RGVSM0lYTWZkYjRHZFlOalpDMXBpb3AwNjJQQldHTG8?oc=5",
-    "published": "Sun, 29 Nov 2026 17:39:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Raphinha hat-trick sends Barcelona five points clear with Deportivo rout - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3BwVUVYRi1fRk0xRjRsdnZNcXk1cXF1cUtLcWxnT0JPWnVuVUtIeWhXZG5kVjZCZlNaVGhPT0VSLVpUam1XOWE3WWpWQlNYMjh5eGVFMXI3cnpwN1ZDWDM0cXk3c2t3eE1CbFVTSEZhOFB1NFFncTdINFM1Vm9TOVBsVm4wMzJHSzgxWXFxWjlaV0R1alREdGpxRjY1Y1huN0E3QWdPTEQ2NVJiRmt1dDdHZkFkQTl6RFFyRTJ6SQ?oc=5",
-    "published": "Sun, 29 Nov 2026 17:35:01 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
-    "published": "Sun, 29 Nov 2026 17:26:59 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUll6WTRWUXlXX29fcFNYX0staU9keWpsWVZTWU5jMzBiNDhPczhmVV9vNnpUM0ZnQlVBR19hTWt1a3lZNjVtbHVUeDVKZ3UwLXlFZG9SM0hmSFVCWVpkYjRxeWlaX2pLSnJWOTllbU1fclZ6UFg1b1pNLTBLVUFlcU9Ud1RVc1ZmTUZkZEplOFc1RUdIVktoSGZRRUttY0lkMDZtcmROWQ?oc=5",
-    "published": "Sun, 29 Nov 2026 17:13:43 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Tata Steel, APL Apollo boards to weigh investor concerns over $3.47 billion deal - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMURJMlpXTkpaTWppVXZWTmF4X1VXY1NvQmJVRlcxeXV3R1pCZUtxYlo2WGVTMU1VWk1QZDdJQjY3cTlDcGZVbmxuTE02dHc0eXN1OXJoXzBMWG90bnpoeHJMNEp6VnNsajFmWklIR0poUDduT1ozandOWGdhWDR3VGozLTZKNkNnMjc0T2otUnM3c3ljVVR1dFhWc0pBYllEcEktMXFzNA?oc=5",
-    "published": "Sun, 29 Nov 2026 17:01:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Russia says it struck a Philip Morris tobacco factory in Kharkiv - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3lLaDdlTVVPT3lBZTRudkdVUElpUzBqZkhhVEsyajVxMUF0ZVFHTHlyQWp1YkRMUU15SmVSR2luWVNCQkFOVlQtc0xnVkN1bkI0YUpKU3JrZEhjaWlta3pncGNEZGh2YjZTeTNmSGt0ZmtzQTAwSWpxT0kwN1hqLTYyUVRaZmdRMi02Tk12SVpETW4zWVktOUh6cDZLaWFlN1Fz?oc=5",
-    "published": "Sun, 29 Nov 2026 16:50:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Violence erupts in Albania on second day of anti-government protests - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5",
-    "published": "Sun, 29 Nov 2026 16:37:44 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Pakistani astronaut returns to Earth after historic trip to China's space station - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-    "published": "Sun, 29 Nov 2026 16:25:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Tibor Del Grosso is terug in de cross, maar Thibau Nys blijft voorlopig onverslaanbaar",
-    "url": "https://www.volkskrant.nl/sport/tibor-del-grosso-is-terug-in-de-cross-maar-thibau-nys-blijft-voorlopig-onverslaanbaar~b2ea7eea/",
-    "published": "Sun, 29 Nov 2026 16:21:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Voer het principe van kloosters weer in",
-    "url": "https://www.volkskrant.nl/columns-opinie/voer-het-principe-van-kloosters-weer-in~b951bcff/",
-    "published": "Sun, 29 Nov 2026 16:00:24 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Gadi Eisenkot sprak twee uur met Benjamin Netanyahu over roulerend premierschap, maar laat het daarbij",
-    "url": "https://www.volkskrant.nl/buitenland/gadi-eisenkot-sprak-twee-uur-met-benjamin-netanyahu-over-roulerend-premierschap-maar-laat-het-daarbij~b6b5a18c/",
-    "published": "Sun, 29 Nov 2026 15:58:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Swiss vote to ban noisy fireworks - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUGNpRnVyMW5nbVgyVlNLdzRVa1p4QmlqY3JTaFZVQXQyZ1FtcksxYmp1YW1Nb3BFVWtqNHpKQnpmRFhiT0lJZXcwTVBkNE92TUhIYjRiSHVKYXhjcHJVejBfSWhtbUdvSjVXM2huZldJVURvTGtNTW10c04?oc=5",
-    "published": "Sun, 29 Nov 2026 15:48:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Feyenoord verzuimt Ajax te verslaan in ondermaatse Klassieker: 1-1",
-    "url": "https://www.volkskrant.nl/sport/feyenoord-verzuimt-ajax-te-verslaan-in-ondermaatse-klassieker-1-1~b8f6368a/",
-    "published": "Sun, 29 Nov 2026 15:47:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5",
-    "published": "Sun, 29 Nov 2026 15:46:57 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEt4LUZGeU54LXVsWnJjRGp0dmxsb29fdmdTbEpVVWNfSUllX1hHX01IZWJuZlFDUE8tR1A3NFlZNnpMb1lxc3pYcmYzUHhGbzRPSEdSNlg5Q0VyY1JFdXFRZ19zbVgtTmVfVkZPU3g0ZV9aMm1mdjhZMzk2eXFPWVByMERtU2YxVzNFc18tdWRXTnVLRmt2SXFLem16NnNQSzdSMWZ1d09XdFZnZUYyZmZxY01McTFvb0RmMDZB?oc=5",
-    "published": "Sun, 29 Nov 2026 15:35:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Céline Schrama wint cabaretfestival Cameretten in amusante en actuele jubileumeditie",
-    "url": "https://www.volkskrant.nl/theater/celine-schrama-wint-cabaretfestival-cameretten-in-amusante-en-actuele-jubileumeditie~b582ad53/",
-    "published": "Sun, 29 Nov 2026 15:22:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Xandra Velzeboer wil dit seizoen met minder druk op het ijs staan en meer genieten – en wint evengoed in Shanghai",
-    "url": "https://www.volkskrant.nl/sport/xandra-velzeboer-wil-dit-seizoen-met-minder-druk-op-het-ijs-staan-en-meer-genieten-en-wint-evengoed-in-shanghai~bd1e3bc5/",
-    "published": "Sun, 29 Nov 2026 15:21:30 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Zelf was ik vooral bezig met het gepest worden, niet zozeer met de terminologie",
-    "url": "https://www.volkskrant.nl/columns-van-de-dag/zelf-was-ik-vooral-bezig-met-het-gepest-worden-niet-zozeer-met-de-terminologie~b4ea0efb/",
-    "published": "Sun, 29 Nov 2026 15:16:20 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "How Demand for Gold Is Fueling Tuberculosis",
-    "url": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
-    "published": "Sun, 29 Nov 2026 15:05:41 +0000"
-  },
-  {
-    "source": "Reuters",
-    "title": "Emerging markets will overtake developed economies by 2034, report says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
-    "published": "Sun, 29 Nov 2026 15:03:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Mike Love zag niets in het harmoniemodel, maar het creatieve brein bracht de ruziënde Beach Boys toch steeds weer bij elkaar",
-    "url": "https://www.volkskrant.nl/muziek/mike-love-zag-niets-in-het-harmoniemodel-maar-het-creatieve-brein-bracht-de-ruziende-beach-boys-toch-steeds-weer-bij-elkaar~b1839fb5/",
-    "published": "Sun, 29 Nov 2026 14:50:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Samsung werkt aan menselijke robot, maar niet iedereen lijkt daar blij mee",
-    "url": "https://www.volkskrant.nl/economie/samsung-werkt-aan-menselijke-robot-maar-niet-iedereen-lijkt-daar-blij-mee~b3cf5e44/",
-    "published": "Sun, 29 Nov 2026 14:46:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmtWVENkdzUwWUY2aU5DTllLSklrdEtFS3o4ekwwamJmWHY2d2tiNzNldk5CS3NETVFSX0VZckE5SWlmWkxwLXBYNldXVHJCMHc4VnBpNWI3VHFNYkZXbVd3dVJ1QV9aLWl0S1k4UFhEaEs4N2h6QlowM0Y2Z1VhTElUTFUtSlpyUXJBeTZNOWMtY3dsY1VCSGlFSVJ1ellKbGR5Y1VkWFJJcXV0UjdIYldCSEpXTkg0eGVISQ?oc=5",
-    "published": "Sun, 29 Nov 2026 14:35:44 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Bayern staat in brand: zelfs de bijnaam ‘FC Hollywood’ dekt de lading niet meer",
-    "url": "https://www.volkskrant.nl/sport/bayern-staat-in-brand-zelfs-de-bijnaam-fc-hollywood-dekt-de-lading-niet-meer~b0ead05e/",
-    "published": "Sun, 29 Nov 2026 14:32:00 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Albanië zet voor het eerst omstreden drones met traangas in om demonstranten uiteen te drijven",
-    "url": "https://www.volkskrant.nl/buitenland/albanie-zet-voor-het-eerst-omstreden-drones-met-traangas-in-om-demonstranten-uiteen-te-drijven~b407c67d/",
-    "published": "Sun, 29 Nov 2026 13:37:00 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
-    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-    "published": "Sun, 29 Nov 2026 13:33:07 +0000"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Gewonde bij schietincident rijdende auto N11 is 17-jarige jongen uit Den Haag",
-    "url": "https://www.volkskrant.nl/binnenland/gewonde-bij-schietincident-rijdende-auto-n11-is-17-jarige-jongen-uit-den-haag~bf35e9410/",
-    "published": "Sun, 29 Nov 2026 13:22:45 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc?oc=5",
-    "published": "Sun, 29 Nov 2026 13:15:39 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG1KQjBVN1dNUXZKZWZKWHRYQmI1WHp4ZVBYZnRBWXdJcEgzYmdFRHJjMEYxWDFFSXFHNzV4Ri1BdnN5dkJpT1FhZ05YZU5mMmhFQkpLSzRGODZMbHVGQXY0aUNoQ0pnbHNBeWxPeDBGOVo0VTRVMWNBNmFscGhZYUZLdGo0M3JLN2JXdDlfT2g5UEhFaGV2cUZVTU14dG91ejlNeDVJaWdiNFZEeVgyTjdMNlVVbVVaOWRkc1ZHS00wTzFpY0g2Tktaaw?oc=5",
-    "published": "Sun, 29 Nov 2026 13:11:43 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-    "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-    "published": "Sun, 29 Nov 2026 13:00:55 +0000"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Onder Xi Jinping worden in China diegenen vermorzeld die hij zelf heeft bevorderd",
-    "url": "https://www.volkskrant.nl/columns-van-de-dag/onder-xi-jinping-worden-in-china-diegenen-vermorzeld-die-hij-zelf-heeft-bevorderd~b1cecec2/",
-    "published": "Sun, 29 Nov 2026 13:00:15 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Ebola deaths in Congo exceed 6,000, government data show - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
-    "published": "Sun, 29 Nov 2026 12:25:57 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Swiss voters likely to accept looser rules on arms exports - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
-    "published": "Sun, 29 Nov 2026 12:06:09 GMT"
-  },
-  {
-    "source": "New York Times",
-    "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-    "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-    "published": "Sun, 29 Nov 2026 12:02:04 +0000"
-  },
-  {
-    "source": "Reuters",
-    "title": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0NwbTFZQ2U2cGc0YlhTWTBDQU9QeERiMDFyRWd3eW9PSTF5Rmc2Z0tNcFF6cjJaYm9ONWJPdHlZYUJ2MEh2WnE2azJibHhfWmF0SDcwdkNJcURJWUs4YXNmZXA3aGdGQTcyOUgtQWNqZkw1Uy1RY1k2Und0Z0NHd25CV05nVXluMzZmRXZTWmFNcHVTZmFrbzFXVldIS1M3dExwcEo1UFhpZWJyWnVzUk9uU0V0eHJ0UGs0?oc=5",
-    "published": "Sun, 29 Nov 2026 12:01:44 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Google haalt bakzeil in Wallonië: inspecteurs leggen bouw datacenter stil om ontbreken vergunning",
-    "url": "https://www.volkskrant.nl/buitenland/google-haalt-bakzeil-in-wallonie-inspecteurs-leggen-bouw-datacenter-stil-om-ontbreken-vergunning~bb9dfd7a/",
-    "published": "Sun, 29 Nov 2026 11:52:00 GMT"
-  },
-  {
-    "source": "The New Yorker",
-    "title": "How Tony Gilroy Wrote “Behemoth!”",
-    "url": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth",
-    "published": "Sun, 29 Nov 2026 11:00:00 +0000"
-  },
-  {
-    "source": "The New Yorker",
-    "title": "Play Laugh Lines: Sunday, November 29, 2026",
-    "url": "https://www.newyorker.com/puzzles-and-games-dept/laugh-lines/2026/11/29",
-    "published": "Sun, 29 Nov 2026 11:00:00 +0000"
-  },
-  {
-    "source": "The New Yorker",
-    "title": "Play Shuffalo: Sunday, November 29, 2026",
-    "url": "https://www.newyorker.com/puzzles-and-games-dept/shuffalo/2026/11/29",
-    "published": "Sun, 29 Nov 2026 11:00:00 +0000"
-  },
-  {
-    "source": "The New Yorker",
-    "title": "Play Catalogues: Sunday, November 29, 2026",
-    "url": "https://www.newyorker.com/puzzles-and-games-dept/catalogues/2026/11/29",
-    "published": "Sun, 29 Nov 2026 11:00:00 +0000"
-  },
-  {
-    "source": "Reuters",
-    "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
-    "published": "Sun, 29 Nov 2026 09:53:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5",
-    "published": "Sun, 29 Nov 2026 09:33:35 GMT"
-  },
-  {
-    "source": "de Volkskrant",
-    "title": "Yesilgöz is weer even uit de zorgen, maar dat geldt niet voor premier Jetten",
-    "url": "https://www.volkskrant.nl/columns-opinie/yesilgoz-is-weer-even-uit-de-zorgen-maar-dat-geldt-niet-voor-premier-jetten~bd851ba0/",
-    "published": "Sun, 29 Nov 2026 09:15:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5",
-    "published": "Sun, 29 Nov 2026 08:59:43 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-    "published": "Sun, 29 Nov 2026 08:28:00 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRjlkX0JTWGVEOG80WjBPTnBfR2paWDluRWFjcWtuYjI3dnFjQlpjRFZEeHM4enZJNEM0a0V6STVLMlpTdV9wUXRPWnlLT1RxYXBLd3VsRXFlU2dVVGR4Z1FXVWdueXdvZUtFbEEtWGlqbFVYdEtVZ0Q1WkUxbjhqUGlrYmVIbmR5b1dDVmtkUXB6M2lZZmtwRGhBZWplcDR0VzJCbDhRdWVQY2dpZ1kzMjM1c04yMllVQzFIRmIzQkFKaGlB?oc=5",
-    "published": "Sun, 29 Nov 2026 08:21:50 GMT"
-  },
-  {
-    "source": "Reuters",
-    "title": "India says VW's claim rivals import car parts the same way is 'misleading' - Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlBvZldRT0RzZXhpZ1hhMHRVOHB1Zy1tSkgxZDNHcVhHYzJTamZKM2dsV1JvSmQ2MmZseTl4NkZ6WG5GX2MxZUNhUDMwRGtDQVJWN3MyM2FYQzFKX3RERGNqSnBiU0RDNThjQmVvRW5WdTZUU001bGlHNTFVUUcyMTgtcmtjNXlwWWhyaHRRSlg3QzlaQm5iQ2c0RndCelpvNWV4Zw?oc=5",
-    "published": "Sun, 29 Nov 2026 07:29:00 GMT"
   }
 ]
