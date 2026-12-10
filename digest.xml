@@ -1,14 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
-<title>Daily MYRSS Digest</title><link>https://rtomassi.github.io/myrss/digest.xml</link><description>World affairs and two wind-down selections. Based on feeds collected on 9 December 2026 in the morning; later news may be absent. Nine selections within 48 hours; one older FTM selection to avoid repeating yesterday.</description><pubDate>Wed, 09 Dec 2026 17:08:23 GMT</pubDate>
-<item><title>de Volkskrant | European support for Ukraine concentrated among six donors</title><link>https://www.volkskrant.nl/buitenland/europa-heeft-amper-door-hoe-dichtbij-de-oorlog-tegen-oekraine-is-steun-komt-vooral-van-zes-grote-donorlanden~bce5edd1/</link><description>The newspaper argues that Europe underestimates the proximity of the war and that six major donor countries provide most support. RSS headline only.</description><pubDate>Wed, 09 Dec 2026 04:00:00 GMT</pubDate><guid isPermaLink="true">https://www.volkskrant.nl/buitenland/europa-heeft-amper-door-hoe-dichtbij-de-oorlog-tegen-oekraine-is-steun-komt-vooral-van-zes-grote-donorlanden~bce5edd1/</guid></item>
-<item><title>de Volkskrant | Syrian displacement declines as EU rejects most Syrian asylum claims</title><link>https://www.volkskrant.nl/buitenland/veel-minder-syriers-op-de-vlucht-meeste-syrische-asielaanvragen-in-eu-afgewezen~bc1b583c/</link><description>The newspaper reports fewer Syrians fleeing and a majority of Syrian asylum applications in the EU being rejected. RSS headline only.</description><pubDate>Wed, 09 Dec 2026 04:00:18 GMT</pubDate><guid isPermaLink="true">https://www.volkskrant.nl/buitenland/veel-minder-syriers-op-de-vlucht-meeste-syrische-asielaanvragen-in-eu-afgewezen~bc1b583c/</guid></item>
-<item><title>New York Times | Kenyan court overturns US health agreement</title><link>https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html</link><description>The High Court also found an agreement to share Kenyan citizens’ health data with the United States unconstitutional. RSS summary.</description><pubDate>Tue, 08 Dec 2026 22:09:15 GMT</pubDate><guid isPermaLink="true">https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html</guid></item>
-<item><title>New York Times | Dissent becomes riskier in Indonesia</title><link>https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html</link><description>The newspaper describes mounting consequences for criticism of President Prabowo Subianto’s government. RSS summary.</description><pubDate>Tue, 08 Dec 2026 10:02:32 GMT</pubDate><guid isPermaLink="true">https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html</guid></item>
-<item><title>Follow the Money | Environmental fraud case returns to court</title><link>https://www.ftm.nl/artikelen/quote-500-miljonair-staat-terecht-voor-milieufraude-krijgt-het-om-hem-nu-wel-in-de-cel</link><description>Dutch prosecutors are seeking a prison sentence on appeal in the case of wealthy businessman Peter Bakker. FTM examines lessons for environmental-crime enforcement. RSS summary.</description><pubDate>Wed, 09 Dec 2026 05:00:00 GMT</pubDate><guid isPermaLink="true">https://www.ftm.nl/artikelen/quote-500-miljonair-staat-terecht-voor-milieufraude-krijgt-het-om-hem-nu-wel-in-de-cel</guid></item>
-<item><title>Follow the Money | Food-market speculation puts farmers and consumers under pressure</title><link>https://www.ftm.nl/artikelen/speculeren-op-marktprijzen-graan-brengt-boeren-vs-in-het-nauw</link><description>FTM reports that maize prices fell 20% this autumn amid investor selling, and cites experts warning about algorithm-driven speculation. RSS summary; archive-window selection outside 48 hours.</description><pubDate>Mon, 07 Dec 2026 05:00:00 GMT</pubDate><guid isPermaLink="true">https://www.ftm.nl/artikelen/speculeren-op-marktprijzen-graan-brengt-boeren-vs-in-het-nauw</guid></item>
-<item><title>Reuters | Iraq faces resistance to militia disarmament</title><link>https://www.reuters.com/world/middle-east/iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now-2026-12-09/</link><description>Three politicians told Reuters that Baghdad agreed to allow Kataib Hezbollah to remain temporarily under government oversight; a senior military official disputed that account. Original Reuters reporting checked.</description><pubDate>Wed, 09 Dec 2026 06:09:12 GMT</pubDate><guid isPermaLink="true">https://www.reuters.com/world/middle-east/iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now-2026-12-09/</guid></item>
-<item><title>Reuters | Senate narrowly fails to block Saudi nuclear agreement</title><link>https://www.reuters.com/world/us/us-senate-blocks-bid-stop-trumps-saudi-nuclear-deal-2026-12-08/</link><description>The Senate voted 50–49 against advancing a measure to block civilian nuclear cooperation with Saudi Arabia. Opponents raised proliferation concerns and intend to revisit the issue. Original Reuters reporting checked.</description><pubDate>Tue, 08 Dec 2026 23:55:45 GMT</pubDate><guid isPermaLink="true">https://www.reuters.com/world/us/us-senate-blocks-bid-stop-trumps-saudi-nuclear-deal-2026-12-08/</guid></item>
-<item><title>The New Yorker | The thirteen best albums of 2026</title><link>https://www.newyorker.com/culture/2026-in-review/the-thirteen-best-albums-of-2026</link><description>Wind-down: Amanda Petrusich selects records that stood out for their expressive, challenging qualities. RSS summary.</description><pubDate>Tue, 08 Dec 2026 23:30:00 GMT</pubDate><guid isPermaLink="true">https://www.newyorker.com/culture/2026-in-review/the-thirteen-best-albums-of-2026</guid></item>
-<item><title>The New Yorker | The rise of the cyborg cockroaches</title><link>https://www.newyorker.com/science/elements/the-rise-of-the-cyborg-cockroaches</link><description>Wind-down: a science essay exploring the ethics of remotely controlling insects. RSS summary.</description><pubDate>Tue, 08 Dec 2026 17:29:54 GMT</pubDate><guid isPermaLink="true">https://www.newyorker.com/science/elements/the-rise-of-the-cyborg-cockroaches</guid></item>
-</channel></rss>
+<rss version="2.0">
+<channel>
+<title>MYRSS Daily World Affairs Digest</title>
+<link>https://rtomassi.github.io/myrss/digest.xml</link>
+<description>10 December 2026 — ten selections, two per publication. Based on the latest repository feeds and seven-day archive; collection mainly through this morning. One older FTM selection avoids yesterday’s repeats. Reuters original reporting checked; other items are RSS-based.</description>
+<pubDate>Thu, 10 Dec 2026 17:56:06 GMT</pubDate>
+<item>
+<title>de Volkskrant | US central bank raises rates despite presidential pressure</title>
+<link>https://www.volkskrant.nl/economie/amerikaanse-centrale-bank-verhoogt-opnieuw-de-rente-ondanks-druk-van-president-trump~b8ae1e7e/</link>
+<description>The newspaper reports another Federal Reserve rate increase despite pressure from President Trump. RSS headline only.</description>
+<pubDate>Wed, 09 Dec 2026 19:21:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/economie/amerikaanse-centrale-bank-verhoogt-opnieuw-de-rente-ondanks-druk-van-president-trump~b8ae1e7e/</guid>
+</item>
+<item>
+<title>de Volkskrant | US shutdown prevention bill fails in Senate</title>
+<link>https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/</link>
+<description>A measure intended to avert a government shutdown failed in the Senate, according to the newspaper&apos;s liveblog headline. RSS headline only; later developments not checked.</description>
+<pubDate>Thu, 10 Dec 2026 02:30:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/</guid>
+</item>
+<item>
+<title>New York Times | Pakistan and Afghanistan exchange strikes</title>
+<link>https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html</link>
+<description>An insurgent attack on a major Pakistani mining project has intensified cross-border hostilities and extended the conflict into another region, the newspaper reports. RSS summary.</description>
+<pubDate>Wed, 09 Dec 2026 21:14:57 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html</guid>
+</item>
+<item>
+<title>New York Times | Hamas reasserts control in Gaza</title>
+<link>https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html</link>
+<description>Residents and officials describe coercive fundraising and renewed efforts by Hamas to impose its authority despite its wartime losses. RSS summary.</description>
+<pubDate>Wed, 09 Dec 2026 19:28:17 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html</guid>
+</item>
+<item>
+<title>Follow the Money | Emirati surveillance technology expands into Europe</title>
+<link>https://www.ftm.nl/artikelen/geheimzinnig-surveillancebedrijf-uit-de-emiraten-richt-pijlen-op-europa</link>
+<description>FTM examines Presight AI&apos;s international expansion, including a $118 million agreement with Albania. RSS summary.</description>
+<pubDate>Thu, 10 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/geheimzinnig-surveillancebedrijf-uit-de-emiraten-richt-pijlen-op-europa</guid>
+</item>
+<item>
+<title>Follow the Money | Fake website checks steal passwords</title>
+<link>https://www.ftm.nl/artikelen/nepcontroles-op-websites-van-kleine-ondernemers-stelen-wachtwoorden-van-bezoekers</link>
+<description>FTM reports that fraudulent verification prompts on small-business websites steal visitors&apos; passwords, with a trail leading to a Russian-language forum. RSS summary; archive-window selection outside 48 hours.</description>
+<pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/nepcontroles-op-websites-van-kleine-ondernemers-stelen-wachtwoorden-van-bezoekers</guid>
+</item>
+<item>
+<title>Reuters | EU agrees provisional military mobility rules</title>
+<link>https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/</link>
+<description>A provisional agreement would simplify cross-border military transport and require certain permits within five days, while preserving national authority over movements. Original Reuters reporting checked.</description>
+<pubDate>Thu, 10 Dec 2026 03:46:15 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/</guid>
+</item>
+<item>
+<title>Reuters | EU reaches digital euro legislative agreement</title>
+<link>https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/</link>
+<description>EU negotiators agreed on a framework for digital payments and cash protections. Formal approval is still needed, and the ECB will determine the launch date. Original Reuters reporting checked.</description>
+<pubDate>Thu, 10 Dec 2026 01:54:46 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/</guid>
+</item>
+<item>
+<title>The New Yorker | John Coltrane’s spiritual journey</title>
+<link>https://www.newyorker.com/culture/the-front-row/john-coltranes-fearsome-spiritual-journey</link>
+<description>Wind-down: newly released unofficial recordings illuminate the saxophonist&apos;s artistic and philosophical development in his centenary year. RSS summary.</description>
+<pubDate>Wed, 09 Dec 2026 23:24:18 GMT</pubDate>
+<guid isPermaLink="true">https://www.newyorker.com/culture/the-front-row/john-coltranes-fearsome-spiritual-journey</guid>
+</item>
+<item>
+<title>The New Yorker | The best books of 2026</title>
+<link>https://www.newyorker.com/best-books-2026</link>
+<description>Wind-down: the magazine&apos;s editors and critics select notable fiction, poetry and nonfiction from the year. RSS summary.</description>
+<pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.newyorker.com/best-books-2026</guid>
+</item>
+</channel>
+</rss>
