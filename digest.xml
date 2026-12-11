@@ -3,77 +3,77 @@
 <channel>
 <title>MYRSS Daily World Affairs Digest</title>
 <link>https://rtomassi.github.io/myrss/digest.xml</link>
-<description>10 December 2026 — ten selections, two per publication. Based on the latest repository feeds and seven-day archive; collection mainly through this morning. One older FTM selection avoids yesterday’s repeats. Reuters original reporting checked; other items are RSS-based.</description>
-<pubDate>Thu, 10 Dec 2026 17:56:06 GMT</pubDate>
+<description>11 December 2026 — ten selections, two per publication. Based on repository feeds and seven-day archive, primarily collected this morning. One older FTM selection avoids yesterday’s repeats. Reuters original reporting checked; other items are RSS-based.</description>
+<pubDate>Fri, 11 Dec 2026 17:08:06 GMT</pubDate>
 <item>
-<title>de Volkskrant | US central bank raises rates despite presidential pressure</title>
-<link>https://www.volkskrant.nl/economie/amerikaanse-centrale-bank-verhoogt-opnieuw-de-rente-ondanks-druk-van-president-trump~b8ae1e7e/</link>
-<description>The newspaper reports another Federal Reserve rate increase despite pressure from President Trump. RSS headline only.</description>
-<pubDate>Wed, 09 Dec 2026 19:21:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/economie/amerikaanse-centrale-bank-verhoogt-opnieuw-de-rente-ondanks-druk-van-president-trump~b8ae1e7e/</guid>
+<title>de Volkskrant | Ukraine’s central bank governor resigns</title>
+<link>https://www.volkskrant.nl/buitenland/gouverneur-oekraiense-centrale-bank-stapt-op-vanwege-spanningen-met-zelensky~b6fb5c65/</link>
+<description>The newspaper attributes the resignation to tensions with President Zelensky. RSS headline only.</description>
+<pubDate>Fri, 11 Dec 2026 05:30:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/gouverneur-oekraiense-centrale-bank-stapt-op-vanwege-spanningen-met-zelensky~b6fb5c65/</guid>
 </item>
 <item>
-<title>de Volkskrant | US shutdown prevention bill fails in Senate</title>
-<link>https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/</link>
-<description>A measure intended to avert a government shutdown failed in the Senate, according to the newspaper&apos;s liveblog headline. RSS headline only; later developments not checked.</description>
-<pubDate>Thu, 10 Dec 2026 02:30:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/</guid>
+<title>de Volkskrant | EU long-term budget negotiations delayed</title>
+<link>https://www.volkskrant.nl/politiek/eindstrijd-eu-meerjarenbegroting-uitgesteld-costa-zeer-ontzet~bdc8bb06/</link>
+<description>The newspaper reports that the final phase of negotiations has been postponed, drawing a strongly negative reaction from European Council President Costa. RSS headline only.</description>
+<pubDate>Thu, 10 Dec 2026 18:27:17 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/politiek/eindstrijd-eu-meerjarenbegroting-uitgesteld-costa-zeer-ontzet~bdc8bb06/</guid>
 </item>
 <item>
-<title>New York Times | Pakistan and Afghanistan exchange strikes</title>
-<link>https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html</link>
-<description>An insurgent attack on a major Pakistani mining project has intensified cross-border hostilities and extended the conflict into another region, the newspaper reports. RSS summary.</description>
-<pubDate>Wed, 09 Dec 2026 21:14:57 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html</guid>
+<title>New York Times | Eisenkot replaces Netanyahu</title>
+<link>https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government</link>
+<description>The newspaper reports that former military chief Gadi Eisenkot has formed a minority government and become Israel’s prime minister. RSS summary.</description>
+<pubDate>Fri, 11 Dec 2026 03:09:44 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government</guid>
 </item>
 <item>
-<title>New York Times | Hamas reasserts control in Gaza</title>
-<link>https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html</link>
-<description>Residents and officials describe coercive fundraising and renewed efforts by Hamas to impose its authority despite its wartime losses. RSS summary.</description>
-<pubDate>Wed, 09 Dec 2026 19:28:17 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html</guid>
+<title>New York Times | Canada plans foreign intelligence agency</title>
+<link>https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html</link>
+<description>Carney announced plans to establish Canada’s first foreign spy agency as part of intelligence modernisation amid deteriorating US relations. RSS summary.</description>
+<pubDate>Thu, 10 Dec 2026 20:36:03 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html</guid>
 </item>
 <item>
-<title>Follow the Money | Emirati surveillance technology expands into Europe</title>
-<link>https://www.ftm.nl/artikelen/geheimzinnig-surveillancebedrijf-uit-de-emiraten-richt-pijlen-op-europa</link>
-<description>FTM examines Presight AI&apos;s international expansion, including a $118 million agreement with Albania. RSS summary.</description>
-<pubDate>Thu, 10 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/geheimzinnig-surveillancebedrijf-uit-de-emiraten-richt-pijlen-op-europa</guid>
+<title>Follow the Money | Dutch seed potatoes reach Russia indirectly</title>
+<link>https://www.ftm.nl/artikelen/nederland-helpt-poetin-lege-schappen-voorkomen-door-export-superaardappelen</link>
+<description>FTM traces Dutch seed potatoes reaching Russia through countries including Kyrgyzstan despite Russia’s import ban, with unintended assistance from the Dutch embassy. RSS summary.</description>
+<pubDate>Fri, 11 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/nederland-helpt-poetin-lege-schappen-voorkomen-door-export-superaardappelen</guid>
 </item>
 <item>
-<title>Follow the Money | Fake website checks steal passwords</title>
-<link>https://www.ftm.nl/artikelen/nepcontroles-op-websites-van-kleine-ondernemers-stelen-wachtwoorden-van-bezoekers</link>
-<description>FTM reports that fraudulent verification prompts on small-business websites steal visitors&apos; passwords, with a trail leading to a Russian-language forum. RSS summary; archive-window selection outside 48 hours.</description>
-<pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/nepcontroles-op-websites-van-kleine-ondernemers-stelen-wachtwoorden-van-bezoekers</guid>
+<title>Follow the Money | Dutch prosecutors pursue biodiesel fraud case on appeal</title>
+<link>https://www.ftm.nl/artikelen/quote-500-miljonair-staat-terecht-voor-milieufraude-krijgt-het-om-hem-nu-wel-in-de-cel</link>
+<description>FTM examines prosecutors’ attempt to secure a prison sentence for Peter Bakker in a biodiesel fraud case and lessons for environmental enforcement. RSS summary; older archive-window selection.</description>
+<pubDate>Wed, 09 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/quote-500-miljonair-staat-terecht-voor-milieufraude-krijgt-het-om-hem-nu-wel-in-de-cel</guid>
 </item>
 <item>
-<title>Reuters | EU agrees provisional military mobility rules</title>
-<link>https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/</link>
-<description>A provisional agreement would simplify cross-border military transport and require certain permits within five days, while preserving national authority over movements. Original Reuters reporting checked.</description>
-<pubDate>Thu, 10 Dec 2026 03:46:15 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/eu-agrees-deal-speed-movement-troops-military-equipment-across-bloc-2026-12-10/</guid>
+<title>Reuters | Thai government survives confidence vote</title>
+<link>https://www.reuters.com/world/asia-pacific/thailands-parliament-convenes-no-confidence-vote-against-pm-17-ministers-2026-12-11/</link>
+<description>Anutin and 17 ministers survived a parliamentary challenge; the prime minister received 346 votes in the 499-seat lower house. The government rejected opposition allegations of misconduct. Original Reuters reporting checked.</description>
+<pubDate>Fri, 11 Dec 2026 05:04:54 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/thailands-parliament-convenes-no-confidence-vote-against-pm-17-ministers-2026-12-11/</guid>
 </item>
 <item>
-<title>Reuters | EU reaches digital euro legislative agreement</title>
-<link>https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/</link>
-<description>EU negotiators agreed on a framework for digital payments and cash protections. Formal approval is still needed, and the ECB will determine the launch date. Original Reuters reporting checked.</description>
-<pubDate>Thu, 10 Dec 2026 01:54:46 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/</guid>
+<title>Reuters | Japan attracts overseas bond investors</title>
+<link>https://www.reuters.com/business/finance/japan-wins-new-foreign-bond-buyers-loses-some-shelter-global-shocks-2026-12-11/</link>
+<description>Foreign buyers are helping replace demand as Japan’s central bank reduces its market presence, but their growing role leaves borrowing costs more vulnerable to international shocks. Original Reuters reporting checked.</description>
+<pubDate>Fri, 11 Dec 2026 07:04:01 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/business/finance/japan-wins-new-foreign-bond-buyers-loses-some-shelter-global-shocks-2026-12-11/</guid>
 </item>
 <item>
-<title>The New Yorker | John Coltrane’s spiritual journey</title>
-<link>https://www.newyorker.com/culture/the-front-row/john-coltranes-fearsome-spiritual-journey</link>
-<description>Wind-down: newly released unofficial recordings illuminate the saxophonist&apos;s artistic and philosophical development in his centenary year. RSS summary.</description>
-<pubDate>Wed, 09 Dec 2026 23:24:18 GMT</pubDate>
-<guid isPermaLink="true">https://www.newyorker.com/culture/the-front-row/john-coltranes-fearsome-spiritual-journey</guid>
+<title>The New Yorker | Shakespeare on the dance floor</title>
+<link>https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway</link>
+<description>Wind-down: a theatre review contrasts Jamie Lloyd’s playful Shakespeare adaptation with Suzie Miller’s intense Inter Alia. RSS summary.</description>
+<pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway</guid>
 </item>
 <item>
-<title>The New Yorker | The best books of 2026</title>
-<link>https://www.newyorker.com/best-books-2026</link>
-<description>Wind-down: the magazine&apos;s editors and critics select notable fiction, poetry and nonfiction from the year. RSS summary.</description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.newyorker.com/best-books-2026</guid>
+<title>The New Yorker | The Holiday finds a second life</title>
+<link>https://www.newyorker.com/culture/the-lede/the-unexpected-second-life-of-nancy-meyerss-the-holiday</link>
+<description>Wind-down: a cultural essay revisits the once-panned Christmas romantic comedy through the lens of contemporary loneliness. RSS summary.</description>
+<pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.newyorker.com/culture/the-lede/the-unexpected-second-life-of-nancy-meyerss-the-holiday</guid>
 </item>
 </channel>
 </rss>
