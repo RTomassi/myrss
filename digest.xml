@@ -1,77 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-<title>MYRSS Daily World Affairs Digest</title>
-<link>https://rtomassi.github.io/myrss/digest.xml</link>
-<description>12 December 2026 — ten selections, two per publication. Based on the seven-day archive and morning RSS feeds. One older FTM investigation included to avoid yesterday’s repeats. Reuters original reporting checked; other items are RSS-based.</description>
-<pubDate>Sat, 12 Dec 2026 17:35:33 GMT</pubDate>
+<title>MYRSS Daily World Affairs</title>
+<link>https://rtomassi.github.io/myrss/</link>
+<description>13 December 2026: ten selections from five publications, including two wind-down reads. Feed coverage primarily reflects morning collection; one older FTM selection. Publication dates follow source feeds.</description>
+<pubDate>Sun, 13 Dec 2026 17:54:47 GMT</pubDate>
 <item>
-<title>de Volkskrant | Tanker struck in Strait of Hormuz</title>
-<link>https://www.volkskrant.nl/buitenland/tanker-in-straat-van-hormuz-geraakt-door-onbekend-projectiel~b47f835a/</link>
-<description>The newspaper reports that an unidentified projectile struck a tanker in the strategic shipping passage. RSS headline only.</description>
-<pubDate>Sat, 12 Dec 2026 04:41:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/tanker-in-straat-van-hormuz-geraakt-door-onbekend-projectiel~b47f835a/</guid>
+<title>de Volkskrant | US pressure on Zelensky</title>
+<link>https://www.volkskrant.nl/buitenland/ft-amerikaanse-president-valt-in-telefoongesprek-uit-naar-zelensky-wil-dat-die-naar-moskou-gaat~b6fb5c65/</link>
+<description>De Volkskrant cites the Financial Times as reporting that the US president berated Zelensky during a call and wanted him to travel to Moscow. RSS headline only; underlying FT report not independently checked.</description>
+<pubDate>Sun, 13 Dec 2026 07:09:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/ft-amerikaanse-president-valt-in-telefoongesprek-uit-naar-zelensky-wil-dat-die-naar-moskou-gaat~b6fb5c65/</guid>
 </item>
 <item>
-<title>de Volkskrant | EU emissions trading talks stall</title>
-<link>https://www.volkskrant.nl/buitenland/geen-akkoord-over-herziening-eu-emissiehandelssysteem~b76d2ca7/</link>
-<description>Negotiators have not reached agreement on revising the EU emissions trading system. RSS headline only.</description>
-<pubDate>Sat, 12 Dec 2026 01:58:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/geen-akkoord-over-herziening-eu-emissiehandelssysteem~b76d2ca7/</guid>
+<title>de Volkskrant | Suspected railway sabotage</title>
+<link>https://www.volkskrant.nl/binnenland/vermoedelijke-sabotage-op-nieuwe-treinverbinding-naar-duitsland~b5134a14/</link>
+<description>The newspaper reports suspected sabotage affecting a new rail connection to Germany. Attribution and cause remain unconfirmed in the available headline. RSS headline only.</description>
+<pubDate>Sun, 13 Dec 2026 06:26:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/binnenland/vermoedelijke-sabotage-op-nieuwe-treinverbinding-naar-duitsland~b5134a14/</guid>
 </item>
 <item>
-<title>New York Times | Holiday ceasefire announced for Ukraine</title>
-<link>https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html</link>
-<description>Trump and the Kremlin announced a temporary holiday truce and details of a substantial prisoner exchange; Zelensky expressed support. RSS summary.</description>
-<pubDate>Fri, 11 Dec 2026 21:05:26 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html</guid>
+<title>New York Times | Belgian government falls</title>
+<link>https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-wever-resigns.html</link>
+<description>Belgium’s king accepted Prime Minister Bart De Wever’s resignation on Saturday after budget difficulties brought down the government. RSS summary.</description>
+<pubDate>Sat, 12 Dec 2026 17:38:54 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-wever-resigns.html</guid>
 </item>
 <item>
-<title>New York Times | US presses Cuban leaders to leave</title>
-<link>https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html</link>
-<description>Washington is increasing pressure on Cuba’s leadership to go into exile, but Cuban leaders reportedly doubt the threat of an invasion. RSS summary.</description>
-<pubDate>Fri, 11 Dec 2026 16:44:01 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html</guid>
+<title>New York Times | Venezuela’s oil and political power</title>
+<link>https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html</link>
+<description>The Times examines billionaire Alejandro Betancourt’s role in opposing the Venezuelan government after building his fortune working with it, and an oil deal that opens access for the US. RSS summary.</description>
+<pubDate>Sat, 12 Dec 2026 22:40:27 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html</guid>
 </item>
 <item>
-<title>Follow the Money | Dutch ministries seek grid priority for data centres</title>
-<link>https://www.ftm.nl/artikelen/overheden-willen-voorrang-op-het-stroomnet-voor-hun-datacenters-en-strijden-daarvoor-bij-de-rechter</link>
-<description>Government departments have gone to court over access to the congested electricity grid, arguing that reliance on overseas or commercial facilities threatens digital autonomy. RSS summary.</description>
-<pubDate>Sat, 12 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/overheden-willen-voorrang-op-het-stroomnet-voor-hun-datacenters-en-strijden-daarvoor-bij-de-rechter</guid>
+<title>Follow the Money | Scrutinising data-centre expansion</title>
+<link>https://www.ftm.nl/artikelen/ftm-interviewt-christiaan-van-veen</link>
+<description>A human-rights lawyer challenges the justification for rapid data-centre expansion in an FTM interview. Podcast article; RSS headline only.</description>
+<pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/ftm-interviewt-christiaan-van-veen</guid>
 </item>
 <item>
-<title>Follow the Money | Food-price speculation squeezes farmers and consumers</title>
-<link>https://www.ftm.nl/artikelen/speculeren-op-marktprijzen-graan-brengt-boeren-vs-in-het-nauw</link>
-<description>FTM examines algorithm-driven commodity trading and a sharp autumn fall in maize prices following speculative buying. Experts warn of consequences for producers and consumers. RSS summary; older archive selection to avoid yesterday’s repeats.</description>
-<pubDate>Mon, 07 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/speculeren-op-marktprijzen-graan-brengt-boeren-vs-in-het-nauw</guid>
+<title>Follow the Money | Dutch potatoes reach Russia indirectly</title>
+<link>https://www.ftm.nl/artikelen/nederland-helpt-poetin-lege-schappen-voorkomen-door-export-superaardappelen</link>
+<description>FTM describes how Dutch seed potatoes reach Russian farms through countries such as Kyrgyzstan despite Russia’s import ban, with unintended assistance from the Dutch embassy. RSS summary; older archive selection.</description>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0100</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/nederland-helpt-poetin-lege-schappen-voorkomen-door-export-superaardappelen</guid>
 </item>
 <item>
-<title>Reuters | IMF approves $1.2 billion for Pakistan</title>
-<link>https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/</link>
-<description>The IMF approved funding following reviews of two lending programmes, while warning that energy prices, geopolitical tensions and tighter financial conditions threaten stability. Original Reuters reporting checked.</description>
-<pubDate>Sat, 12 Dec 2026 01:25:43 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/imf-clears-12-billion-pakistan-2026-12-12/</guid>
+<title>Reuters | Canada and India conclude trade negotiations</title>
+<link>https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/</link>
+<description>The agreement would lower or remove tariffs covering 95% of bilateral trade, according to Carney, and includes agricultural concessions and investment opportunities. Ratification remains pending. Reuters reporting checked, including syndicated full text.</description>
+<pubDate>Sun, 13 Dec 2026 01:17:25 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/</guid>
 </item>
 <item>
-<title>Reuters | Japan announces $410 billion defence plan</title>
-<link>https://www.reuters.com/world/asia-pacific/japan-sets-410-billion-defence-plan-us-presses-allies-more-2026-12-11/</link>
-<description>Japan’s five-year plan raises planned military expenditure by 54% compared with its predecessor, amid regional security concerns and US pressure for greater allied spending. Original Reuters reporting checked.</description>
-<pubDate>Fri, 11 Dec 2026 13:57:11 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/japan-sets-410-billion-defence-plan-us-presses-allies-more-2026-12-11/</guid>
+<title>Reuters | Haiti evacuates residents amid gang fighting</title>
+<link>https://www.reuters.com/world/americas/haitians-fleeing-gang-violence-ferried-safety-fighting-displaces-thousands-2026-12-13/</link>
+<description>Authorities evacuated residents of Carrefour amid an offensive by Haitian and Salvadoran forces. The IOM recorded over 2,800 displaced people between 1 and 9 December; residents fear inadequate support. Original Reuters reporting checked.</description>
+<pubDate>Sun, 13 Dec 2026 00:08:32 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/americas/haitians-fleeing-gang-violence-ferried-safety-fighting-displaces-thousands-2026-12-13/</guid>
 </item>
 <item>
-<title>The New Yorker | Yo La Tengo’s holiday tradition</title>
-<link>https://www.newyorker.com/culture/persons-of-interest/yo-la-tengos-songs-are-never-done</link>
-<description>Wind-down: a profile explores the band’s annual eight-night Hanukkah residency and the endurance required to sustain it. RSS summary.</description>
-<pubDate>Fri, 11 Dec 2026 20:38:53 GMT</pubDate>
-<guid isPermaLink="true">https://www.newyorker.com/culture/persons-of-interest/yo-la-tengos-songs-are-never-done</guid>
+<title>The New Yorker | Remembering Chris Adrian</title>
+<link>https://www.newyorker.com/culture/postscript/remembering-chris-adrian-the-novelist-and-doctor</link>
+<description>Wind-down: Nathan Englander remembers a novelist, doctor and friend whose imaginative fiction accompanied a career caring for seriously ill children. RSS summary.</description>
+<pubDate>Sat, 12 Dec 2026 11:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.newyorker.com/culture/postscript/remembering-chris-adrian-the-novelist-and-doctor</guid>
 </item>
 <item>
-<title>The New Yorker | Mike Leigh’s Tender Loving Care</title>
-<link>https://www.newyorker.com/culture/the-current-cinema/the-bittersweet-balm-of-mike-leighs-tender-loving-care</link>
-<description>Wind-down: a film review explores how four characters confront uncertainty with humour, warmth and grace in what may be Leigh’s final film. RSS summary.</description>
-<pubDate>Fri, 11 Dec 2026 19:39:22 GMT</pubDate>
-<guid isPermaLink="true">https://www.newyorker.com/culture/the-current-cinema/the-bittersweet-balm-of-mike-leighs-tender-loving-care</guid>
+<title>The New Yorker | The making of Martin Luther King Jr.’s dream</title>
+<link>https://www.newyorker.com/magazine/2026/12/21/the-making-of-martin-luther-king-jrs-dream</link>
+<description>Wind-down: Charles Bethea explores the discovery of a handwritten draft of King’s historic speech in the desk of Xernona Clayton’s late husband. RSS summary.</description>
+<pubDate>Sat, 12 Dec 2026 11:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.newyorker.com/magazine/2026/12/21/the-making-of-martin-luther-king-jrs-dream</guid>
 </item>
 </channel></rss>
