@@ -1,77 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel>
-<title>MYRSS Daily World Affairs</title>
-<link>https://rtomassi.github.io/myrss/</link>
-<description>15 December 2026: ten selections from five publications, including two wind-down reads. Morning feed coverage; one older FTM archive selection. Dates follow source feeds; Reuters reporting checked, other entries based on RSS.</description>
-<pubDate>Tue, 15 Dec 2026 17:17:12 GMT</pubDate>
+<rss version="2.0">
+<channel>
+<title>MYRSS Daily Digest</title>
+<link>https://github.com/RTomassi/myrss</link>
+<description>16 December 2026: eight world-affairs selections and one Aftermath wind-down. All quotas met. World-affairs coverage reflects the available morning feeds and seven-day archive; Aftermath is a retrospective selection.</description>
+<pubDate>Wed, 16 Dec 2026 17:37:51 GMT</pubDate>
 <item>
-<title>de Volkskrant | Nigeria’s opposition leader alleges assassination attempt</title>
-<link>https://www.volkskrant.nl/buitenland/nigeriaanse-oppositieleider-abubakar-zegt-doelwit-te-zijn-geweest-van-moordaanslag~b657f994/</link>
-<description>Abubakar says he was the target of an assassination attempt. The allegation is not independently verified here. RSS headline only.</description>
-<pubDate>Mon, 14 Dec 2026 17:45:24 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/nigeriaanse-oppositieleider-abubakar-zegt-doelwit-te-zijn-geweest-van-moordaanslag~b657f994/</guid>
+<title>de Volkskrant | Russian fossil-fuel exports fall to multi-year low</title>
+<link>https://www.volkskrant.nl/buitenland/poetin-krijgt-fossiele-brandstoffen-slecht-verkocht-export-op-laagste-punt-in-jaren~bbbeebc20/</link>
+<description>The newspaper reports that Russian fossil-fuel exports have fallen to their lowest level in years. RSS headline only.</description>
+<pubDate>Wed, 16 Dec 2026 04:00:31 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/poetin-krijgt-fossiele-brandstoffen-slecht-verkocht-export-op-laagste-punt-in-jaren~bbbeebc20/</guid>
 </item>
 <item>
-<title>de Volkskrant | Saudi Arabia intercepts Houthi missile</title>
-<link>https://www.volkskrant.nl/buitenland/zware-explosie-in-riyad-saoedi-arabie-onderschept-houthi-raket~b6440ed1/</link>
-<description>The newspaper reports an explosion in Riyadh and a Saudi interception of a Houthi missile. RSS headline only.</description>
-<pubDate>Tue, 15 Dec 2026 01:23:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/zware-explosie-in-riyad-saoedi-arabie-onderschept-houthi-raket~b6440ed1/</guid>
+<title>de Volkskrant | EU moves on workers’ right to disconnect</title>
+<link>https://www.volkskrant.nl/economie/brussel-legt-rechten-werknemers-vast-op-onbereikbaarheid-en-menselijke-controle-bij-algoritmes~b6b9c50a9/</link>
+<description>Brussels is establishing workers’ rights to disconnect and to human oversight of algorithms, according to the newspaper. RSS headline only.</description>
+<pubDate>Tue, 15 Dec 2026 18:16:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/economie/brussel-legt-rechten-werknemers-vast-op-onbereikbaarheid-en-menselijke-controle-bij-algoritmes~b6b9c50a9/</guid>
 </item>
 <item>
-<title>New York Times | Israel opens inquiry into October 7</title>
-<link>https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html</link>
-<description>Prime Minister Gadi Eisenkot has acted on a campaign pledge to investigate the events, including Benjamin Netanyahu’s conduct in office. RSS summary.</description>
-<pubDate>Mon, 14 Dec 2026 19:07:40 +0000</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html</guid>
+<title>New York Times | Russia and Ukraine begin record prisoner exchange</title>
+<link>https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html</link>
+<description>The US-brokered exchange is expected to return more than 3,000 prisoners. RSS summary.</description>
+<pubDate>Tue, 15 Dec 2026 21:50:06 +0000</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html</guid>
 </item>
 <item>
-<title>New York Times | European industry faces renewed Chinese competition</title>
-<link>https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html</link>
-<description>Brussels is seeking ways to protect European industry from mounting Chinese competition. RSS summary; article dated 14 December, feed timestamp 15 December.</description>
-<pubDate>Tue, 15 Dec 2026 00:22:51 +0000</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html</guid>
+<title>New York Times | Venezuela pardons more than 1,000 people</title>
+<link>https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html</link>
+<description>A decree freed hundreds of detainees before Christmas, including political prisoners. Rights advocates caution that the machinery of repression remains in place. RSS summary.</description>
+<pubDate>Tue, 15 Dec 2026 16:20:26 +0000</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html</guid>
 </item>
 <item>
-<title>Follow the Money | Dutch-owned subsidiary linked to sanctioned Russian tanker</title>
-<link>https://www.ftm.nl/artikelen/dit-nederlandse-bedrijf-levert-diensten-aan-russische-schaduwvloot-tanker</link>
-<description>FTM and Dossier Center report that staff of a Russian subsidiary wholly owned by Dutch firm Saybolt have worked aboard a sanctioned oil tanker for months. The investigation raises sanctions-compliance questions. RSS summary.</description>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/dit-nederlandse-bedrijf-levert-diensten-aan-russische-schaduwvloot-tanker</guid>
+<title>Follow the Money | Counterfeit Banksy works flood the art market</title>
+<link>https://www.ftm.nl/artikelen/nep-banksys-overspoelen-de-kunstmarkt-ook-in-nederland</link>
+<description>FTM examined more than a thousand works offered as authentic Banksys and found most were counterfeit, including offerings on the Dutch market. RSS summary.</description>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/nep-banksys-overspoelen-de-kunstmarkt-ook-in-nederland</guid>
 </item>
 <item>
-<title>Follow the Money | UAE surveillance technology expands into Europe</title>
-<link>https://www.ftm.nl/artikelen/geheimzinnig-surveillancebedrijf-uit-de-emiraten-richt-pijlen-op-europa</link>
-<description>FTM reports that Albania signed a $118 million contract with Emirati surveillance technology company Presight AI. RSS summary; older archive selection (10 December), chosen to avoid repeating yesterday’s FTM articles.</description>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/geheimzinnig-surveillancebedrijf-uit-de-emiraten-richt-pijlen-op-europa</guid>
+<title>Follow the Money | Ten questions about China’s new space weapon</title>
+<link>https://www.ftm.nl/artikelen/tien-vragen-en-antwoorden-over-het-nieuwe-chinese-ruimtewapen</link>
+<description>An explainer on the reported new Chinese space weapon. RSS headline only; technical claims have not been independently checked.</description>
+<pubDate>Tue, 15 Dec 2026 09:00:00 +0100</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/tien-vragen-en-antwoorden-over-het-nieuwe-chinese-ruimtewapen</guid>
 </item>
 <item>
-<title>Reuters | India and US agree interim trade pact</title>
-<link>https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/</link>
-<description>The countries aim to reach $500 billion in annual bilateral trade by 2030. India expects a 17% US base tariff; implementation awaits final signatures and domestic procedures. Original Reuters reporting checked; article dated 14 December, feed timestamp 15 December.</description>
-<pubDate>Tue, 15 Dec 2026 07:17:21 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/</guid>
+<title>Reuters | Inspur-linked suppliers shipped $4 billion in servers to ByteDance</title>
+<link>https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/</link>
+<description>Reuters’ analysis of shipping records raises questions about the reach of US chip export controls. ByteDance says it complies with applicable laws. Original Reuters article metadata and reporting summary checked.</description>
+<pubDate>Wed, 16 Dec 2026 05:17:48 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/</guid>
 </item>
 <item>
-<title>Reuters | Indonesia considers raising subsidised fuel prices</title>
-<link>https://www.reuters.com/business/energy/indonesia-weighs-fuel-price-hike-up-30-subsidy-bill-bites-sources-say-2026-12-15/</link>
-<description>Three sources say Jakarta is considering increases of up to 30% next year as subsidy costs strain public finances. No final decision has been reported; the political risk is substantial. Original Reuters reporting checked.</description>
-<pubDate>Tue, 15 Dec 2026 04:46:15 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/business/energy/indonesia-weighs-fuel-price-hike-up-30-subsidy-bill-bites-sources-say-2026-12-15/</guid>
+<title>Reuters | US Democrats prepare investigations into Trump’s pardons and alleged corruption</title>
+<link>https://www.reuters.com/legal/government/democrats-gear-up-confrontation-with-trump-over-pardons-corruption-2026-12-15/</link>
+<description>Incoming House Judiciary chair Jamie Raskin plans investigations into alleged misuse of pardons and personal enrichment, using subpoenas, legislation and litigation. These are allegations, not established findings. Original Reuters reporting checked; feed updated 16 December.</description>
+<pubDate>Tue, 15 Dec 2026 22:54:28 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/legal/government/democrats-gear-up-confrontation-with-trump-over-pardons-corruption-2026-12-15/</guid>
 </item>
 <item>
-<title>The New Yorker | The best podcasts of 2026</title>
-<link>https://www.newyorker.com/culture/2026-in-review/the-best-podcasts-of-2026</link>
-<description>Wind-down: Sarah Larson surveys a year of documentary audio and human storytelling despite industry cuts and a shift towards video. RSS summary.</description>
-<pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.newyorker.com/culture/2026-in-review/the-best-podcasts-of-2026</guid>
+<title>Aftermath | Damn, Foundation, Where Have You/I Been All This Time</title>
+<link>https://aftermath.site/foundation-city-builder-review-impressions/</link>
+<description>Wind-down: Luke Plunkett revisits a medieval city-builder whose inhabitants construct their own houses and paths, making urban development feel organic rather than micromanaged. Public full article checked. Published 16 November; RSS timestamp represents the date only.</description>
+<pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://aftermath.site/foundation-city-builder-review-impressions/</guid>
 </item>
-<item>
-<title>The New Yorker | Oxford Street is for the people</title>
-<link>https://www.newyorker.com/magazine/2026/12/21/oxford-street-is-for-the-people</link>
-<description>Wind-down: a London postcard follows two designers of Oxford Street’s pedestrianisation as they reflect on the newly vehicle-free shopping street. RSS summary.</description>
-<pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.newyorker.com/magazine/2026/12/21/oxford-street-is-for-the-people</guid>
-</item>
-</channel></rss>
+</channel>
+</rss>
