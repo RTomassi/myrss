@@ -9,135 +9,234 @@
             <link>https://www.volkskrant.nl</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 06:37:32 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 06:37:02 GMT</lastBuildDate>
         <atom:link href="https://www.volkskrant.nl/rss.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 05:20:00 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 06:01:00 GMT</pubDate>
         <copyright><![CDATA[De Persgroep Publishing Nederland NV]]></copyright>
         <language><![CDATA[nl-NL]]></language>
         <item>
-            <title><![CDATA[Kinderopvang ‘bijna gratis’ door hervorming van het systeem, maar lage inkomens leveren wel iets in]]></title>
-            <link>https://www.volkskrant.nl/politiek/kinderopvang-bijna-gratis-door-hervorming-van-het-systeem-maar-lage-inkomens-leveren-wel-iets-in~be22e7d7/</link>
-            <guid isPermaLink="false">e22e7d7</guid>
-            <pubDate>Wed, 16 Dec 2026 04:00:00 GMT</pubDate>
+            <title><![CDATA[De 6-jarige Ghaith uit Gaza mag niet naar Nederland komen voor levensreddende hartoperatie: ‘Dit jongetje is het slachtoffer van partijpolitiek’]]></title>
+            <link>https://www.volkskrant.nl/binnenland/de-6-jarige-ghaith-uit-gaza-mag-niet-naar-nederland-komen-voor-levensreddende-hartoperatie-dit-jongetje-is-het-slachtoffer-van-partijpolitiek~b92e5cf3/</link>
+            <guid isPermaLink="false">92e5cf3</guid>
+            <pubDate>Thu, 17 Dec 2026 04:00:25 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281395135/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281395135/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[EU geeft Zelensky ‘warm bad’ met nieuwe stap op weg naar EU-lidmaatschap]]></title>
+            <link>https://www.volkskrant.nl/politiek/eu-geeft-zelensky-warm-bad-met-nieuwe-stap-op-weg-naar-eu-lidmaatschap~b2b98f475/</link>
+            <guid isPermaLink="false">2b98f475</guid>
+            <pubDate>Thu, 17 Dec 2026 01:05:32 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281418704/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281418704/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Live: Trump spreekt veto uit tegen nieuwe Epsteinwet]]></title>
+            <link>https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/</link>
+            <guid isPermaLink="false">e80fb9e</guid>
+            <pubDate>Thu, 17 Dec 2026 05:20:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/280561052/feature-crop/320/320/file-photo-u-s-president-trump-hosts-a-ballroom-dinner-in-the">
+                <media:thumbnail url="https://image.volkskrant.nl/280561052/feature-crop/320/320/file-photo-u-s-president-trump-hosts-a-ballroom-dinner-in-the"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Geweld tegen sekswerkers blijft vaak onbestraft: slechts 4,2 procent doet aangifte]]></title>
+            <link>https://www.volkskrant.nl/binnenland/geweld-tegen-sekswerkers-blijft-vaak-onbestraft-slechts-4-2-procent-doet-aangifte~bbbfdf93/</link>
+            <guid isPermaLink="false">bbfdf93</guid>
+            <pubDate>Thu, 17 Dec 2026 04:00:21 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/261370975/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/261370975/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Live: Costa: staakt-het-vuren 'bemoedigend', druk op Rusland blijft]]></title>
+            <link>https://www.volkskrant.nl/buitenland/live-costa-staakt-het-vuren-bemoedigend-druk-op-rusland-blijft~bfd27ce1/</link>
+            <guid isPermaLink="false">fd27ce1</guid>
+            <pubDate>Thu, 17 Dec 2026 06:01:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281399504/feature-crop/320/320/de-amerikaanse-gezanten-steve-witkoff-en-jared-kushner-rechts">
+                <media:thumbnail url="https://image.volkskrant.nl/281399504/feature-crop/320/320/de-amerikaanse-gezanten-steve-witkoff-en-jared-kushner-rechts"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Meer bezoek aan cabaret en kleinkunst, minder aan popmuziek en clubavonden]]></title>
+            <link>https://www.volkskrant.nl/cultuur-media/meer-bezoek-aan-cabaret-en-kleinkunst-minder-aan-popmuziek-en-clubavonden~bc2383feb/</link>
+            <guid isPermaLink="false">c2383feb</guid>
+            <pubDate>Thu, 17 Dec 2026 05:30:23 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/274134431/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/274134431/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Live: Google schikt voor 1 miljard dollar om AI-functie op scholen]]></title>
+            <link>https://www.volkskrant.nl/tech/live-google-schikt-voor-1-miljard-dollar-om-ai-functie-op-scholen~b7417701/</link>
+            <guid isPermaLink="false">7417701</guid>
+            <pubDate>Thu, 17 Dec 2026 01:30:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281237096/feature-crop/320/320/illustratief-01-04-2026-kleuter-kijkt-op-het-beeldscherm-van">
+                <media:thumbnail url="https://image.volkskrant.nl/281237096/feature-crop/320/320/illustratief-01-04-2026-kleuter-kijkt-op-het-beeldscherm-van"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Live: Amnesty: VS verstopten militairen Iranoorlog in woonwijken]]></title>
+            <link>https://www.volkskrant.nl/buitenland/live-amnesty-vs-verstopten-militairen-iranoorlog-in-woonwijken~b6440ed1/</link>
+            <guid isPermaLink="false">6440ed1</guid>
+            <pubDate>Thu, 17 Dec 2026 01:08:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/118680724/feature-crop/320/320/mideast-golan-heights-undof">
+                <media:thumbnail url="https://image.volkskrant.nl/118680724/feature-crop/320/320/mideast-golan-heights-undof"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Leger Israël doodt ‘per ongeluk’ vier VN-medewerkers in Syrië]]></title>
+            <link>https://www.volkskrant.nl/buitenland/leger-israel-doodt-per-ongeluk-vier-vn-medewerkers-in-syrie~b3a23fe0/</link>
+            <guid isPermaLink="false">3a23fe0</guid>
+            <pubDate>Wed, 16 Dec 2026 21:23:32 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281409723/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281409723/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Kamer toont begrip voor inlichtingendiensten na onthullingen Volkskrant: ‘Hoe meer we Rusland ontregelen, hoe beter’]]></title>
+            <link>https://www.volkskrant.nl/politiek/kamer-toont-begrip-voor-inlichtingendiensten-na-onthullingen-volkskrant-hoe-meer-we-rusland-ontregelen-hoe-beter~b20b6ce9/</link>
+            <guid isPermaLink="false">20b6ce9</guid>
+            <pubDate>Wed, 16 Dec 2026 17:51:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281385873/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281385873/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Hulshoff wint met Feyenoord en was verrast door opstappen Van Bronckhorst]]></title>
+            <link>https://www.volkskrant.nl/sport/hulshoff-wint-met-feyenoord-en-was-verrast-door-opstappen-van-bronckhorst~b3803005/</link>
+            <guid isPermaLink="false">3803005</guid>
+            <pubDate>Wed, 16 Dec 2026 19:56:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281411670/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281411670/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[VVD kiest voor Adriaansens als lijsttrekker Eerste Kamerverkiezingen, uitdager Weekers nipt tweede]]></title>
+            <link>https://www.volkskrant.nl/binnenland/vvd-kiest-voor-micky-adriaansens-als-lijsttrekker-eerste-kamerverkiezingen-en-daarmee-voor-de-huidige-partijkoers~b0ec4936/</link>
+            <guid isPermaLink="false">0ec4936</guid>
+            <pubDate>Wed, 16 Dec 2026 13:04:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/244425908/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/244425908/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Handbalsters gaan op het EK slordig vechtend ten onder tegen Duitsland (29-31)]]></title>
+            <link>https://www.volkskrant.nl/sport/handbalsters-gaan-op-het-ek-slordig-vechtend-ten-onder-tegen-duitsland-29-31~b15eb006/</link>
+            <guid isPermaLink="false">15eb006</guid>
+            <pubDate>Wed, 16 Dec 2026 19:30:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281379394/feature-crop/320/320/handbal-nederland-polen">
+                <media:thumbnail url="https://image.volkskrant.nl/281379394/feature-crop/320/320/handbal-nederland-polen"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[De stormachtige opkomst en ondergang van Ongehoord Nederland]]></title>
+            <link>https://www.volkskrant.nl/binnenland/de-stormachtige-opkomst-en-ondergang-van-ongehoord-nederland~beea63e4/</link>
+            <guid isPermaLink="false">eea63e4</guid>
+            <pubDate>Wed, 16 Dec 2026 16:39:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/277467576/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/277467576/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[Gedogen of verbieden: is vuurwerk in de voetbalstadions werkelijk een onuitroeibaar fenomeen?]]></title>
+            <link>https://www.volkskrant.nl/sport/gedogen-of-verbieden-is-vuurwerk-in-de-voetbalstadions-werkelijk-een-onuitroeibaar-fenomeen~bc6efdb6/</link>
+            <guid isPermaLink="false">c6efdb6</guid>
+            <pubDate>Wed, 16 Dec 2026 14:10:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281076769/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281076769/feature-crop/320/320/afbeelding"/>
+            </media:content>
+        </item>
+        <item>
+            <title><![CDATA[De ‘bijna gratis’ kinderopvang komt er nu echt, maar is dat in de praktijk wel mogelijk?]]></title>
+            <link>https://www.volkskrant.nl/politiek/de-bijna-gratis-kinderopvang-komt-er-nu-echt-maar-is-dat-in-de-praktijk-wel-mogelijk~b1bc4ecb/</link>
+            <guid isPermaLink="false">1bc4ecb</guid>
+            <pubDate>Wed, 16 Dec 2026 14:45:18 GMT</pubDate>
             <media:content type="image/jpeg" url="https://image.volkskrant.nl/281381161/feature-crop/320/320/afbeelding">
                 <media:thumbnail url="https://image.volkskrant.nl/281381161/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Kabinet start onderzoek naar risico’s AI-kinderspeelgoed]]></title>
-            <link>https://www.volkskrant.nl/tech/kabinet-start-onderzoek-naar-risico-s-ai-kinderspeelgoed~b7417701/</link>
-            <guid isPermaLink="false">7417701</guid>
-            <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281173789/feature-crop/320/320/een-ai-speeltje-op-een-beurs-in-shanghai">
-                <media:thumbnail url="https://image.volkskrant.nl/281173789/feature-crop/320/320/een-ai-speeltje-op-een-beurs-in-shanghai"/>
+            <title><![CDATA[Britse ambassadeur in VS in opspraak geraakt om memo: ‘Trumps vriendschap met Poetin blokkeert vrede’]]></title>
+            <link>https://www.volkskrant.nl/buitenland/britse-ambassadeur-in-vs-in-opspraak-geraakt-om-memo-trumps-vriendschap-met-poetin-blokkeert-vrede~b2cb4bc4a/</link>
+            <guid isPermaLink="false">2cb4bc4a</guid>
+            <pubDate>Wed, 16 Dec 2026 13:23:07 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281382685/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281382685/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Poetin krijgt fossiele brandstoffen slecht verkocht: export op laagste punt in jaren]]></title>
-            <link>https://www.volkskrant.nl/buitenland/poetin-krijgt-fossiele-brandstoffen-slecht-verkocht-export-op-laagste-punt-in-jaren~bbbeebc20/</link>
-            <guid isPermaLink="false">bbeebc20</guid>
-            <pubDate>Wed, 16 Dec 2026 04:00:31 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/279252892/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/279252892/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Geen hockey, paardensport of openwaterzwemmen op de Olympische Spelen van Brisbane?]]></title>
+            <link>https://www.volkskrant.nl/sport/geen-hockey-paardensport-of-openwaterzwemmen-op-de-olympische-spelen-van-brisbane~bde454f4/</link>
+            <guid isPermaLink="false">de454f4</guid>
+            <pubDate>Wed, 16 Dec 2026 16:27:29 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/105394227/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/105394227/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Nvidia-topman gaf tijdens hoorzitting meer affaires met buitenlandse vrouwen toe]]></title>
-            <link>https://www.volkskrant.nl/buitenland/nvidia-topman-gaf-tijdens-hoorzitting-meer-affaires-met-buitenlandse-vrouwen-toe~bd7e2d1d/</link>
-            <guid isPermaLink="false">d7e2d1d</guid>
-            <pubDate>Wed, 16 Dec 2026 01:48:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281292129/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281292129/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[In 2027 gaan we volop ontspitsen, hopelijk]]></title>
+            <link>https://www.volkskrant.nl/cultuur-algemeen/in-2027-gaan-we-volop-ontspitsen-hopelijk~b6182668/</link>
+            <guid isPermaLink="false">6182668</guid>
+            <pubDate>Wed, 16 Dec 2026 08:41:59 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/272178002/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/272178002/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Rusland doodt minstens zeven mensen in Kyiv met ballistische raketaanval]]></title>
-            <link>https://www.volkskrant.nl/buitenland/rusland-doodt-minstens-zeven-mensen-in-kyiv-met-ballistische-raketaanval~bfd27ce1/</link>
-            <guid isPermaLink="false">fd27ce1</guid>
-            <pubDate>Tue, 15 Dec 2026 21:11:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281385047/feature-crop/320/320/hulpdiensten-en-omstanders-brengen-een-gewonde-op-een-brancard">
-                <media:thumbnail url="https://image.volkskrant.nl/281385047/feature-crop/320/320/hulpdiensten-en-omstanders-brengen-een-gewonde-op-een-brancard"/>
+            <title><![CDATA[En nóg een woord van het jaar: ‘agency’. Toch probeert de krant het vooralsnog te weren]]></title>
+            <link>https://www.volkskrant.nl/cultuur-algemeen/en-nog-een-woord-van-het-jaar-agency-toch-probeert-de-krant-het-vooralsnog-te-weren~b560f96a/</link>
+            <guid isPermaLink="false">560f96a</guid>
+            <pubDate>Wed, 16 Dec 2026 09:17:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/263320099/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/263320099/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[‘Historisch besluit’: Europa gaat eigen spaceshuttle ontwerpen]]></title>
-            <link>https://www.volkskrant.nl/wetenschap/historisch-besluit-europa-gaat-eigen-spaceshuttle-ontwerpen~b50cc811/</link>
-            <guid isPermaLink="false">50cc811</guid>
-            <pubDate>Tue, 15 Dec 2026 18:23:59 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/112100287/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/112100287/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Waarom je een wat al te gezellige mens tijdens de kerstdis een parasiet mag noemen]]></title>
+            <link>https://www.volkskrant.nl/cultuur-algemeen/waarom-je-een-wat-al-te-gezellige-mens-tijdens-de-kerstdis-een-parasiet-mag-noemen~b00bd15eb/</link>
+            <guid isPermaLink="false">00bd15eb</guid>
+            <pubDate>Wed, 16 Dec 2026 09:05:31 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/269697249/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/269697249/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Brussel legt rechten werknemers vast op onbereikbaarheid en menselijke controle bij algoritmes]]></title>
-            <link>https://www.volkskrant.nl/economie/brussel-legt-rechten-werknemers-vast-op-onbereikbaarheid-en-menselijke-controle-bij-algoritmes~b6b9c50a9/</link>
-            <guid isPermaLink="false">6b9c50a9</guid>
-            <pubDate>Tue, 15 Dec 2026 18:16:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/277153383/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/277153383/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Verbieden is nog een hele kunst, blijkt wel uit deze borden]]></title>
+            <link>https://www.volkskrant.nl/cultuur-algemeen/verbieden-is-nog-een-hele-kunst-blijkt-wel-uit-deze-borden~be7c47b11/</link>
+            <guid isPermaLink="false">e7c47b11</guid>
+            <pubDate>Wed, 16 Dec 2026 08:52:49 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281369241/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281369241/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Europese Commissie: minder weggooien, meer hergebruik en als de wiedeweerga oude mobieltjes recyclen]]></title>
-            <link>https://www.volkskrant.nl/economie/brussel-minder-weggooien-meer-hergebruik-en-als-de-wiedeweerga-oude-mobieltjes-recyclen~b418cdb6/</link>
-            <guid isPermaLink="false">418cdb6</guid>
-            <pubDate>Tue, 15 Dec 2026 17:53:54 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/255593826/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/255593826/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Gemeenten moeten 10.000 extra opvangplekken voor asielzoekers realiseren, vooral weigergemeenten moeten aan de bak]]></title>
+            <link>https://www.volkskrant.nl/politiek/gemeenten-moeten-10-000-extra-opvangplekken-voor-asielzoekers-realiseren-vooral-weigergemeenten-moeten-aan-de-bak~bfe532dc/</link>
+            <guid isPermaLink="false">fe532dc</guid>
+            <pubDate>Wed, 16 Dec 2026 12:49:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/279928009/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/279928009/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Van Bronckhorst koos in gesprek met Feyenoord-directie voor vlucht naar voren en stapte zelf op]]></title>
-            <link>https://www.volkskrant.nl/sport/van-bronckhorst-koos-in-gesprek-met-feyenoord-directie-voor-vlucht-naar-voren-en-stapte-zelf-op~b9f9a644/</link>
-            <guid isPermaLink="false">9f9a644</guid>
-            <pubDate>Tue, 15 Dec 2026 17:04:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281336427/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281336427/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Een minister die gewoon de wet uitvoert blijkt een verrassend effectief instrument tegen de asielonrust]]></title>
+            <link>https://www.volkskrant.nl/columns-opinie/een-minister-die-gewoon-de-wet-uitvoert-blijkt-een-verrassend-effectief-instrument-tegen-de-asielonrust~b9d1d653/</link>
+            <guid isPermaLink="false">9d1d653</guid>
+            <pubDate>Wed, 16 Dec 2026 19:00:52 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/265261181/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/265261181/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Grootste Belgische drugsproces voorbij: topcrimineel Flor Bressers veroordeeld tot 15 jaar cel]]></title>
-            <link>https://www.volkskrant.nl/buitenland/grootste-belgische-drugsproces-voorbij-topcrimineel-flor-bressers-veroordeeld-tot-15-jaar-cel~ba703649/</link>
-            <guid isPermaLink="false">a703649</guid>
-            <pubDate>Tue, 15 Dec 2026 16:41:55 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281377571/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281377571/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Uitgemergelde Oekraïense krijgsgevangenen komen thuis: grootste gevangenenruil met Rusland is begonnen]]></title>
-            <link>https://www.volkskrant.nl/buitenland/uitgemergelde-oekraiense-krijgsgevangenen-komen-thuis-grootste-gevangenenruil-met-rusland-is-begonnen~bb563b767/</link>
-            <guid isPermaLink="false">b563b767</guid>
-            <pubDate>Tue, 15 Dec 2026 16:40:30 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281376228/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281376228/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Trump en Xi dineren uitgebreid in Florida tijdens vierde ontmoeting binnen een jaar]]></title>
-            <link>https://www.volkskrant.nl/buitenland/trump-en-xi-dineren-uitgebreid-in-florida-tijdens-vierde-ontmoeting-binnen-een-jaar~bd812460/</link>
-            <guid isPermaLink="false">d812460</guid>
-            <pubDate>Wed, 16 Dec 2026 04:15:16 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281388466/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281388466/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Volgens Beijing is Trump bereid om meer chips te exporteren naar China]]></title>
-            <link>https://www.volkskrant.nl/buitenland/volgens-beijing-is-trump-bereid-om-meer-chips-te-exporteren-naar-china~bb2fbd20/</link>
-            <guid isPermaLink="false">b2fbd20</guid>
-            <pubDate>Wed, 16 Dec 2026 05:20:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281237765/roi/320/320/650.88/652.32/2026-12-11-14-51-30-den-haag-minister-president-rob-jetten">
-                <media:thumbnail url="https://image.volkskrant.nl/281237765/roi/320/320/650.88/652.32/2026-12-11-14-51-30-den-haag-minister-president-rob-jetten"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Vermogenswinstbelasting vanaf 2029, wat verandert er dan voor u?]]></title>
-            <link>https://www.volkskrant.nl/politiek/vermogenswinstbelasting-vanaf-2029-wat-verandert-er-dan-voor-u~b70b56b3/</link>
-            <guid isPermaLink="false">70b56b3</guid>
-            <pubDate>Tue, 15 Dec 2026 19:01:11 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/272925129/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/272925129/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Hoe de Volkskrant rekening houdt met de mogelijke risico’s van het onderzoeksverhaal]]></title>
+            <link>https://www.volkskrant.nl/buitenland/hoe-de-volkskrant-rekening-houdt-met-de-mogelijke-risico-s-van-het-onderzoeksverhaal~b745332e/</link>
+            <guid isPermaLink="false">745332e</guid>
+            <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281342371/feature-crop/320/320/mivd-hac-kvierkant">
+                <media:thumbnail url="https://image.volkskrant.nl/281342371/feature-crop/320/320/mivd-hac-kvierkant"/>
             </media:content>
         </item>
         <item>
@@ -159,39 +258,21 @@
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Hoe de Volkskrant rekening houdt met de mogelijke risico’s van het onderzoeksverhaal]]></title>
-            <link>https://www.volkskrant.nl/buitenland/hoe-de-volkskrant-rekening-houdt-met-de-mogelijke-risico-s-van-het-onderzoeksverhaal~b745332e/</link>
-            <guid isPermaLink="false">745332e</guid>
-            <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281342371/feature-crop/320/320/mivd-hac-kvierkant">
-                <media:thumbnail url="https://image.volkskrant.nl/281342371/feature-crop/320/320/mivd-hac-kvierkant"/>
+            <title><![CDATA[Vermogenswinstbelasting vanaf 2029: wat gebeurt er met de spaarrente en de tweede woning?]]></title>
+            <link>https://www.volkskrant.nl/politiek/vermogenswinstbelasting-vanaf-2029-wat-gebeurt-er-met-de-spaarrente-en-de-tweede-woning~b70b56b3/</link>
+            <guid isPermaLink="false">70b56b3</guid>
+            <pubDate>Tue, 15 Dec 2026 19:01:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/272925129/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/272925129/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Uitgelegd: Nederlandse inlichtingendiensten verstoren Russische oorlogsmachine]]></title>
-            <link>https://www.volkskrant.nl/video/~b95c86e4/</link>
-            <guid isPermaLink="false">95c86e4</guid>
-            <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281374714/feature-crop/320/320/exlainer-ben">
-                <media:thumbnail url="https://image.volkskrant.nl/281374714/feature-crop/320/320/exlainer-ben"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Thian de Vries (25) weet eindelijk wat hij wil met zijn leven: ‘Als ik het boksen niet had gehad, had ik in de bak gezeten’]]></title>
-            <link>https://www.volkskrant.nl/mensen/thian-de-vries-25-weet-eindelijk-wat-hij-wil-met-zijn-leven-als-ik-het-boksen-niet-had-gehad-had-ik-in-de-bak-gezeten~b4bb8a6d/</link>
-            <guid isPermaLink="false">4bb8a6d</guid>
-            <pubDate>Tue, 15 Dec 2026 10:56:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281343336/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281343336/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Extreemrechtse AfD-regering Saksen-Anhalt zegt deelname aan publieke omroep op]]></title>
-            <link>https://www.volkskrant.nl/buitenland/extreemrechtse-afd-regering-saksen-anhalt-zegt-deelname-aan-publieke-omroep-op~b21decfe/</link>
-            <guid isPermaLink="false">21decfe</guid>
-            <pubDate>Tue, 15 Dec 2026 16:55:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281373623/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281373623/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Na ‘Dune: Part Three’ gaat filmmaker Villeneuve een nieuw avontuur aan: ‘Helaas hebben we James Bond harder nodig dan ooit’]]></title>
+            <link>https://www.volkskrant.nl/films/na-dune-part-three-gaat-filmmaker-villeneuve-een-nieuw-avontuur-aan-helaas-hebben-we-james-bond-harder-nodig-dan-ooit~b61af1c4/</link>
+            <guid isPermaLink="false">61af1c4</guid>
+            <pubDate>Wed, 16 Dec 2026 11:48:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281141504/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281141504/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
@@ -256,7 +337,7 @@
         </item>
         <item>
             <title><![CDATA[De afsluitende film van de ‘Dune’-reeks is overweldigend, met een reusachtige zandworm als hoogtepunt van heel filmjaar 2026]]></title>
-            <link>https://www.volkskrant.nl/cultuur-media/de-afsluitende-film-van-de-dune-reeks-is-overweldigend-met-een-reusachtige-zandworm-als-hoogtepunt-van-heel-filmjaar-2026~b5b2794a/</link>
+            <link>https://www.volkskrant.nl/films/de-afsluitende-film-van-de-dune-reeks-is-overweldigend-met-een-reusachtige-zandworm-als-hoogtepunt-van-heel-filmjaar-2026~b5b2794a/</link>
             <guid isPermaLink="false">5b2794a</guid>
             <pubDate>Tue, 15 Dec 2026 10:00:00 GMT</pubDate>
             <media:content type="image/jpeg" url="https://image.volkskrant.nl/281346460/feature-crop/320/320/afbeelding">
@@ -282,7 +363,7 @@
             <title><![CDATA[Koen van Velsen: eigenzinnige architect klaart allerlaatste klussen zonder zijn beeldbepalende bureau]]></title>
             <link>https://www.volkskrant.nl/cultuur-media/koen-van-velsen-eigenzinnige-architect-klaart-allerlaatste-klussen-zonder-zijn-beeldbepalende-bureau~b0e75b6c/</link>
             <guid isPermaLink="false">0e75b6c</guid>
-            <pubDate>Mon, 14 Dec 2026 09:01:13 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 09:01:00 GMT</pubDate>
             <media:content type="image/jpeg" url="https://image.volkskrant.nl/281241013/feature-crop/320/320/afbeelding">
                 <media:thumbnail url="https://image.volkskrant.nl/281241013/feature-crop/320/320/afbeelding"/>
             </media:content>
@@ -333,165 +414,129 @@
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Rijzende ster van de Franse politiek opent de aanval op de staat: ‘We zijn hier bijeen uit liefde voor Frankrijk’]]></title>
-            <link>https://www.volkskrant.nl/buitenland/rijzende-ster-van-de-franse-politiek-opent-de-aanval-op-de-staat-we-zijn-hier-bijeen-uit-liefde-voor-frankrijk~bb49cdff/</link>
-            <guid isPermaLink="false">b49cdff</guid>
-            <pubDate>Mon, 14 Dec 2026 11:14:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281313346/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281313346/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Ongehoord Nederland gaat onmiddellijk op zwart: minister zet voor het eerst omroep uit het bestel]]></title>
+            <link>https://www.volkskrant.nl/binnenland/ongehoord-nederland-gaat-onmiddellijk-op-zwart-minister-zet-voor-het-eerst-omroep-uit-het-bestel~b7c10812/</link>
+            <guid isPermaLink="false">7c10812</guid>
+            <pubDate>Wed, 16 Dec 2026 11:07:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/277546092/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/277546092/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Nieuwe Utrechtse ambassadeur voor mensenrechten: ‘Het gaat om betaalbare woningen, toegang tot zorg en jezelf kunnen zijn’]]></title>
-            <link>https://www.volkskrant.nl/binnenland/nieuwe-utrechtse-ambassadeur-voor-mensenrechten-het-gaat-om-betaalbare-woningen-toegang-tot-zorg-en-jezelf-kunnen-zijn~b3a24219/</link>
-            <guid isPermaLink="false">3a24219</guid>
-            <pubDate>Thu, 10 Dec 2026 13:48:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281181615/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281181615/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Beijing: Trump steunt ‘ideeën en acties’ Taiwanese leider niet]]></title>
+            <link>https://www.volkskrant.nl/buitenland/beijing-trump-steunt-ideeen-en-acties-taiwanese-leider-niet~b3a54580/</link>
+            <guid isPermaLink="false">3a54580</guid>
+            <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281393375/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281393375/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Britse klokkenluider Maggie Oliver wordt na ruim 20 jaar eindelijk gehoord in onderzoek naar misbruikschandaal]]></title>
-            <link>https://www.volkskrant.nl/buitenland/britse-klokkenluider-maggie-oliver-wordt-na-ruim-20-jaar-eindelijk-gehoord-in-onderzoek-naar-misbruikschandaal~b5066fe1/</link>
-            <guid isPermaLink="false">5066fe1</guid>
-            <pubDate>Sun, 13 Dec 2026 16:41:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281306565/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281306565/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Het is tijd voor noodmaatregelen om de aarde leefbaar te houden]]></title>
+            <link>https://www.volkskrant.nl/columns-opinie/opinie-het-is-tijd-voor-noodmaatregelen-om-de-aarde-leefbaar-te-houden~b31292268/</link>
+            <guid isPermaLink="false">31292268</guid>
+            <pubDate>Thu, 17 Dec 2026 04:00:24 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/276628711/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/276628711/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[In Vietnam wordt Pride weer binnenskamers gevierd]]></title>
-            <link>https://www.volkskrant.nl/buitenland/in-vietnam-wordt-pride-weer-binnenskamers-gevierd~b83877d0/</link>
-            <guid isPermaLink="false">83877d0</guid>
-            <pubDate>Mon, 14 Dec 2026 04:00:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281163681/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281163681/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[‘Had nou maar een oliebollenrecept in het Russisch afgedrukt’]]></title>
+            <link>https://www.volkskrant.nl/columns-van-de-dag/lezersreacties-had-nou-maar-een-oliebollenrecept-in-het-russisch-afgedrukt~b7543edb/</link>
+            <guid isPermaLink="false">7543edb</guid>
+            <pubDate>Wed, 16 Dec 2026 12:15:08 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281384719/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281384719/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Op het kerstalbum van Alanis Morissette zijn de twee zelfgeschreven liedjes het leukst]]></title>
-            <link>https://www.volkskrant.nl/muziek/op-het-kerstalbum-van-alanis-morissette-zijn-de-twee-zelfgeschreven-liedjes-het-leukst~b9f0029c/</link>
-            <guid isPermaLink="false">9f0029c</guid>
-            <pubDate>Tue, 15 Dec 2026 09:00:05 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281364235/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281364235/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Waarom moeten mensen met diabetes type 1 eerst ernstig ziek worden voor betere zorg?]]></title>
+            <link>https://www.volkskrant.nl/columns-opinie/opinie-waarom-moeten-mensen-met-diabetes-type-1-eerst-ernstig-ziek-worden-voor-betere-zorg~b223355c4/</link>
+            <guid isPermaLink="false">223355c4</guid>
+            <pubDate>Wed, 16 Dec 2026 19:00:52 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281234475/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281234475/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Versleten kerstklassiekers kunnen nog grooven, bewijzen de bluegrasscovers van The Infamous Stringdusters]]></title>
-            <link>https://www.volkskrant.nl/muziek/versleten-kerstklassiekers-kunnen-nog-grooven-bewijzen-de-bluegrasscovers-van-the-infamous-stringdusters~bf42af57/</link>
-            <guid isPermaLink="false">f42af57</guid>
-            <pubDate>Tue, 15 Dec 2026 10:16:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281334873/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281334873/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Manager worden is geen promotie, het is een ander vak]]></title>
+            <link>https://www.volkskrant.nl/columns-opinie/opinie-manager-worden-is-geen-promotie-het-is-een-ander-vak~b3a932e5/</link>
+            <guid isPermaLink="false">3a932e5</guid>
+            <pubDate>Wed, 16 Dec 2026 15:00:57 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281371867/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281371867/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Aan de kerstdis bij Matt Andersen in Canada zijn we welkom, dat vóél je op deze soulvolle kerstplaat]]></title>
-            <link>https://www.volkskrant.nl/muziek/aan-de-kerstdis-bij-matt-andersen-in-canada-zijn-we-welkom-dat-voel-je-op-deze-soulvolle-kerstplaat~b8bb4625/</link>
-            <guid isPermaLink="false">8bb4625</guid>
-            <pubDate>Tue, 15 Dec 2026 09:16:29 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281364531/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281364531/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Wie echt wil leiden, kiest niet voor macht maar voor de mensen]]></title>
+            <link>https://www.volkskrant.nl/columns-opinie/opinie-wie-echt-wil-leiden-kiest-niet-voor-macht-maar-voor-de-mensen~b6a79346/</link>
+            <guid isPermaLink="false">6a79346</guid>
+            <pubDate>Wed, 16 Dec 2026 10:00:28 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281370937/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281370937/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Gruizige kerstrock? Die vind je op de clichévrije compilatie ‘Snowed In’]]></title>
-            <link>https://www.volkskrant.nl/muziek/gruizige-kerstrock-die-vind-je-op-de-clichevrije-compilatie-snowed-in~b6b1859d/</link>
-            <guid isPermaLink="false">6b1859d</guid>
-            <pubDate>Tue, 15 Dec 2026 09:25:49 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281364842/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281364842/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Een baan moet voor vluchtelingen een nieuw begin zijn, geen parkeerplek onder aan de arbeidsmarkt]]></title>
+            <link>https://www.volkskrant.nl/columns-opinie/opinie-een-baan-moet-voor-vluchtelingen-een-nieuw-begin-zijn-geen-parkeerplek-onder-aan-de-arbeidsmarkt~b2a38302/</link>
+            <guid isPermaLink="false">2a38302</guid>
+            <pubDate>Wed, 16 Dec 2026 07:42:03 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/275664910/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/275664910/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Dit kerstalbum klinkt als een decemberavond rond een 17de-eeuws Engels haardvuur]]></title>
-            <link>https://www.volkskrant.nl/muziek/dit-kerstalbum-klinkt-als-een-decemberavond-rond-een-17de-eeuws-engels-haardvuur~bf14bc84/</link>
-            <guid isPermaLink="false">f14bc84</guid>
-            <pubDate>Tue, 15 Dec 2026 09:48:58 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281348398/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281348398/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[De president van Rusland heeft zijn abonnement op de Volkskrant vast verlengd]]></title>
+            <link>https://www.volkskrant.nl/columns-van-de-dag/de-president-van-rusland-heeft-zijn-abonnement-op-de-volkskrant-vast-verlengd~b57556c7/</link>
+            <guid isPermaLink="false">57556c7</guid>
+            <pubDate>Wed, 16 Dec 2026 19:23:02 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/271901016/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/271901016/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Het Catalaanse ensemble Cantoría laat oude Spaanse kerstmuziek heerlijk ritmisch dansen]]></title>
-            <link>https://www.volkskrant.nl/muziek/het-catalaanse-ensemble-cantoria-laat-oude-spaanse-kerstmuziek-heerlijk-ritmisch-dansen~b698669f/</link>
-            <guid isPermaLink="false">698669f</guid>
-            <pubDate>Tue, 15 Dec 2026 09:34:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281365009/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281365009/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Een minuut stilte duurt vele levens lang]]></title>
+            <link>https://www.volkskrant.nl/columns-opinie/een-minuut-stilte-duurt-vele-levens-lang~bc4d317b/</link>
+            <guid isPermaLink="false">c4d317b</guid>
+            <pubDate>Wed, 16 Dec 2026 15:52:24 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/271902803/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/271902803/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Kersttracks! Lana betovert, Sufjan zegt sorry en Olivia wil schoonouders]]></title>
-            <link>https://www.volkskrant.nl/muziek/kersttracks-lana-betovert-sufjan-zegt-sorry-en-olivia-wil-schoonouders~bf0db93e/</link>
-            <guid isPermaLink="false">f0db93e</guid>
-            <pubDate>Tue, 15 Dec 2026 10:18:47 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281366269/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281366269/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Kunnen oude biljetten meteen ongeldig worden gemaakt?]]></title>
+            <link>https://www.volkskrant.nl/columns-van-de-dag/kunnen-oude-biljetten-meteen-ongeldig-worden-gemaakt~bafefd98/</link>
+            <guid isPermaLink="false">afefd98</guid>
+            <pubDate>Wed, 16 Dec 2026 15:15:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/271874508/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/271874508/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Hoog tijd dat we onze eenzijdige blik op de wereld durven te veranderen]]></title>
-            <link>https://www.volkskrant.nl/columns-opinie/opinie-hoog-tijd-dat-we-onze-eenzijdige-blik-op-de-wereld-durven-te-veranderen~bef6db87/</link>
-            <guid isPermaLink="false">ef6db87</guid>
-            <pubDate>Tue, 15 Dec 2026 19:00:33 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/277713836/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/277713836/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Het idee dat Lize Korpershoek haar hele to-dolijst aan het afwerken was voor 1 januari, en ik niet, werd een kwelling]]></title>
+            <link>https://www.volkskrant.nl/columns-van-de-dag/het-idee-dat-lize-korpershoek-haar-hele-to-dolijst-aan-het-afwerken-was-voor-1-januari-en-ik-niet-werd-een-kwelling~ba727b69/</link>
+            <guid isPermaLink="false">a727b69</guid>
+            <pubDate>Wed, 16 Dec 2026 13:35:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/273000803/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/273000803/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Meer concurrentie bij laadstations is niet in het belang van de automobilist]]></title>
-            <link>https://www.volkskrant.nl/columns-opinie/meer-concurrentie-bij-laadstations-is-niet-in-het-belang-van-de-automobilist~b33bcf3a/</link>
-            <guid isPermaLink="false">33bcf3a</guid>
-            <pubDate>Tue, 15 Dec 2026 19:00:34 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/265261181/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/265261181/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Het recht op bedachtzaamheid verdient in het digitale prachttijdperk een apart manifest]]></title>
+            <link>https://www.volkskrant.nl/columns-van-de-dag/het-recht-op-bedachtzaamheid-verdient-in-het-digitale-prachttijdperk-een-apart-manifest~bd0ecb5e/</link>
+            <guid isPermaLink="false">d0ecb5e</guid>
+            <pubDate>Wed, 16 Dec 2026 13:24:37 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/273000805/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/273000805/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Gulle gevers mogen hun naam best terugzien]]></title>
-            <link>https://www.volkskrant.nl/columns-opinie/gulle-gevers-mogen-hun-naam-best-terugzien~b3241520/</link>
-            <guid isPermaLink="false">3241520</guid>
-            <pubDate>Tue, 15 Dec 2026 16:00:19 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/280908755/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/280908755/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Identiteitspolitiek vijanddenken is een groot gevaar voor de democratie]]></title>
-            <link>https://www.volkskrant.nl/columns-opinie/opinie-identiteitspolitiek-vijanddenken-is-een-groot-gevaar-voor-de-democratie~b1a5c553/</link>
-            <guid isPermaLink="false">1a5c553</guid>
-            <pubDate>Mon, 14 Dec 2026 20:00:12 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281269339/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281269339/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Taal wordt doelbewust ingezet bij de framing van queer personen]]></title>
-            <link>https://www.volkskrant.nl/columns-opinie/opinie-taal-wordt-doelbewust-ingezet-bij-de-framing-van-queer-personen~b91e206a/</link>
-            <guid isPermaLink="false">91e206a</guid>
-            <pubDate>Mon, 14 Dec 2026 19:01:17 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/280617967/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/280617967/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Waarom zou iemand met een verstandelijke beperking geen geld mogen schenken?]]></title>
-            <link>https://www.volkskrant.nl/columns-opinie/opinie-waarom-zou-iemand-met-een-verstandelijke-beperking-geen-geld-mogen-schenken~b2485a08e/</link>
-            <guid isPermaLink="false">2485a08e</guid>
-            <pubDate>Mon, 14 Dec 2026 04:00:03 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281204991/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281204991/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Nederland, steek je nek uit tegen wurgporno]]></title>
-            <link>https://www.volkskrant.nl/columns-opinie/opinie-nederland-steek-je-nek-uit-tegen-wurgporno~b47a6133/</link>
-            <guid isPermaLink="false">47a6133</guid>
-            <pubDate>Sun, 13 Dec 2026 15:00:20 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281173794/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281173794/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Tijd lost in het kortademige Den Haag vrijwel alle acute problemen op]]></title>
+            <link>https://www.volkskrant.nl/columns-van-de-dag/tijd-lost-in-het-kortademige-den-haag-vrijwel-alle-acute-problemen-op~bf49a12a/</link>
+            <guid isPermaLink="false">f49a12a</guid>
+            <pubDate>Wed, 16 Dec 2026 13:00:22 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/271938040/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/271938040/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
@@ -531,57 +576,21 @@
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Verjaren is één grote parade van praalwagens tot de rand gevuld met schijt]]></title>
-            <link>https://www.volkskrant.nl/columns-van-de-dag/verjaren-is-een-grote-parade-van-praalwagens-tot-de-rand-gevuld-met-schijt~bc583688/</link>
-            <guid isPermaLink="false">c583688</guid>
-            <pubDate>Tue, 15 Dec 2026 14:05:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/273000801/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/273000801/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Nouri Sedo uit Irak verloor in Nederland opnieuw zijn vertrouwen in de medemens]]></title>
+            <link>https://www.volkskrant.nl/binnenland/nouri-sedo-uit-irak-verloor-in-nederland-opnieuw-zijn-vertrouwen-in-de-medemens~b66a4dee/</link>
+            <guid isPermaLink="false">66a4dee</guid>
+            <pubDate>Tue, 15 Dec 2026 19:35:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281097657/feature-crop/320/320/afbeelding">
+                <media:thumbnail url="https://image.volkskrant.nl/281097657/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
-            <title><![CDATA[Zou het ons kunnen helpen, tegen alles wat er misgaat in de wereld, als we de dagen wat vaker beginnen met de vraag: wat lijkt me nou leuk?]]></title>
-            <link>https://www.volkskrant.nl/columns-van-de-dag/zou-het-ons-kunnen-helpen-tegen-alles-wat-er-misgaat-in-de-wereld-als-we-de-dagen-wat-vaker-beginnen-met-de-vraag-wat-lijkt-me-nou-leuk~bc21a3591/</link>
-            <guid isPermaLink="false">c21a3591</guid>
-            <pubDate>Tue, 15 Dec 2026 13:12:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/273000829/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/273000829/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Kunnen de centrales ook bij Baarn, Blaricum en Bloemendaal?]]></title>
-            <link>https://www.volkskrant.nl/columns-van-de-dag/kunnen-de-centrales-ook-bij-baarn-blaricum-en-bloemendaal~b1b54de2/</link>
-            <guid isPermaLink="false">1b54de2</guid>
-            <pubDate>Tue, 15 Dec 2026 04:00:53 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/271874508/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/271874508/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Een teddybeer of kinderstoel is jaren getest. Superinvasieve AI is er zonder strenge regulering voor iedereen]]></title>
-            <link>https://www.volkskrant.nl/columns-van-de-dag/een-teddybeer-of-kinderstoel-is-jaren-getest-superinvasieve-ai-is-er-zonder-strenge-regulering-voor-iedereen~b1d8034a/</link>
-            <guid isPermaLink="false">1d8034a</guid>
-            <pubDate>Tue, 15 Dec 2026 04:00:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/271874317/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/271874317/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Als de overheid niet toe komt aan deugdelijke detentie, ondermijnt ze zichzelf]]></title>
-            <link>https://www.volkskrant.nl/columns-van-de-dag/als-de-overheid-niet-toe-komt-aan-deugdelijke-detentie-ondermijnt-ze-zichzelf~b7bcf8c4/</link>
-            <guid isPermaLink="false">7bcf8c4</guid>
-            <pubDate>Mon, 14 Dec 2026 13:00:33 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/271938615/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/271938615/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Ik heb genoeg te zeiken over ‘Twee uur’ van Alba Arikha, maar toch las ik het in een heerlijke vloeiende beweging uit]]></title>
-            <link>https://www.volkskrant.nl/columns-van-de-dag/ik-heb-genoeg-te-zeiken-over-twee-uur-van-alba-arikha-maar-toch-las-ik-het-in-een-heerlijke-vloeiende-beweging-uit~ba85cead/</link>
-            <guid isPermaLink="false">a85cead</guid>
-            <pubDate>Mon, 14 Dec 2026 12:43:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/273000803/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/273000803/feature-crop/320/320/afbeelding"/>
+            <title><![CDATA[Yvon Jaspers stond in haar documentaire over pesticiden en parkinson tussen twee kampen, maar ziet: ‘Uiteindelijk willen we hetzelfde’]]></title>
+            <link>https://www.volkskrant.nl/films/yvon-jaspers-stond-in-haar-documentaire-over-pesticiden-en-parkinson-tussen-twee-kampen-maar-ziet-uiteindelijk-willen-we-hetzelfde~b6c5925f/</link>
+            <guid isPermaLink="false">6c5925f</guid>
+            <pubDate>Mon, 14 Dec 2026 04:00:00 GMT</pubDate>
+            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281138173/feature-crop/320/320/yvon-jaspers-door">
+                <media:thumbnail url="https://image.volkskrant.nl/281138173/feature-crop/320/320/yvon-jaspers-door"/>
             </media:content>
         </item>
         <item>
@@ -609,87 +618,6 @@
             <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
             <media:content type="image/jpeg" url="https://image.volkskrant.nl/280782258/feature-crop/320/320/afbeelding">
                 <media:thumbnail url="https://image.volkskrant.nl/280782258/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Met zijn sprookjestuin beschermde Ton ter Linden (1935-2026) zich tegen de boze buitenwereld]]></title>
-            <link>https://www.volkskrant.nl/mensen/met-zijn-sprookjestuin-beschermde-ton-ter-linden-1935-2026-zich-tegen-de-boze-buitenwereld~bf7808e8/</link>
-            <guid isPermaLink="false">f7808e8</guid>
-            <pubDate>Fri, 11 Dec 2026 04:00:17 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/280259194/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/280259194/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[In theatershow ‘The Illusionists’ bundelen zeven illusionisten hun krachten, met Hans Klok als grote publiekstrekker]]></title>
-            <link>https://www.volkskrant.nl/theater/in-theatershow-the-illusionists-bundelen-zeven-illusionisten-hun-krachten-met-hans-klok-als-grote-publiekstrekker~b836cb35/</link>
-            <guid isPermaLink="false">836cb35</guid>
-            <pubDate>Sun, 13 Dec 2026 16:32:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281262562/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281262562/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Het Nationale Ballet brengt ‘Cinderella’ terug als decemberklassieker, met een jonge generatie dansers]]></title>
-            <link>https://www.volkskrant.nl/cultuur-media/het-nationale-ballet-brengt-cinderella-terug-als-decemberklassieker-met-een-jonge-generatie-dansers~be350dc33/</link>
-            <guid isPermaLink="false">e350dc33</guid>
-            <pubDate>Sun, 13 Dec 2026 15:23:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281264814/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281264814/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Veelbelovend comedytalent Glodi Lugungu beziet het dagelijks leven vol verwondering in tweede show]]></title>
-            <link>https://www.volkskrant.nl/cultuur-media/veelbelovend-comedytalent-glodi-lugungu-beziet-het-dagelijks-leven-vol-verwondering-in-tweede-show~b0b089a4/</link>
-            <guid isPermaLink="false">0b089a4</guid>
-            <pubDate>Sun, 13 Dec 2026 14:46:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281275173/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281275173/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Prijswinnend choreograaf Dalton Jansen weet een angststoornis invoelbaar te verbeelden]]></title>
-            <link>https://www.volkskrant.nl/theater/prijswinnend-choreograaf-dalton-jansen-weet-een-angststoornis-invoelbaar-te-verbeelden~b9aa9d75/</link>
-            <guid isPermaLink="false">9aa9d75</guid>
-            <pubDate>Thu, 10 Dec 2026 12:29:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281196058/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281196058/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[De zingspraak in ‘A View from Nowhere’ is ontregelend; je wordt je bewust van je eigen manier van communiceren]]></title>
-            <link>https://www.volkskrant.nl/theater/de-zingspraak-in-a-view-from-nowhere-is-ontregelend-je-wordt-je-bewust-van-je-eigen-manier-van-communiceren~b0c4c8e0/</link>
-            <guid isPermaLink="false">0c4c8e0</guid>
-            <pubDate>Thu, 10 Dec 2026 11:55:01 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281194763/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281194763/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Komiek Bob Koomen vraagt zich in zijn solodebuut ‘Peer’ af hoe hij moet leven – en komt uit in de jungle]]></title>
-            <link>https://www.volkskrant.nl/cultuur-media/komiek-bob-koomen-vraagt-zich-in-zijn-solodebuut-peer-af-hoe-hij-moet-leven-en-komt-uit-in-de-jungle~b5a9510f/</link>
-            <guid isPermaLink="false">5a9510f</guid>
-            <pubDate>Tue, 08 Dec 2026 09:51:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281062353/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281062353/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Bij de musical ‘Vlieg met me mee’, met de fijne liedjes van Paul de Leeuw, verveel je je geen moment]]></title>
-            <link>https://www.volkskrant.nl/theater/bij-de-musical-vlieg-met-me-mee-met-de-fijne-liedjes-van-paul-de-leeuw-verveel-je-je-geen-moment~b27bd8ee/</link>
-            <guid isPermaLink="false">27bd8ee</guid>
-            <pubDate>Mon, 07 Dec 2026 12:08:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281099914/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281099914/feature-crop/320/320/afbeelding"/>
-            </media:content>
-        </item>
-        <item>
-            <title><![CDATA[Onverwachte winnaars, ophef over AI en de onvermijdelijke Heerma van Vossen: dit was het literaire jaar 2026]]></title>
-            <link>https://www.volkskrant.nl/boeken/literair-jaaroverzicht-onverwachte-winnaars-ophef-over-ai-en-de-onvermijdelijke-heerma-van-vossen~b0b90c14/</link>
-            <guid isPermaLink="false">0b90c14</guid>
-            <pubDate>Thu, 10 Dec 2026 14:52:00 GMT</pubDate>
-            <media:content type="image/jpeg" url="https://image.volkskrant.nl/281137025/feature-crop/320/320/afbeelding">
-                <media:thumbnail url="https://image.volkskrant.nl/281137025/feature-crop/320/320/afbeelding"/>
             </media:content>
         </item>
         <item>
