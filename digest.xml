@@ -3,70 +3,70 @@
 <channel>
 <title>MYRSS Daily Digest</title>
 <link>https://github.com/RTomassi/myrss</link>
-<description>17 December 2026: eight world-affairs selections and one Aftermath wind-down. All quotas met. Morning feeds and seven-day archive supplemented by Reuters updates. No repeated links from the previous edition. Date-only timestamps use midnight UTC.</description>
-<pubDate>Thu, 17 Dec 2026 17:52:20 GMT</pubDate>
+<description>18 December 2026: eight world-affairs selections and one Aftermath wind-down. All quotas met. Morning feeds and seven-day archive; original Reuters reports checked. One FTM article is slightly older than 48 hours. No repeated links from the previous edition. Date-only timestamps use midnight UTC.</description>
+<pubDate>Fri, 18 Dec 2026 17:38:24 GMT</pubDate>
 <item>
-<title>de Volkskrant | EU takes another step towards Ukrainian membership</title>
-<link>https://www.volkskrant.nl/politiek/eu-geeft-zelensky-warm-bad-met-nieuwe-stap-op-weg-naar-eu-lidmaatschap~b2b98f475/</link>
-<description>The EU has taken a further step towards Ukraine’s accession, according to the newspaper. RSS headline only.</description>
-<pubDate>Thu, 17 Dec 2026 01:05:32 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/politiek/eu-geeft-zelensky-warm-bad-met-nieuwe-stap-op-weg-naar-eu-lidmaatschap~b2b98f475/</guid>
+<title>de Volkskrant | Belgium’s prime minister seeks fresh elections</title>
+<link>https://www.volkskrant.nl/buitenland/belgische-premier-de-wever-stuurt-aan-op-nieuwe-verkiezingen~bd0ae634/</link>
+<description>De Volkskrant reports that Bart De Wever is moving towards new elections. RSS headline only; the outcome is not established.</description>
+<pubDate>Thu, 17 Dec 2026 22:17:42 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/belgische-premier-de-wever-stuurt-aan-op-nieuwe-verkiezingen~bd0ae634/</guid>
 </item>
 <item>
-<title>de Volkskrant | Gazan child denied travel to the Netherlands for heart surgery</title>
-<link>https://www.volkskrant.nl/binnenland/de-6-jarige-ghaith-uit-gaza-mag-niet-naar-nederland-komen-voor-levensreddende-hartoperatie-dit-jongetje-is-het-slachtoffer-van-partijpolitiek~b92e5cf3/</link>
-<description>The newspaper reports that six-year-old Ghaith cannot travel to the Netherlands for potentially life-saving surgery. RSS headline only.</description>
-<pubDate>Thu, 17 Dec 2026 04:00:25 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/binnenland/de-6-jarige-ghaith-uit-gaza-mag-niet-naar-nederland-komen-voor-levensreddende-hartoperatie-dit-jongetje-is-het-slachtoffer-van-partijpolitiek~b92e5cf3/</guid>
+<title>de Volkskrant | European prosecutors raid Vox party offices</title>
+<link>https://www.volkskrant.nl/buitenland/europees-om-doet-inval-in-partijkantoor-vox-om-verdenking-van-misbruik-europese-gelden~bbf37fd0/</link>
+<description>The European Public Prosecutor’s Office reportedly raided the Spanish party’s offices over suspected misuse of EU funds. RSS headline only; allegations are not findings of guilt.</description>
+<pubDate>Thu, 17 Dec 2026 17:44:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/europees-om-doet-inval-in-partijkantoor-vox-om-verdenking-van-misbruik-europese-gelden~bbf37fd0/</guid>
 </item>
 <item>
-<title>New York Times | Iran’s energy crisis forces shutdowns</title>
-<link>https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html</link>
-<description>War has aggravated longstanding underinvestment and policy problems, leaving a major gas-producing country struggling with severe energy shortages. RSS summary.</description>
-<pubDate>Wed, 16 Dec 2026 14:54:07 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html</guid>
+<title>New York Times | Ebola threatens Congo’s capital</title>
+<link>https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html</link>
+<description>Health authorities are struggling to prevent Ebola from spreading along the Congo River towards Kinshasa, home to 17 million people. RSS summary.</description>
+<pubDate>Thu, 17 Dec 2026 21:42:04 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html</guid>
 </item>
 <item>
-<title>New York Times | Thousands flee Haiti by sea after anti-gang offensive fails</title>
-<link>https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html</link>
-<description>An offensive in Carrefour failed to protect civilians, prompting dangerous attempts to escape by sea. RSS summary.</description>
-<pubDate>Wed, 16 Dec 2026 20:51:08 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html</guid>
+<title>New York Times | Germany prepares expanded intelligence powers</title>
+<link>https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</link>
+<description>Proposed legislation would strengthen intelligence agencies amid tensions with Russia, while critics warn of risks to civil liberties. RSS summary.</description>
+<pubDate>Fri, 18 Dec 2026 05:00:17 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</guid>
 </item>
 <item>
-<title>Follow the Money | Ikea’s Dutch corporate structure yields major tax savings</title>
-<link>https://www.ftm.nl/artikelen/ikea-bespaart-honderden-miljoenen-euros-belasting-door-merkwaardige-structuur-in-nederland</link>
-<description>FTM examines how Ikea’s corporate arrangements allow hundreds of millions of euros to move from other countries to the Netherlands on favourable tax terms. RSS summary.</description>
-<pubDate>Thu, 17 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/ikea-bespaart-honderden-miljoenen-euros-belasting-door-merkwaardige-structuur-in-nederland</guid>
+<title>Follow the Money | Why Brazilian meat giant JBS moved its headquarters to Amstelveen</title>
+<link>https://www.ftm.nl/artikelen/waarom-het-grootste-vleesbedrijf-ter-wereld-zijn-hoofdkantoor-naar-amstelveen-verplaatste</link>
+<description>FTM examines the Dutch corporate domicile of the world’s largest meat company, whose international reputation has been affected by corruption scandals and Amazon deforestation. RSS summary.</description>
+<pubDate>Fri, 18 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/waarom-het-grootste-vleesbedrijf-ter-wereld-zijn-hoofdkantoor-naar-amstelveen-verplaatste</guid>
 </item>
 <item>
-<title>Follow the Money | Stellantis faces tax risks following Dutch relocation</title>
-<link>https://www.ftm.nl/artikelen/bedrijf-achter-fiat-peugeot-en-opel-verhuisde-naar-nederland-nu-loopt-het-grote-risicos</link>
-<description>Leiden University research for FTM suggests US tax authorities could challenge the carmaker’s tax residence following its 2021 relocation. RSS summary.</description>
-<pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/bedrijf-achter-fiat-peugeot-en-opel-verhuisde-naar-nederland-nu-loopt-het-grote-risicos</guid>
+<title>Follow the Money | Millionaire sentenced to prison over biodiesel fraud</title>
+<link>https://www.ftm.nl/artikelen/miljonair-peter-bakker-veroordeeld-tot-gevangenisstraf-voor-biodieselfraude</link>
+<description>An Amsterdam appeals court imposed a 21-month prison sentence on Peter Bakker after a lower court gave him a suspended sentence. He must also pay nearly €60 million in total, FTM reports. RSS summary.</description>
+<pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/miljonair-peter-bakker-veroordeeld-tot-gevangenisstraf-voor-biodieselfraude</guid>
 </item>
 <item>
-<title>Reuters | US Senate approves Chinese vehicle ban through at least 2042</title>
-<link>https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/</link>
-<description>The Senate unanimously backed restrictions on Chinese vehicles. Reuters subsequently reported that the House approved the bill, sending it to Trump. Original Reuters reporting summaries checked; later development included.</description>
-<pubDate>Thu, 17 Dec 2026 06:13:47 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/us-senate-passes-chinese-car-ban-through-least-2042-2026-12-16/</guid>
+<title>Reuters | South Korea proposes tougher cybercrime penalties</title>
+<link>https://www.reuters.com/legal/government/south-korea-plans-double-hacking-prison-terms-data-breaches-surge-2026-12-18/</link>
+<description>Following a sharp rise in reported data breaches, Seoul proposes doubling maximum hacking sentences and deploying domestic AI to protect critical infrastructure. Original Reuters reporting checked.</description>
+<pubDate>Fri, 18 Dec 2026 03:53:40 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/legal/government/south-korea-plans-double-hacking-prison-terms-data-breaches-surge-2026-12-18/</guid>
 </item>
 <item>
-<title>Reuters | Philippine Senate removes Vice President Sara Duterte</title>
-<link>https://www.reuters.com/world/asia-pacific/philippine-senate-convicts-vp-duterte-disqualifies-her-future-office-2026-12-17/</link>
-<description>An update to the morning feed’s impeachment story: Reuters reports that senators convicted Duterte, removing her from office and barring her from future public office. Original Reuters report checked; publication date verified, time not available.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/philippine-senate-convicts-vp-duterte-disqualifies-her-future-office-2026-12-17/</guid>
+<title>Reuters | Washington disputes Beijing’s account of Trump’s Taiwan remarks</title>
+<link>https://www.reuters.com/world/china/us-says-trump-quote-taiwan-attributed-him-by-china-is-inaccurate-2026-12-17/</link>
+<description>The US State Department says China inaccurately attributed remarks about Taiwan’s leader to Trump and maintains that US policy is unchanged. Original Reuters reporting checked.</description>
+<pubDate>Thu, 17 Dec 2026 23:38:18 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/china/us-says-trump-quote-taiwan-attributed-him-by-china-is-inaccurate-2026-12-17/</guid>
 </item>
 <item>
-<title>Aftermath | Valve Knows How To Run A Shopfront But Does Not Know How, Or Does Not Want To Be, The Custodian Of PC Gaming</title>
-<link>https://aftermath.site/valve-pc-gaming-ai-slop-steam/</link>
-<description>Wind-down: Luke Plunkett argues that Steam’s dominance brings responsibilities beyond selling games, particularly around discoverability, AI-generated content and moderation. Public full opinion article checked; publication date verified, timezone unspecified.</description>
-<pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://aftermath.site/valve-pc-gaming-ai-slop-steam/</guid>
+<title>Aftermath | GameStop auctions Game Informer’s historical collection</title>
+<link>https://aftermath.site/game-informer-vault-auction/</link>
+<description>Wind-down: Riley MacLeod examines the fate of a collection accumulated over the magazine’s 33-year run, and the tension between commercial ownership and preserving gaming history. Public article checked; publication date verified, time zone unspecified.</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://aftermath.site/game-informer-vault-auction/</guid>
 </item>
 </channel>
 </rss>
