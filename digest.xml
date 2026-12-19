@@ -1,72 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
-<channel>
+<rss version="2.0"><channel>
 <title>MYRSS Daily Digest</title>
 <link>https://github.com/RTomassi/myrss</link>
-<description>18 December 2026: eight world-affairs selections and one Aftermath wind-down. All quotas met. Morning feeds and seven-day archive; original Reuters reports checked. One FTM article is slightly older than 48 hours. No repeated links from the previous edition. Date-only timestamps use midnight UTC.</description>
-<pubDate>Fri, 18 Dec 2026 17:38:24 GMT</pubDate>
+<description>19 December 2026: all nine selections. Morning feeds and seven-day archive; one FTM selection older than 48 hours. No repeated links from yesterday. Reuters public reporting summaries checked; Aftermath longer-term duplication check incomplete. Date-only Aftermath timestamp uses midnight UTC.</description>
+<pubDate>Sat, 19 Dec 2026 17:10:46 GMT</pubDate>
 <item>
-<title>de Volkskrant | Belgium’s prime minister seeks fresh elections</title>
-<link>https://www.volkskrant.nl/buitenland/belgische-premier-de-wever-stuurt-aan-op-nieuwe-verkiezingen~bd0ae634/</link>
-<description>De Volkskrant reports that Bart De Wever is moving towards new elections. RSS headline only; the outcome is not established.</description>
-<pubDate>Thu, 17 Dec 2026 22:17:42 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/belgische-premier-de-wever-stuurt-aan-op-nieuwe-verkiezingen~bd0ae634/</guid>
+<title>de Volkskrant | AFP investigation challenges Iran’s account of Hormuz incidents</title>
+<link>https://www.volkskrant.nl/buitenland/live-afp-onderzoek-schepen-in-straat-van-hormuz-varen-niet-op-mijnen-zoals-iran-beweert-maar-worden-getroffen-door-drones~b6440ed1/</link>
+<description>De Volkskrant’s live headline cites AFP findings attributing ship strikes to drones rather than mines. RSS headline only; independent verification not undertaken.</description>
+<pubDate>Sat, 19 Dec 2026 10:48:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/live-afp-onderzoek-schepen-in-straat-van-hormuz-varen-niet-op-mijnen-zoals-iran-beweert-maar-worden-getroffen-door-drones~b6440ed1/</guid>
 </item>
 <item>
-<title>de Volkskrant | European prosecutors raid Vox party offices</title>
-<link>https://www.volkskrant.nl/buitenland/europees-om-doet-inval-in-partijkantoor-vox-om-verdenking-van-misbruik-europese-gelden~bbf37fd0/</link>
-<description>The European Public Prosecutor’s Office reportedly raided the Spanish party’s offices over suspected misuse of EU funds. RSS headline only; allegations are not findings of guilt.</description>
-<pubDate>Thu, 17 Dec 2026 17:44:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/europees-om-doet-inval-in-partijkantoor-vox-om-verdenking-van-misbruik-europese-gelden~bbf37fd0/</guid>
+<title>de Volkskrant | UN extends Congo peacekeeping mission</title>
+<link>https://www.volkskrant.nl/buitenland/vn-veiligheidsraad-verlengt-vredesmissie-in-congo-met-een-jaar~b66e6816/</link>
+<description>The Security Council has extended the peacekeeping mission for another year, according to the RSS headline.</description>
+<pubDate>Sat, 19 Dec 2026 00:36:19 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/vn-veiligheidsraad-verlengt-vredesmissie-in-congo-met-een-jaar~b66e6816/</guid>
 </item>
 <item>
-<title>New York Times | Ebola threatens Congo’s capital</title>
-<link>https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html</link>
-<description>Health authorities are struggling to prevent Ebola from spreading along the Congo River towards Kinshasa, home to 17 million people. RSS summary.</description>
-<pubDate>Thu, 17 Dec 2026 21:42:04 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html</guid>
+<title>New York Times | France secures election-year budget</title>
+<link>https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</link>
+<description>Prime Minister Sébastien Lecornu survived confidence challenges to secure passage of the budget, with further protests expected. RSS summary.</description>
+<pubDate>Sat, 19 Dec 2026 05:01:06 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html</guid>
 </item>
 <item>
-<title>New York Times | Germany prepares expanded intelligence powers</title>
-<link>https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</link>
-<description>Proposed legislation would strengthen intelligence agencies amid tensions with Russia, while critics warn of risks to civil liberties. RSS summary.</description>
-<pubDate>Fri, 18 Dec 2026 05:00:17 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html</guid>
+<title>New York Times | Lebanon confronts Hezbollah’s continuing influence</title>
+<link>https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html</link>
+<description>Despite its weakened position, Hezbollah retains the ability to disrupt Beirut as the government adopts a tougher stance. RSS summary.</description>
+<pubDate>Fri, 18 Dec 2026 10:27:39 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html</guid>
 </item>
 <item>
-<title>Follow the Money | Why Brazilian meat giant JBS moved its headquarters to Amstelveen</title>
-<link>https://www.ftm.nl/artikelen/waarom-het-grootste-vleesbedrijf-ter-wereld-zijn-hoofdkantoor-naar-amstelveen-verplaatste</link>
-<description>FTM examines the Dutch corporate domicile of the world’s largest meat company, whose international reputation has been affected by corruption scandals and Amazon deforestation. RSS summary.</description>
-<pubDate>Fri, 18 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/waarom-het-grootste-vleesbedrijf-ter-wereld-zijn-hoofdkantoor-naar-amstelveen-verplaatste</guid>
+<title>Follow the Money | The Netherlands’ 25 biggest tax-haven beneficiaries</title>
+<link>https://www.ftm.nl/artikelen/dit-zijn-de-25-grootste-profiteurs-van-belasting-paradijs-nederland-in-2026</link>
+<description>FTM and Leiden University tax-law researchers compile a ranking highlighting the continued use of Dutch corporate structures by multinational businesses. RSS summary.</description>
+<pubDate>Sat, 19 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/dit-zijn-de-25-grootste-profiteurs-van-belasting-paradijs-nederland-in-2026</guid>
 </item>
 <item>
-<title>Follow the Money | Millionaire sentenced to prison over biodiesel fraud</title>
-<link>https://www.ftm.nl/artikelen/miljonair-peter-bakker-veroordeeld-tot-gevangenisstraf-voor-biodieselfraude</link>
-<description>An Amsterdam appeals court imposed a 21-month prison sentence on Peter Bakker after a lower court gave him a suspended sentence. He must also pay nearly €60 million in total, FTM reports. RSS summary.</description>
-<pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/miljonair-peter-bakker-veroordeeld-tot-gevangenisstraf-voor-biodieselfraude</guid>
+<title>Follow the Money | Human-rights concerns over ending penalties in benefits scandal</title>
+<link>https://www.ftm.nl/artikelen/stoppen-met-dwangsom-voor-toeslagen-ouders-staat-op-gespannen-voet-met-mensenrechten</link>
+<description>FTM examines whether ending penalty payments for affected parents conflicts with human rights. RSS headline only; older selection to avoid repeating yesterday’s articles.</description>
+<pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/stoppen-met-dwangsom-voor-toeslagen-ouders-staat-op-gespannen-voet-met-mensenrechten</guid>
 </item>
 <item>
-<title>Reuters | South Korea proposes tougher cybercrime penalties</title>
-<link>https://www.reuters.com/legal/government/south-korea-plans-double-hacking-prison-terms-data-breaches-surge-2026-12-18/</link>
-<description>Following a sharp rise in reported data breaches, Seoul proposes doubling maximum hacking sentences and deploying domestic AI to protect critical infrastructure. Original Reuters reporting checked.</description>
-<pubDate>Fri, 18 Dec 2026 03:53:40 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/legal/government/south-korea-plans-double-hacking-prison-terms-data-breaches-surge-2026-12-18/</guid>
+<title>Reuters | US prepares deportation proceedings against Somali refugees</title>
+<link>https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/</link>
+<description>Rubio’s determination opens the way to proceedings against thousands of refugees without permanent residency. Advocates dispute the administration’s justification. Reuters public reporting summary.</description>
+<pubDate>Sat, 19 Dec 2026 03:52:12 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/</guid>
 </item>
 <item>
-<title>Reuters | Washington disputes Beijing’s account of Trump’s Taiwan remarks</title>
-<link>https://www.reuters.com/world/china/us-says-trump-quote-taiwan-attributed-him-by-china-is-inaccurate-2026-12-17/</link>
-<description>The US State Department says China inaccurately attributed remarks about Taiwan’s leader to Trump and maintains that US policy is unchanged. Original Reuters reporting checked.</description>
-<pubDate>Thu, 17 Dec 2026 23:38:18 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/china/us-says-trump-quote-taiwan-attributed-him-by-china-is-inaccurate-2026-12-17/</guid>
+<title>Reuters | India proposes child-safety restrictions on social platforms</title>
+<link>https://www.reuters.com/world/india/india-watchdog-proposes-social-media-curbs-not-ban-children-2026-12-19/</link>
+<description>Draft rules would restrict recommendation algorithms and certain chatbot features for minors rather than impose a blanket social-media ban. Reuters public reporting summary.</description>
+<pubDate>Sat, 19 Dec 2026 08:27:52 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/india/india-watchdog-proposes-social-media-curbs-not-ban-children-2026-12-19/</guid>
 </item>
 <item>
-<title>Aftermath | GameStop auctions Game Informer’s historical collection</title>
-<link>https://aftermath.site/game-informer-vault-auction/</link>
-<description>Wind-down: Riley MacLeod examines the fate of a collection accumulated over the magazine’s 33-year run, and the tension between commercial ownership and preserving gaming history. Public article checked; publication date verified, time zone unspecified.</description>
-<pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://aftermath.site/game-informer-vault-auction/</guid>
+<title>Aftermath | The coffee details of GTA VI</title>
+<link>https://aftermath.site/gta-vi-6-coffee/</link>
+<description>Wind-down: Luke Plunkett explores how small details in the depiction of coffee contribute to a convincing game world. Public article excerpt; date verified, time zone unspecified.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://aftermath.site/gta-vi-6-coffee/</guid>
 </item>
-</channel>
-</rss>
+</channel></rss>
