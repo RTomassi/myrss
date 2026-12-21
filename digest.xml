@@ -2,69 +2,69 @@
 <rss version="2.0"><channel>
 <title>MYRSS Daily Digest</title>
 <link>https://github.com/RTomassi/myrss</link>
-<description>20 December 2026: nine selections from morning feeds, seven-day archive and public reporting. One FTM article older than 48 hours to avoid yesterday’s stories. Aftermath longer-term duplication check incomplete; date-only timestamp uses midnight UTC.</description>
-<pubDate>Sun, 20 Dec 2026 17:10:00 GMT</pubDate>
+<description>21 December 2026: nine selections from the seven-day archive, feeds collected by 14:00 UTC and public reporting excerpts. One FTM selection is older than 48 hours. Aftermath checked against yesterday’s digest; longer-term duplication check incomplete. Date-only Aftermath timestamp uses midnight UTC.</description>
+<pubDate>Mon, 21 Dec 2026 17:11:28 GMT</pubDate>
 <item>
-<title>de Volkskrant | US troop presence in South Korea under pressure</title>
-<link>https://www.volkskrant.nl/buitenland/trump-eist-dat-zuid-korea-meer-betaalt-voor-troepenmacht-vs-en-dreigt-militairen-terug-te-trekken~ba9d66ae/</link>
-<description>Trump demands greater South Korean contributions towards US forces and threatens withdrawals, according to the RSS headline.</description>
-<pubDate>Sat, 19 Dec 2026 15:03:10 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/trump-eist-dat-zuid-korea-meer-betaalt-voor-troepenmacht-vs-en-dreigt-militairen-terug-te-trekken~ba9d66ae/</guid>
+<title>de Volkskrant | Montenegro as a test case for EU enlargement</title>
+<link>https://www.volkskrant.nl/politiek/een-iets-grotere-eu-komt-met-veel-extra-waarborgen-montenegro-is-testcase-voor-toetreding-van-andere-landen~b9e2b519/</link>
+<description>RSS headline only: Montenegro’s accession is presented as a test of EU enlargement with additional safeguards.</description>
+<pubDate>Sun, 20 Dec 2026 11:31:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/politiek/een-iets-grotere-eu-komt-met-veel-extra-waarborgen-montenegro-is-testcase-voor-toetreding-van-andere-landen~b9e2b519/</guid>
 </item>
 <item>
-<title>de Volkskrant | Britain’s king and government clash over Lords reform</title>
-<link>https://www.volkskrant.nl/buitenland/britse-koning-charles-ligt-overhoop-met-zijn-regering-omtrent-plan-hogerhuis-af-te-schaffen~b81335d8/</link>
-<description>The headline reports disagreement over plans to abolish the House of Lords. RSS headline only.</description>
-<pubDate>Sun, 20 Dec 2026 10:55:56 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/britse-koning-charles-ligt-overhoop-met-zijn-regering-omtrent-plan-hogerhuis-af-te-schaffen~b81335d8/</guid>
+<title>de Volkskrant | US chip legislation could affect ASML</title>
+<link>https://www.volkskrant.nl/economie/senaat-akkoord-met-gevreesde-match-act-asml-mogelijk-de-dupe~b15bef55/</link>
+<description>RSS headline only: the US Senate has approved the MATCH Act, with potentially adverse consequences for ASML.</description>
+<pubDate>Mon, 21 Dec 2026 10:36:14 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/economie/senaat-akkoord-met-gevreesde-match-act-asml-mogelijk-de-dupe~b15bef55/</guid>
 </item>
 <item>
-<title>New York Times | Nepal flood investigation</title>
-<link>https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html</link>
-<description>The Times investigation says Nepal initially declined assistance and China failed to answer an information request before the catastrophic flood. RSS summary.</description>
-<pubDate>Sun, 20 Dec 2026 10:00:16 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html</guid>
+<title>New York Times | Iran’s oil wealth and military spending</title>
+<link>https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html</link>
+<description>RSS summary: an examination of public expenditure traces the military’s accumulation of resources and the costs borne by ordinary Iranians.</description>
+<pubDate>Mon, 21 Dec 2026 10:10:48 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html</guid>
 </item>
 <item>
-<title>New York Times | South Africa’s troubled immigration system</title>
-<link>https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html</link>
-<description>A Nigerian-born man's residency struggle illustrates criticisms of an inefficient immigration system amid mounting opposition to immigration. RSS summary.</description>
-<pubDate>Sun, 20 Dec 2026 05:01:06 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html</guid>
+<title>New York Times | Shipping billionaire linked to Russian arms procurement</title>
+<link>https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html</link>
+<description>RSS summary: the Times reports that Dzhamaldin Pashaev’s shipping operations have helped Moscow obtain foreign weapons and technology for its war against Ukraine.</description>
+<pubDate>Mon, 21 Dec 2026 10:01:18 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html</guid>
 </item>
 <item>
-<title>Follow the Money | Life aboard Russia’s shadow fleet</title>
-<link>https://www.ftm.nl/artikelen/aanvallen-sancties-en-intimidatie-deze-zeelieden-vertellen-hoe-het-is-op-de-russische-schaduwvloot</link>
-<description>FTM examines the experiences of seafarers from countries including India, Myanmar and Bangladesh who help keep sanctioned Russian oil exports moving. RSS summary.</description>
-<pubDate>Sun, 20 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/aanvallen-sancties-en-intimidatie-deze-zeelieden-vertellen-hoe-het-is-op-de-russische-schaduwvloot</guid>
+<title>Follow the Money | Predictive AI experiment in Heerlen</title>
+<link>https://www.ftm.nl/artikelen/inwoners-heerlen-proefkonijn-bij-experiment-met-alziende-ai-machine</link>
+<description>RSS summary: Heerlen’s Pulse-Twin project seeks to predict crime and other problems in disadvantaged neighbourhoods. FTM reports ambitions for wider European adoption and expert criticism.</description>
+<pubDate>Mon, 21 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/inwoners-heerlen-proefkonijn-bij-experiment-met-alziende-ai-machine</guid>
 </item>
 <item>
-<title>Follow the Money | Biodiesel fraud conviction</title>
-<link>https://www.ftm.nl/artikelen/miljonair-peter-bakker-veroordeeld-tot-gevangenisstraf-voor-biodieselfraude</link>
-<description>An Amsterdam appeals court imposed a 21-month prison sentence on businessman Peter Bakker, who must also pay nearly €60 million, according to FTM. RSS summary; older selection.</description>
-<pubDate>Thu, 17 Dec 2026 16:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/miljonair-peter-bakker-veroordeeld-tot-gevangenisstraf-voor-biodieselfraude</guid>
+<title>Follow the Money | The Netherlands’ biggest tax-haven beneficiaries</title>
+<link>https://www.ftm.nl/artikelen/dit-zijn-de-25-grootste-profiteurs-van-belasting-paradijs-nederland-in-2026</link>
+<description>RSS summary: a ranking compiled with Leiden University tax-law researchers examines companies using Dutch structures despite anti-avoidance measures. Older selection to avoid repeating yesterday’s articles.</description>
+<pubDate>Sat, 19 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/dit-zijn-de-25-grootste-profiteurs-van-belasting-paradijs-nederland-in-2026</guid>
 </item>
 <item>
-<title>Reuters | India and Pakistan exchange diplomatic protests</title>
-<link>https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/</link>
-<description>Both governments summoned diplomats over a border shooting on 17 December. Their accounts conflict and Reuters could not independently verify them. Public reporting summary.</description>
-<pubDate>Sun, 20 Dec 2026 10:17:48 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/india/india-summons-pakistan-diplomat-over-border-incident-2026-12-20/</guid>
+<title>Reuters | Greenland’s leader recalls fears of US military capture</title>
+<link>https://www.reuters.com/world/americas/greenlands-leader-says-he-feared-us-military-capture-amid-trump-interest-2026-12-21/</link>
+<description>Public reporting excerpt: Jens-Frederik Nielsen told Danish broadcaster DR that Maduro’s capture prompted fears for his own safety. Greenlandic ministers discussed continuity of government.</description>
+<pubDate>Mon, 21 Dec 2026 11:35:43 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/americas/greenlands-leader-says-he-feared-us-military-capture-amid-trump-interest-2026-12-21/</guid>
 </item>
 <item>
-<title>Reuters | Australian Home Affairs department hit by cyberattack</title>
-<link>https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/</link>
-<description>The department took some online services offline as a precaution while investigating an attack affecting non-core systems. Public reporting summary.</description>
-<pubDate>Sun, 20 Dec 2026 01:39:44 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/</guid>
+<title>Reuters | US bank liquidity reform shelved</title>
+<link>https://www.reuters.com/business/finance/us-bank-regulators-shelve-long-awaited-liquidity-rules-sources-say-2026-12-21/</link>
+<description>Public reporting excerpt: sources say regulators have paused reforms intended to address weaknesses exposed by the 2023 Silicon Valley Bank collapse, amid disagreements and competing priorities.</description>
+<pubDate>Mon, 21 Dec 2026 11:15:18 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/business/finance/us-bank-regulators-shelve-long-awaited-liquidity-rules-sources-say-2026-12-21/</guid>
 </item>
 <item>
-<title>Aftermath | Microsoft acquires a studio for Halo</title>
-<link>https://aftermath.site/microsoft-activision-methodical-halo/</link>
-<description>Wind-down: Riley MacLeod examines Activision’s acquisition of Methodical Games, which will develop the next Halo. Public article excerpt; publication date verified, time zone unspecified.</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://aftermath.site/microsoft-activision-methodical-halo/</guid>
+<title>Aftermath | The surprising attention to coffee in GTA VI</title>
+<link>https://aftermath.site/gta-vi-6-coffee/</link>
+<description>Wind-down, public article excerpt: Luke Plunkett explores how Rockstar’s depiction of coffee illustrates the attention to everyday detail in its virtual world. Published 14 December; time zone unspecified, date-only RSS timestamp.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://aftermath.site/gta-vi-6-coffee/</guid>
 </item>
 </channel></rss>
