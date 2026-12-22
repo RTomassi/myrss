@@ -2,69 +2,69 @@
 <rss version="2.0"><channel>
 <title>MYRSS Daily Digest</title>
 <link>https://github.com/RTomassi/myrss</link>
-<description>21 December 2026: nine selections from the seven-day archive, feeds collected by 14:00 UTC and public reporting excerpts. One FTM selection is older than 48 hours. Aftermath checked against yesterday’s digest; longer-term duplication check incomplete. Date-only Aftermath timestamp uses midnight UTC.</description>
-<pubDate>Mon, 21 Dec 2026 17:11:28 GMT</pubDate>
+<description>22 December 2026: nine selections from the seven-day archive and feeds collected by 13:21 UTC, supplemented by public reporting. One older FTM article repeats a recent edition because fresh non-repeated FTM articles are limited. Aftermath checked against seven recent digest revisions.</description>
+<pubDate>Tue, 22 Dec 2026 17:46:34 GMT</pubDate>
 <item>
-<title>de Volkskrant | Montenegro as a test case for EU enlargement</title>
-<link>https://www.volkskrant.nl/politiek/een-iets-grotere-eu-komt-met-veel-extra-waarborgen-montenegro-is-testcase-voor-toetreding-van-andere-landen~b9e2b519/</link>
-<description>RSS headline only: Montenegro’s accession is presented as a test of EU enlargement with additional safeguards.</description>
-<pubDate>Sun, 20 Dec 2026 11:31:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/politiek/een-iets-grotere-eu-komt-met-veel-extra-waarborgen-montenegro-is-testcase-voor-toetreding-van-andere-landen~b9e2b519/</guid>
+<title>de Volkskrant | UN deadlock leads to interim secretary-general</title>
+<link>https://www.volkskrant.nl/buitenland/impasse-dwingt-vn-veiligheidsraad-om-tijdelijke-secretaris-generaal-te-kiezen-catherine-pollard~bfce024e/</link>
+<description>RSS headline only: the Security Council’s impasse has led to the selection of Catherine Pollard as temporary secretary-general.</description>
+<pubDate>Mon, 21 Dec 2026 21:16:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/impasse-dwingt-vn-veiligheidsraad-om-tijdelijke-secretaris-generaal-te-kiezen-catherine-pollard~bfce024e/</guid>
 </item>
 <item>
-<title>de Volkskrant | US chip legislation could affect ASML</title>
-<link>https://www.volkskrant.nl/economie/senaat-akkoord-met-gevreesde-match-act-asml-mogelijk-de-dupe~b15bef55/</link>
-<description>RSS headline only: the US Senate has approved the MATCH Act, with potentially adverse consequences for ASML.</description>
-<pubDate>Mon, 21 Dec 2026 10:36:14 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/economie/senaat-akkoord-met-gevreesde-match-act-asml-mogelijk-de-dupe~b15bef55/</guid>
+<title>de Volkskrant | More computer vulnerabilities discovered and exploited</title>
+<link>https://www.volkskrant.nl/economie/steeds-meer-kwetsbaarheden-in-computersystemen-ontdekt-en-misbruikt~b330caac/</link>
+<description>RSS headline only: the paper reports an increase in both the discovery and exploitation of computer-system vulnerabilities.</description>
+<pubDate>Tue, 22 Dec 2026 04:00:27 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/economie/steeds-meer-kwetsbaarheden-in-computersystemen-ontdekt-en-misbruikt~b330caac/</guid>
 </item>
 <item>
-<title>New York Times | Iran’s oil wealth and military spending</title>
-<link>https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html</link>
-<description>RSS summary: an examination of public expenditure traces the military’s accumulation of resources and the costs borne by ordinary Iranians.</description>
-<pubDate>Mon, 21 Dec 2026 10:10:48 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html</guid>
+<title>New York Times | Ukrainian steelworks goes cold</title>
+<link>https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html</link>
+<description>RSS summary: the shutdown in Kryvyi Rih threatens thousands of jobs as Russian economic warfare targets Ukrainian industry.</description>
+<pubDate>Tue, 22 Dec 2026 13:04:17 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html</guid>
 </item>
 <item>
-<title>New York Times | Shipping billionaire linked to Russian arms procurement</title>
-<link>https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html</link>
-<description>RSS summary: the Times reports that Dzhamaldin Pashaev’s shipping operations have helped Moscow obtain foreign weapons and technology for its war against Ukraine.</description>
-<pubDate>Mon, 21 Dec 2026 10:01:18 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html</guid>
+<title>New York Times | Costa Rica’s democratic institutions under pressure</title>
+<link>https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html</link>
+<description>RSS summary: attempts by right-wing leaders to weaken judicial institutions and the press are testing the country’s longstanding democratic safeguards.</description>
+<pubDate>Tue, 22 Dec 2026 10:00:39 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html</guid>
 </item>
 <item>
-<title>Follow the Money | Predictive AI experiment in Heerlen</title>
-<link>https://www.ftm.nl/artikelen/inwoners-heerlen-proefkonijn-bij-experiment-met-alziende-ai-machine</link>
-<description>RSS summary: Heerlen’s Pulse-Twin project seeks to predict crime and other problems in disadvantaged neighbourhoods. FTM reports ambitions for wider European adoption and expert criticism.</description>
-<pubDate>Mon, 21 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/inwoners-heerlen-proefkonijn-bij-experiment-met-alziende-ai-machine</guid>
+<title>Follow the Money | Can the digital euro protect Europe from US sanctions?</title>
+<link>https://www.ftm.nl/artikelen/kan-de-digitale-euro-ons-beschermen-tegen-amerikaanse-sancties</link>
+<description>RSS summary: FTM examines the agreement on a public digital currency and whether it could reduce dependence on banks, card networks and exposure to US sanctions.</description>
+<pubDate>Tue, 22 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/kan-de-digitale-euro-ons-beschermen-tegen-amerikaanse-sancties</guid>
 </item>
 <item>
-<title>Follow the Money | The Netherlands’ biggest tax-haven beneficiaries</title>
-<link>https://www.ftm.nl/artikelen/dit-zijn-de-25-grootste-profiteurs-van-belasting-paradijs-nederland-in-2026</link>
-<description>RSS summary: a ranking compiled with Leiden University tax-law researchers examines companies using Dutch structures despite anti-avoidance measures. Older selection to avoid repeating yesterday’s articles.</description>
-<pubDate>Sat, 19 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/dit-zijn-de-25-grootste-profiteurs-van-belasting-paradijs-nederland-in-2026</guid>
+<title>Follow the Money | Life aboard Russia’s shadow fleet</title>
+<link>https://www.ftm.nl/artikelen/aanvallen-sancties-en-intimidatie-deze-zeelieden-vertellen-hoe-het-is-op-de-russische-schaduwvloot</link>
+<description>RSS summary: seafarers from countries including India, Myanmar and Bangladesh describe their experiences aboard vessels sustaining Russian oil exports despite sanctions. Older selection, previously featured on 20 December; retained for its continuing relevance and limited fresh FTM supply.</description>
+<pubDate>Sun, 20 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/aanvallen-sancties-en-intimidatie-deze-zeelieden-vertellen-hoe-het-is-op-de-russische-schaduwvloot</guid>
 </item>
 <item>
-<title>Reuters | Greenland’s leader recalls fears of US military capture</title>
-<link>https://www.reuters.com/world/americas/greenlands-leader-says-he-feared-us-military-capture-amid-trump-interest-2026-12-21/</link>
-<description>Public reporting excerpt: Jens-Frederik Nielsen told Danish broadcaster DR that Maduro’s capture prompted fears for his own safety. Greenlandic ministers discussed continuity of government.</description>
-<pubDate>Mon, 21 Dec 2026 11:35:43 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/americas/greenlands-leader-says-he-feared-us-military-capture-amid-trump-interest-2026-12-21/</guid>
+<title>Reuters | Japan’s shrinking navy and its drone strategy</title>
+<link>https://www.reuters.com/world/asia-pacific/japans-navy-is-set-shrink-can-drones-fill-gap-2026-12-22/</link>
+<description>Original reporting: Japan plans to reduce its frontline fleet from 54 to 46 ships within a decade while investing in unmanned systems. Former defence officials question whether the approach can adequately protect shipping routes.</description>
+<pubDate>Tue, 22 Dec 2026 08:12:46 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/japans-navy-is-set-shrink-can-drones-fill-gap-2026-12-22/</guid>
 </item>
 <item>
-<title>Reuters | US bank liquidity reform shelved</title>
-<link>https://www.reuters.com/business/finance/us-bank-regulators-shelve-long-awaited-liquidity-rules-sources-say-2026-12-21/</link>
-<description>Public reporting excerpt: sources say regulators have paused reforms intended to address weaknesses exposed by the 2023 Silicon Valley Bank collapse, amid disagreements and competing priorities.</description>
-<pubDate>Mon, 21 Dec 2026 11:15:18 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/business/finance/us-bank-regulators-shelve-long-awaited-liquidity-rules-sources-say-2026-12-21/</guid>
+<title>Reuters | Italy expands VAT dispute with digital platforms</title>
+<link>https://www.reuters.com/legal/transactional/italy-widens-vat-crackdown-spotify-tiktok-google-2026-12-22/</link>
+<description>Original reporting: Italian authorities are pursuing Spotify, TikTok and Google over whether personal data exchanged for digital services constitutes taxable consideration. The contested interpretation could have EU-wide implications.</description>
+<pubDate>Tue, 22 Dec 2026 10:06:35 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/legal/transactional/italy-widens-vat-crackdown-spotify-tiktok-google-2026-12-22/</guid>
 </item>
 <item>
-<title>Aftermath | The surprising attention to coffee in GTA VI</title>
-<link>https://aftermath.site/gta-vi-6-coffee/</link>
-<description>Wind-down, public article excerpt: Luke Plunkett explores how Rockstar’s depiction of coffee illustrates the attention to everyday detail in its virtual world. Published 14 December; time zone unspecified, date-only RSS timestamp.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://aftermath.site/gta-vi-6-coffee/</guid>
+<title>Aftermath | What happened to Dot Esports’ archive?</title>
+<link>https://aftermath.site/dotesports-owner-gambling/</link>
+<description>Wind-down, public reporting excerpt: Riley MacLeod discusses Mikhail Klimentov’s investigation into the gaming site’s ownership change, removal of articles and addition of gambling-related content. Published 21 December; date-only timestamp because the time zone is unspecified.</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://aftermath.site/dotesports-owner-gambling/</guid>
 </item>
 </channel></rss>
