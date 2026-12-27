@@ -15,7 +15,14 @@
 		<language>en-GB</language>
 		<sy:updatePeriod>hourly</sy:updatePeriod>
 		<sy:updateFrequency>1</sy:updateFrequency>
-		<lastBuildDate>Sat, 26 Dec 2026 13:15:36 +0100</lastBuildDate>
+		<lastBuildDate>Sun, 27 Dec 2026 13:30:49 +0100</lastBuildDate>
+					<item>
+				<title><![CDATA[Podcast | ‘Een tweedehands auto koop je ook niet zonder Bovag-garantie,’ zegt Banksy-expert Richard Hessink]]></title>
+				<link>https://www.ftm.nl/artikelen/ftm-interviewt-richard-hessink</link>
+				<pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
+				<dc:creator><![CDATA[Harm Ede Botje]]></dc:creator>
+				<description><![CDATA[In ‘Follow the Money interviewt’ spreken journalisten Annette van Soest en Harm Ede Botje met sleutelfiguren uit verschillende FTM-dossiers. Van toezichthouders en wetenschappers tot politici en juristen. Of het nu gaat om fraude en witwassen, de toekomst van ons landbouwbeleid of onze rechtsstaat: Follow the Money interviewt.]]></description>				<guid>https://www.ftm.nl/artikelen/ftm-interviewt-richard-hessink</guid>
+				<enclosure url="https://www.ftm.nl/uploads/media_filter/69c51e10b7e32/article_800_nocrop/71-05_FTM_Interviewt.jpg?v=0" type="image/jpeg" length="1600173" ></enclosure>			</item>
 					<item>
 				<title><![CDATA[Hoe is het nu met... de oud-Euro­commissaris die geld zou hebben witgewassen via loterij­tickets]]></title>
 				<link>https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-oud-euro-commissaris-die-geld-zou-hebben-witgewassen-via-loterij-tickets</link>
@@ -65,12 +72,5 @@
 				<dc:creator><![CDATA[David Davidson]]></dc:creator>
 				<description><![CDATA[Met het futuristische AI-systeem Pulse-Twin wil Heerlen criminaliteit en andere problemen in arme wijken voorspellen en aanpakken. De plannen gaan verder dan de gemeente openlijk toegeeft en moeten navolging krijgen in steden door heel Europa. Experts waarschuwen dat zo’n ‘alziend oog’ gedoemd is te mislukken.]]></description>				<guid>https://www.ftm.nl/artikelen/inwoners-heerlen-proefkonijn-bij-experiment-met-alziende-ai-machine</guid>
 				<enclosure url="https://www.ftm.nl/uploads/media_filter/6b200df85ee58/article_800_nocrop/IMG_6196.jpg?v=0" type="image/jpeg" length="3221787" ></enclosure>			</item>
-					<item>
-				<title><![CDATA[Aanvallen, sancties en intimidatie: deze zeelieden vertellen hoe het is op de Russische schaduwvloot]]></title>
-				<link>https://www.ftm.nl/artikelen/aanvallen-sancties-en-intimidatie-deze-zeelieden-vertellen-hoe-het-is-op-de-russische-schaduwvloot</link>
-				<pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
-				<dc:creator><![CDATA[Rob Hastings,Jess Staufenberg,Costanza Gambarini,Jesse Pinster]]></dc:creator>
-				<description><![CDATA[De Russische schaduwvloot vaart, ondanks alle westerse sancties, gewoon door. Dankzij zeelieden uit landen als India, Myanmar en Bangladesh blijft het Kremlin miljarden verdienen aan de verkoop van olie. Dit is hun verhaal.]]></description>				<guid>https://www.ftm.nl/artikelen/aanvallen-sancties-en-intimidatie-deze-zeelieden-vertellen-hoe-het-is-op-de-russische-schaduwvloot</guid>
-				<enclosure url="https://www.ftm.nl/uploads/media_filter/6b23be54de30e/article_800_nocrop/shadowfleet_indianworkers.jpg?v=0" type="image/jpeg" length="2331152" ></enclosure>			</item>
 			</channel>
 </rss>
