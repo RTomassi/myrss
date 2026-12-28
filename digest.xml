@@ -2,69 +2,69 @@
 <rss version="2.0"><channel>
 <title>MYRSS Daily Digest</title>
 <link>https://github.com/RTomassi/myrss</link>
-<description>27 December 2026: nine selections from current feeds and seven-day archive. Two older FTM investigations selected rather than repeating yesterday or including a podcast. No repeated links from yesterday; longer-term digest history not verified. Feed snapshot at 12:31 UTC.</description>
-<pubDate>Sun, 27 Dec 2026 17:36:44 GMT</pubDate>
+<description>28 December 2026: nine selections from the feeds and seven-day archive, plus Aftermath. One older FTM investigation included rather than a podcast. No repeated links from yesterday; longer-term digest history not verified. Feed snapshot approximately 15:23 UTC. Item timestamps follow source feeds; Aftermath local publication time converted assuming US Eastern time.</description>
+<pubDate>Mon, 28 Dec 2026 17:43:50 GMT</pubDate>
 <item>
-<title>de Volkskrant | Sudan accuses Ethiopia of enabling RSF attacks</title>
-<link>https://www.volkskrant.nl/buitenland/rsf-lanceert-aanvallen-op-soedanese-regeringsleger-vanuit-ethiopie-soedan-spreekt-van-oorlogsverklaring~b931cfce/</link>
-<description>RSS headline only: Sudan describes reported cross-border attacks by the RSF from Ethiopia as a declaration of war.</description>
-<pubDate>Sat, 26 Dec 2026 14:28:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/rsf-lanceert-aanvallen-op-soedanese-regeringsleger-vanuit-ethiopie-soedan-spreekt-van-oorlogsverklaring~b931cfce/</guid>
+<title>Reuters | US strikes Cuba, Trump claims weapons destroyed</title>
+<link>https://www.reuters.com/world/us/trump-says-us-struck-military-targets-cuba-destroyed-weapons-2026-12-28/</link>
+<description>Public article summary: Trump announced US military strikes in Havana, claiming Cuban weapons threatened the United States. Cuba denies posing such a threat; the claimed destruction and threat assessment are not independently established.</description>
+<pubDate>Mon, 28 Dec 2026 09:14:31 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/us/trump-says-us-struck-military-targets-cuba-destroyed-weapons-2026-12-28/</guid>
 </item>
 <item>
-<title>de Volkskrant | Protests against Israel's new government turn violent</title>
-<link>https://www.volkskrant.nl/buitenland/rellen-bij-betoging-tegen-nieuwe-regering-israel-29-arrestaties-31-agenten-gewond~b34f1312/</link>
-<description>RSS headline only: Demonstrations against the new Israeli government resulted in arrests and injuries to police.</description>
-<pubDate>Sun, 27 Dec 2026 00:07:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/rellen-bij-betoging-tegen-nieuwe-regering-israel-29-arrestaties-31-agenten-gewond~b34f1312/</guid>
+<title>New York Times | Taiwan rejects Trump's claim that it is part of China</title>
+<link>https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html</link>
+<description>RSS summary: Taiwan rejected Trump's characterisation of the island as China, made during criticism of legislation tightening advanced AI chip export controls.</description>
+<pubDate>Mon, 28 Dec 2026 08:31:14 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html</guid>
 </item>
 <item>
-<title>New York Times | Aden braces for war</title>
-<link>https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html</link>
-<description>RSS summary: Residents of Yemen's historic port city are anxious as Iranian-allied Houthi fighters approach.</description>
-<pubDate>Sun, 27 Dec 2026 10:01:02 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html</guid>
+<title>Reuters | Iran sets conditions for direct US talks</title>
+<link>https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/</link>
+<description>Public article summary: Tehran says negotiations require sanctions relief, an end to the US naval blockade and an end to hostilities. Washington's reported offer excluded sanctions and the blockade.</description>
+<pubDate>Mon, 28 Dec 2026 11:22:35 GMT</pubDate>
+<guid isPermaLink="true">https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/</guid>
 </item>
 <item>
-<title>New York Times | Serbia's election and relations with Russia</title>
-<link>https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</link>
-<description>RSS summary: A new political order faces allegations that Moscow was behind a bombing at a Serbian factory.</description>
-<pubDate>Sun, 27 Dec 2026 05:01:22 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</guid>
+<title>de Volkskrant | Sheikh Hasina's blocked return to Bangladesh</title>
+<link>https://www.volkskrant.nl/buitenland/waarom-mag-oud-premier-sheikh-hasina-niet-terugkeren-naar-bangladesh~b63b99d8/</link>
+<description>RSS headline only: An explainer on why Bangladesh's former prime minister cannot return to the country.</description>
+<pubDate>Mon, 28 Dec 2026 13:50:15 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/buitenland/waarom-mag-oud-premier-sheikh-hasina-niet-terugkeren-naar-bangladesh~b63b99d8/</guid>
 </item>
 <item>
-<title>Follow the Money | Corporate surveys and Boskalis</title>
-<link>https://www.ftm.nl/artikelen/hoe-de-bedrijfs-enquetes-van-henk-volberda-de-beeldvorming-over-boskalis-beinvloeden</link>
-<description>RSS headline only: An examination of how Henk Volberda's corporate surveys influence perceptions of Boskalis. Older than 48 hours.</description>
-<pubDate>Wed, 23 Dec 2026 13:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/hoe-de-bedrijfs-enquetes-van-henk-volberda-de-beeldvorming-over-boskalis-beinvloeden</guid>
+<title>New York Times | Ukraine confronts Russia beyond Europe</title>
+<link>https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html</link>
+<description>RSS summary: The newspaper examines Ukraine's efforts to challenge Russian influence and military activity across Africa and the Middle East.</description>
+<pubDate>Sun, 27 Dec 2026 10:01:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html</guid>
 </item>
 <item>
-<title>Follow the Money | Revisiting South Pole's carbon credits</title>
-<link>https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-klimaat-adviseur-die-fictieve-carbon-credits-verkocht</link>
-<description>RSS summary: FTM revisits the carbon-credit company after earlier reporting that a major project's climate impact was overstated. Older than 48 hours.</description>
-<pubDate>Thu, 24 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-klimaat-adviseur-die-fictieve-carbon-credits-verkocht</guid>
+<title>de Volkskrant | Cyberincident disrupts scientific publishing</title>
+<link>https://www.volkskrant.nl/wetenschap/nature-en-andere-wetenschappelijke-publicaties-al-dagen-offline-door-cyberincident~b4814dc3/</link>
+<description>RSS headline only: Nature and other scientific publications have reportedly been offline for several days following a cyberincident.</description>
+<pubDate>Mon, 28 Dec 2026 15:12:40 GMT</pubDate>
+<guid isPermaLink="true">https://www.volkskrant.nl/wetenschap/nature-en-andere-wetenschappelijke-publicaties-al-dagen-offline-door-cyberincident~b4814dc3/</guid>
 </item>
 <item>
-<title>Reuters | China withholds findings of US trade investigations</title>
-<link>https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/</link>
-<description>Public article summary: Beijing completed two reciprocal trade investigations but deferred announcing their conclusions, despite an extended trade truce.</description>
-<pubDate>Sun, 27 Dec 2026 11:24:02 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/</guid>
+<title>Follow the Money | Revisiting the Wassenaar councillor investigation</title>
+<link>https://www.ftm.nl/artikelen/hoe-is-het-nu-met-ben-paulides</link>
+<description>RSS summary: FTM revisits allegations of financial exploitation involving councillor Ben Paulides and his partner, following his re-election earlier this year.</description>
+<pubDate>Mon, 28 Dec 2026 05:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/hoe-is-het-nu-met-ben-paulides</guid>
 </item>
 <item>
-<title>Reuters | SK Hynix begins HBM4E production</title>
-<link>https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/</link>
-<description>Public article summary: The memory maker has begun producing next-generation AI memory for customer qualification as competition with Samsung intensifies. A volume shipment timetable remains unspecified.</description>
-<pubDate>Sun, 27 Dec 2026 00:42:33 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/</guid>
+<title>Follow the Money | Fish-feed companies convicted of cartel formation</title>
+<link>https://www.ftm.nl/artikelen/visvoerreuzen-veroordeeld-voor-kartelvorming</link>
+<description>RSS headline only: FTM reports convictions involving major fish-feed suppliers for cartel formation. Older than 48 hours; selected over a podcast.</description>
+<pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+<guid isPermaLink="true">https://www.ftm.nl/artikelen/visvoerreuzen-veroordeeld-voor-kartelvorming</guid>
 </item>
 <item>
-<title>Aftermath | We Must Kill Windows For A Just Future</title>
-<link>https://aftermath.site/we-must-kill-windows/</link>
-<description>Wind-down, public article (opinion): Chris Person argues for moving to Linux, discusses Bazzite and Proton, and examines remaining obstacles including anti-cheat, professional applications and hardware support. Published 30 October; date-only timestamp.</description>
-<pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://aftermath.site/we-must-kill-windows/</guid>
+<title>Aftermath | GTA VI's fake indie game drove me up the wall</title>
+<link>https://aftermath.site/tenebrae-lux-gta-vi/</link>
+<description>Wind-down, public introduction: Chris Person explores Tenebrae Lux, a playable fictional indie game inside GTA VI, and its frustrating central puzzle.</description>
+<pubDate>Fri, 20 Nov 2026 18:02:00 GMT</pubDate>
+<guid isPermaLink="true">https://aftermath.site/tenebrae-lux-gta-vi/</guid>
 </item>
 </channel></rss>
