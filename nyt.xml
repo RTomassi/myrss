@@ -7,13 +7,109 @@
     <description></description>
     <language>en-us</language>
     <copyright>Copyright 2026 The New York Times Company</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 12:31:36 +0000</lastBuildDate>
-    <pubDate>Sun, 27 Dec 2026 10:03:51 +0000</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:19:38 +0000</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 15:19:28 +0000</pubDate>
     <image>
       <title>NYT &gt; World News</title>
       <url>https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png</url>
       <link>https://www.nytimes.com/section/world</link>
     </image>
+    <item>
+      <title>Live Updates: Trump Speaks at Mar-a-Lago After U.S. Attack on Cuba</title>
+      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military</guid>
+      <atom:link href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military" rel="standout"></atom:link>
+      <description>President Trump has said the strike was in response to “a large accumulation” of weapons in Cuba. Analysts, though, said it was unclear how much of a threat they posed.</description>
+      <dc:creator>The New York Times</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 15:19:28 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-promo-930am-et/28cuba-live-carousel-0-new-plkw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>The New York Times</media:credit>
+      <media:description>A Cuban navy base in Havana on Monday, after U.S. officials said they had carried out strikes.</media:description>
+    </item>
+    <item>
+      <title>France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.</title>
+      <link>https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html" rel="standout"></atom:link>
+      <description>One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.</description>
+      <dc:creator>Ségolène Le Stradic</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 05:01:08 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mental Health and Disorders</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Psychiatry and Psychiatrists</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Radio</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Depression (Mental)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drugs (Pharmaceuticals)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-france-anchor-profile-01-tvlz/28int-france-anchor-profile-01-tvlz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Juliette Pavy for The New York Times</media:credit>
+      <media:description>Nicolas Demorand during a recording of his radio show in Paris in September. His decision to discuss his mental health was considered rare in France.</media:description>
+    </item>
+    <item>
+      <title>Taiwan Rejects Trump’s Claim that Island is Part of China</title>
+      <link>https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html" rel="standout"></atom:link>
+      <description>President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.</description>
+      <dc:creator>Lily Kuo</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 08:31:14 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Territorial Disputes</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ministry of Commerce (China)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Xi Jinping</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiwan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Kenny Holston/The New York Times</media:credit>
+      <media:description>China’s leader, Xi Jinping, and President Trump meeting earlier this month. Analysts say China and the United States are trying to avoid all-out economic war even as they compete for technological supremacy.</media:description>
+    </item>
+    <item>
+      <title>Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear</title>
+      <link>https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html" rel="standout"></atom:link>
+      <description>A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.</description>
+      <dc:creator>Johnatan Reiss, Aaron Boxerman and Natan Odenheimer</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 15:06:30 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arabs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Assaults</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Shir Torem/Reuters</media:credit>
+      <media:description>Right-wing supporters of former Prime Minister Benjamin Netanyahu protesting in Tel Aviv on Saturday.</media:description>
+    </item>
+    <item>
+      <title>Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says</title>
+      <link>https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html" rel="standout"></atom:link>
+      <description>Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town with great fanfare but could not cross into her homeland.</description>
+      <dc:creator>Jeremy W. Peters, Saif Hasnat and Hari Kumar</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 13:12:47 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Capital Punishment</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Human Rights and Human Rights Violations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Crimes, Genocide and Crimes Against Humanity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bangladesh</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wazed, Hasina</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bangladesh Awami League</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-bangladesh-hasina-clmz/28int-bangladesh-hasina-clmz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Adnan Abidi/Reuters</media:credit>
+      <media:description>Sheikh Hasina, the former Bangladeshi prime minister, at the Petrapole land border crossing between India and Bangladesh on Monday.</media:description>
+    </item>
     <item>
       <title>How Ukraine Is Fighting Russia Around the World</title>
       <link>https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html</link>
@@ -21,31 +117,39 @@
       <atom:link href="https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html" rel="standout"></atom:link>
       <description>Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.</description>
       <dc:creator>Carlotta Gall, Oleksandr Chubko and Hussam Hammoud</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 10:00:59 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:01:00 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Budanov, Kyrylo</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Mercenaries and Private Military Contractors</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Wagner Group</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Syrsky, Oleksandr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mali</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Middle East</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sudan</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Syria</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">al-Burhan, Abdel Fattah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Assad, Bashar al-</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Planet Labs Pbc, via Agence France-Presse — Getty Images</media:credit>
       <media:description>A satellite image showing a burning ship in Benghazi, Libya, in November. Ukraine claimed responsibility for striking a Russian vessel in the port.</media:description>
+    </item>
+    <item>
+      <title>Why Trump has Struggled to Find a Compliant New Leader in Cuba</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html" rel="standout"></atom:link>
+      <description>Administration officials have pressed spy agencies to identify a potential leader who could take power.</description>
+      <dc:creator>Jim Tankersley</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 14:27:45 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Delcy (1969- )</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/world/28int-cuba-live-whos-next-0001/28int-cuba-live-whos-next-0001-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ramon Espinosa/Associated Press</media:credit>
+      <media:description>A demonstrator holds a framed composite image of Fidel Castro, Raul Castro and Cuba’s President Miguel Diaz-Canel, during the May Day parade at Revolution Square in Havana last year.</media:description>
     </item>
     <item>
       <title>Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration</title>
@@ -54,17 +158,52 @@
       <atom:link href="https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html" rel="standout"></atom:link>
       <description>Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.</description>
       <dc:creator>Genevieve Glatsky, Carlos Viguria and Marco Garro</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 10:01:57 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 10:01:58 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Peru</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Landslides and Mudslides</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Potatoes</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">French Fries</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Poultry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Food</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Restaurants</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Peru</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lima (Peru)</category>
+    </item>
+    <item>
+      <title>Netanyahu-Led Unrest Poses Early Test for Israel’s New Government</title>
+      <link>https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html" rel="standout"></atom:link>
+      <description>Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.</description>
+      <dc:creator>Aaron Boxerman</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 01:58:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Alexi J. Rosenfeld/Getty Images</media:credit>
+      <media:description>Right-wing protesters shooting fireworks at the police and the press at a demonstration in Tel Aviv on Saturday.</media:description>
+    </item>
+    <item>
+      <title>Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone</title>
+      <link>https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html" rel="standout"></atom:link>
+      <description>An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.</description>
+      <dc:creator>Kim Barker</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 18:07:13 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Fire Point LLC</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-ballistic-01-hqtk/27int-ukraine-ballistic-01-hqtk-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Efrem Lukatsky/Associated Press</media:credit>
+      <media:description>A Ukrainian FP-5 Flamingo missile streaking across the sky after being launched toward Russia late on Saturday.</media:description>
     </item>
     <item>
       <title>In Yemen, an Ancient Port City Girds for War</title>
@@ -73,38 +212,397 @@
       <atom:link href="https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html" rel="standout"></atom:link>
       <description>Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.</description>
       <dc:creator>Abdi Latif Dahir and David Guttenfelder</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 10:01:02 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 13:35:15 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Aden (Yemen)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bab al-Mandab Strait</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Red Sea</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/18/multimedia/00int-aden-dispatch-promo-vzwq/00int-aden-dispatch-promo-vzwq-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>David Guttenfelder/The New York Times</media:credit>
+    </item>
+    <item>
+      <title>At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon</title>
+      <link>https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html" rel="standout"></atom:link>
+      <description>Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.</description>
+      <dc:creator>Lynsey Chutel</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 21:06:46 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yaounde (Cameroon)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rap and Hip-Hop</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stadiums and Arenas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Stampedes</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-cameroon-crush-bkjq/27int-cameroon-crush-bkjq-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Noumbissi Moyo Kevin Audran/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Concertgoers on Saturday at Yaoundé Military Stadium in Cameroon, where a deadly crowd crush took place. </media:description>
     </item>
     <item>
       <title>Will Serbia’s New Government Take On Russia?</title>
       <link>https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html</guid>
       <atom:link href="https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html" rel="standout"></atom:link>
-      <description>A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.</description>
+      <description>A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.</description>
       <dc:creator>Andrew Higgins</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 05:01:22 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 10:13:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bombs and Explosives</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Factories and Manufacturing</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baric (Serbia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">European Union</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">GRU (Russia)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vucic, Aleksandar</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baric (Serbia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Serbia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Popovic, Nenad (1966- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Saicic, Radomir</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Marko Djurica/Reuters</media:credit>
       <media:description>An aerial view of damage from the Dec. 12 explosions at a factory in Baric, Serbia, which killed at least 20 people. Western intelligence officials say Russia was responsible. </media:description>
+    </item>
+    <item>
+      <title>Trump’s Goals and Justifications for Strike on Cuba Unclear</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html" rel="standout"></atom:link>
+      <description>Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.</description>
+      <dc:creator>David E. Sanger</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 14:40:06 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Cuban Missile Crisis (1962)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Kennedy, John Fitzgerald</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-sanger-wfzh/28int-cuba-live-sanger-wfzh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <media:description>President Trump said on Monday that the U.S. military struck a naval shipyard in Havana, Cuba, that he claimed was developing offensive drones and missiles.</media:description>
+    </item>
+    <item>
+      <title>Here’s What World Leaders Are Saying About the U.S. Strike on Cuba</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html" rel="standout"></atom:link>
+      <description>Allies and adversaries largely condemned the attack and urged restraint, with some saying that the strikes violated international law.</description>
+      <dc:creator>Claire Moses</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 14:13:49 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Macron, Emmanuel (1977- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Merz, Friedrich</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Sheinbaum, Claudia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Austria</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brazil</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Europe</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Germany</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Italy</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mexico</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <media:content height="1798" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-global-reax-sub-qlgh/28int-cuba-live-global-reax-sub-qlgh-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Yamil Lage/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Damage at a Cuban naval based on Monday, after the U.S. military attack.</media:description>
+    </item>
+    <item>
+      <title>Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html" rel="standout"></atom:link>
+      <description>The administration has cited Cuba’s drone and missile program to justify its strike.</description>
+      <dc:creator>Azam Ahmed</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 14:34:50 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Military Bases and Installations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-drone-program-sub-fvlg/-28int-cuba-live-drone-program-sub-fvlg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Yamil Lage/Agence France-Presse — Getty Images</media:credit>
+      <media:description>A damaged building at a military shipyard in Havana on Monday after President Trump said the United States had destroyed offensive drones there.</media:description>
+    </item>
+    <item>
+      <title>Cuba’s president says the U.S. rationale for the attack is ‘slanderous and false.’</title>
+      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false</guid>
+      <atom:link href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Jack Nicas</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 12:29:08 +0000</pubDate>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-diaz-canel-01-jfht/28int-cuba-live-diaz-canel-01-jfht-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Norlys Perez/Reuters</media:credit>
+      <media:description>Cuba’s president, Miguel Díaz-Canel, at an event commemorating the 10th anniversary of Fidel Castro’s death, in Havana in November.</media:description>
+    </item>
+    <item>
+      <title>Cuba Strike Is Trump’s Latest Western Hemisphere Power Play</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html" rel="standout"></atom:link>
+      <description>The United States has used military force to assert dominance in the region, including by capturing Venezuela’s leader and launching deadly boat strikes.</description>
+      <dc:creator>Aurelien Breeden</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 15:11:58 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Latin America</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US-Venezuela Conflict (2025- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Army</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Defense Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Machado, Maria Corina</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Delcy (1969- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Caribbean Area</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ecuador</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-western-hemisphere-01-pvfl/28int-cuba-live-western-hemisphere-01-pvfl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Yamil Lage/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Officers in uniform remain at the entrance of a military-industrial complex, known as Havana’s Shipyard, from where smoke was seen on Monday in Havana, Cuba.</media:description>
+    </item>
+    <item>
+      <title>Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html" rel="standout"></atom:link>
+      <description>The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.</description>
+      <dc:creator>Robert Jimison and Michael Gold</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 15:19:25 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Emergency Powers (US)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Powers Act (1973)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Republican Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Balart, Mario</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gallego, Ruben (1979- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Jayapal, Pramila</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lee, Michael S (1971- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Reed, Jack</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Salazar, Maria Elvira</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-congress-reax-01-vzgj/28int-cuba-live-congress-reax-01-vzgj-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ramon Espinosa/Associated Press</media:credit>
+      <media:description>A vehicle passing the entrance to a military shipyard in Havana on Monday after a U.S. strike. Leading Democrats said they had not been notified in advance about the overnight strike.</media:description>
+    </item>
+    <item>
+      <title>What to Know About the U.S. Military Strike on Cuba</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html" rel="standout"></atom:link>
+      <description>American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.</description>
+      <dc:creator>Claire Moses</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 15:17:51 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Canel Bermudez, Miguel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Havana (Cuba)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Adalberto Roque/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Smoke billowing from a navy base in Havana on Monday after U.S. strikes.</media:description>
+    </item>
+    <item>
+      <title>Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html" rel="standout"></atom:link>
+      <description>“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.</description>
+      <dc:creator>Maggie Haberman</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 10:27:35 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
+      <media:content height="1799" medium="image" url="https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-trump-interview-1-fvcw/28int-cuba-live-trump-interview-1-fvcw-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Haiyun Jiang/The New York Times</media:credit>
+      <media:description>President Trump speaking at Mar-a-Lago in Florida on Wednesday. In Mr. Trump’s second term, the United States has imposed severe sanctions on Cuba.</media:description>
+    </item>
+    <item>
+      <title>The Animals That Took the Spotlight in 2026</title>
+      <link>https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html" rel="standout"></atom:link>
+      <description>Unexpected deaths of viral sensations broke hearts, while new animals cut through the clutter of the internet to charm us anew.</description>
+      <dc:creator>Tim Balk</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 10:03:41 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Zoos</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Animals</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bronx Zoo Wildlife Conservation Park</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Cincinnati Zoo and Botanical Garden</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Ichikawa City Zoo</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Two Thousand Twenty Six</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elephants</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Sea Lions</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Hippopotamuses</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Raccoons</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Social Media</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bronx (NYC)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cincinnati (Ohio)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Fisherman&#39;s Wharf (San Francisco, Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">London (England)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mexico City (Mexico)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Seattle (Wash)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Francisco (Calif)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Austria</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Japan</category>
+      <media:content height="1315" medium="image" url="https://static01.nyt.com/images/2026/02/19/multimedia/00xp-animals-punch2/00xp-punch2-qwlg-mediumSquareAt3X-v2.jpg" width="1315"></media:content>
+      <media:description>Some animals were celebrated, others were mourned, and at least one cow displayed impressive use of tools in 2026.</media:description>
+    </item>
+    <item>
+      <title>Key Moments Leading to the U.S. Strike on Cuba</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html" rel="standout"></atom:link>
+      <description>Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.</description>
+      <dc:creator>Ishani Desai</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 08:47:34 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Raul</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Canel Bermudez, Miguel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Maduro, Nicolas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Fidel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Central Intelligence Agency</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Justice Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State Department</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shortages</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22int-cuba-live-timeline-us-pressure-kqbg/22int-cuba-live-timeline-us-pressure-kqbg-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Tomas Munita for The New York Times</media:credit>
+      <media:description>The National Capitol in Havana, known in Cuba as El Capitolio, in November.</media:description>
+    </item>
+    <item>
+      <title>Trump officials have been pressuring Cuba’s leaders to go into exile.</title>
+      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile</guid>
+      <atom:link href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Mark Mazzetti, Tyler Pager, Julian E. Barnes, Eric Schmitt, Anatoly Kurmanaev and Jack Nicas</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 07:54:17 +0000</pubDate>
+      <media:content height="1393" medium="image" url="https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw-alert/10dc-cuba-intel-qmbw-alert-mediumSquareAt3X.jpg" width="1394"></media:content>
+      <media:credit>Ramon Espinosa/Associated Press</media:credit>
+      <media:description>Raúl Castro, right, watching a May Day parade in Havana in 2025, with his grandson Raúl G. Rodríguez Castro behind him and President Miguel Díaz-Canel alongside him.</media:description>
+    </item>
+    <item>
+      <title>The U.S. takeover of Cuba’s economy has been underway for months.</title>
+      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months</guid>
+      <atom:link href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Jack Nicas</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 07:37:41 +0000</pubDate>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Lisette Poole González for The New York Times</media:credit>
+      <media:description>An apartment building in Havana that rarely has electricity amid the pressure campaign by the Trump administration to starve Cuba of fuel.</media:description>
+    </item>
+    <item>
+      <title>Here’s the latest.</title>
+      <link>https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest</link>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest</guid>
+      <atom:link href="https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest" rel="standout"></atom:link>
+      <description></description>
+      <dc:creator>Maggie Haberman, Robert Jimison, Jack Nicas, James C. McKinley Jr. and Leo Sands</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 14:24:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Russia Frees Beach Soccer Star to Return to Brazil</title>
+      <link>https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html" rel="standout"></atom:link>
+      <description>In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.</description>
+      <dc:creator>Ephrat Livni and Adam B. Ellick</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 05:01:09 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Political Prisoners</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drug Abuse and Traffic</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Espionage and Intelligence Services</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Extradition</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Da Silva, Luiz Inacio Lula</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Brazil</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leticia Villar</category>
+      <media:content height="917" medium="image" url="https://static01.nyt.com/images/2026/01/27/multimedia/27int-brazil-russia-prisoner-zkjp/27int-brazil-russia-prisoner-zkjp-mediumSquareAt3X.jpg" width="917"></media:content>
+      <media:credit>Quality Sport Images/Getty Images</media:credit>
+      <media:description>Letícia Villar during a beach soccer game Qatar in 2019.</media:description>
+    </item>
+    <item>
+      <title>A Quest to Undo Extinction</title>
+      <link>https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html" rel="standout"></atom:link>
+      <description>A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.</description>
+      <dc:creator>Claire Brown, Catrin Einhorn and Carl Zimmer</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 05:48:55 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Endangered and Extinct Species</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Wolves</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Genetic Engineering</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Colossal Biosciences Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Air Force</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cameroon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <media:content height="1600" medium="image" url="https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg" width="1600"></media:content>
+      <media:credit>Photo illustration by Rebecca Lieberman/The New York Times; photographs by Colossal Biosciences, via Cover Images, via Associated Press.</media:credit>
+    </item>
+    <item>
+      <title>Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia</title>
+      <link>https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html" rel="standout"></atom:link>
+      <description>The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.</description>
+      <dc:creator>Matthew Mpoke Bigg</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 19:34:21 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mercenaries and Private Military Contractors</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Blue Nile  Inc</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Biden, Joseph R Jr</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Rapid Support Forces (Sudan)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Security Council (UN)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Tigray People&#39;s Liberation Front</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations High Commissioner for Refugees</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Sudanese Armed Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sudan</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-sudan-ethiopia-0-kqfp/27int-sudan-ethiopia-0-kqfp-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Bernat Armangue/Associated Press</media:credit>
+      <media:description>Fighters with the paramilitary Rapid Support Forces in Sudan’s Darfur region in November.</media:description>
     </item>
     <item>
       <title>Pope Leo Is Still Sometimes Just Bob Prevost</title>
@@ -113,18 +611,13 @@
       <atom:link href="https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html" rel="standout"></atom:link>
       <description>Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.</description>
       <dc:creator>Motoko Rich</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 05:01:17 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Peru</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Benedict XVI</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Francis</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">John Paul II</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Vance, J D</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Villanova University</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">University of Notre Dame</category>
+      <pubDate>Sun, 27 Dec 2026 05:01:18 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Religion and Belief</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Content Type: Personal Profile</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Names, Personal</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Peru</category>
       <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/27/multimedia/27int-pope-prevost-01-mqhf/27int-pope-prevost-01-mqhf-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Remo Casilli/Reuters</media:credit>
       <media:description>Pope Leo with a delegation from the Villanova University basketball team in October. As pope, he said, he doesn’t take sides. As an private individual, it’s a different story.</media:description>
@@ -136,18 +629,23 @@
       <atom:link href="https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html" rel="standout"></atom:link>
       <description>The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.</description>
       <dc:creator>Paul Sonne</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 05:01:10 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <pubDate>Sun, 27 Dec 2026 05:01:11 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Electronics</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shopping and Retail</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arms Trade</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Computer Chips</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Huang, Jen-Hsun</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">China</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Shenzhen (China)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Drones (Pilotless Planes)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Artificial Intelligence</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">NVIDIA Corporation</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Qilai Shen for The New York Times</media:credit>
       <media:description>The Huaqiangbei electronics market in Shenzhen is a testament to the aspiration and grit of many Chinese workers. To critics, it is the symbol of an untamed trade in sensitive technology.</media:description>
@@ -160,36 +658,62 @@
       <description>The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.</description>
       <dc:creator>Alan Yuhas and Abdi Latif Dahir</dc:creator>
       <pubDate>Sat, 26 Dec 2026 22:26:50 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hezbollah</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Fadel Itani/Agence France-Presse — Getty Images</media:credit>
       <media:description>An Israeli strike hit an apartment of a residential complex in Dohat al-Hoss, south of Beirut, on Saturday.</media:description>
     </item>
     <item>
-      <title>Russia Hammers Kyiv After Christmas Cease-Fire Ends</title>
-      <link>https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html" rel="standout"></atom:link>
-      <description>The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.</description>
-      <dc:creator>Andrew E. Kramer and Lars Dolder</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 17:51:00 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
+      <title>Two Killed in Houthi Attack on Saudi Capital, Authorities Say</title>
+      <link>https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html" rel="standout"></atom:link>
+      <description>Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.</description>
+      <dc:creator>Abdi Latif Dahir</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 20:45:10 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Mykola Tymchenko/Agence France-Presse — Getty Images</media:credit>
-      <media:description>A resident removing fragments of a broken window after an air attack in Kyiv, the capital of Ukraine, on Saturday.</media:description>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Riyadh (Saudi Arabia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiz (Yemen)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Anees Mahyoub/Reuters</media:credit>
+      <media:description>Residents of Taiz in southwest Yemen prepared to evacuate on Saturday as fighting around the besieged city intensified.</media:description>
+    </item>
+    <item>
+      <title>Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate</title>
+      <link>https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html" rel="standout"></atom:link>
+      <description>The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.</description>
+      <dc:creator>Euan Ward</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 18:51:15 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iraq</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">al-Zaidi, Ali (1986- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baghdad (Iraq)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kataib Hezbollah</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Terrorism</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Ahmed Saad/Reuters</media:credit>
+      <media:description>Supporters of Kataib Hezbollah protesting against the Iraqi government in Baghdad this week. The group has blamed the United States for a drone strike that killed four in southern Iraq.</media:description>
     </item>
     <item>
       <title>Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government</title>
@@ -211,136 +735,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Ariel Schalit/Associated Press</media:credit>
       <media:description>For the second Saturday in a row, Benjamin Netanyahu called his supporters into the streets of Tel Aviv to demonstrate against Israel’s new government.</media:description>
-    </item>
-    <item>
-      <title>Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate</title>
-      <link>https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html" rel="standout"></atom:link>
-      <description>The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.</description>
-      <dc:creator>Euan Ward</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 18:51:15 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Diplomatic Service, Embassies and Consulates</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Kataib Hezbollah</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">al-Zaidi, Ali (1986- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baghdad (Iraq)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iraq</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ahmed Saad/Reuters</media:credit>
-      <media:description>Supporters of Kataib Hezbollah protesting against the Iraqi government in Baghdad this week. The group has blamed the United States for a drone strike that killed four in southern Iraq.</media:description>
-    </item>
-    <item>
-      <title>Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?</title>
-      <link>https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html" rel="standout"></atom:link>
-      <description>Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.</description>
-      <dc:creator>Ségolène Le Stradic</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 05:01:09 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bars and Nightclubs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smoking and Tobacco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rural Areas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shutdowns (Institutional)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Le Pen, Marine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">La Chevallerais (France)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Dmitry Kostyukov for The New York Times</media:credit>
-      <media:description>Anthony Marsais, the deputy mayor of La Chevallerais, unlocking a shuttered tabac in La Chevallerais in September. It’s one of thousands of such bars that have closed in recent years.</media:description>
-    </item>
-    <item>
-      <title>In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow</title>
-      <link>https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html" rel="standout"></atom:link>
-      <description>In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.</description>
-      <dc:creator>Steven Lee Myers and Nanna Heitmann</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 14:20:05 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rural Areas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Siberia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ulan-Ude (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Buryatia (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Zaigrayevo (Russia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mediazona (Web Site)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Meduza (Medusa Project SIA)</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
-      <media:description>Cemeteries in Ulan-Ude, Russia, have swelled with graves of soldiers killed in the war in Ukraine.</media:description>
-    </item>
-    <item>
-      <title>Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.</title>
-      <link>https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html" rel="standout"></atom:link>
-      <description>Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.</description>
-      <dc:creator>Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 15:33:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christians and Christianity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Palestinians</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Holy Family Church (Gaza City, Gaza)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza City (Gaza Strip)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Omar Al-Qattaa/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Palestinian Christians at a Christmas Mass last Sunday at the Holy Family Church in Gaza City.</media:description>
-    </item>
-    <item>
-      <title>What to Know About the Anti-Government Protests in Israel</title>
-      <link>https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html" rel="standout"></atom:link>
-      <description>Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.</description>
-      <dc:creator>Natan Odenheimer and Leo Sands</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 13:32:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eisenkot, Gadi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Netanyahu, Benjamin</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Legislatures and Parliaments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israeli Settlements</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Arabs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Tel Aviv (Israel)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jerusalem (Israel)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ohad Zwigenberg/Associated Press</media:credit>
-      <media:description>Demonstrators blocking a highway last Saturday during a protest against Prime Minister Gadi Eisenkot’s government in Tel Aviv.</media:description>
-    </item>
-    <item>
-      <title>Two Killed in Houthi Attack on Saudi Capital, Authorities Say</title>
-      <link>https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html" rel="standout"></atom:link>
-      <description>Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.</description>
-      <dc:creator>Abdi Latif Dahir</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 20:45:09 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Saudi Arabia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Riyadh (Saudi Arabia)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Sana (Yemen)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Taiz (Yemen)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Mohammed bin Salman (1985- )</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Anees Mahyoub/Reuters</media:credit>
-      <media:description>Residents of Taiz in southwest Yemen prepared to evacuate on Saturday as fighting around the besieged city intensified.</media:description>
     </item>
     <item>
       <title>Good Advice</title>
@@ -381,19 +775,62 @@
       <description>Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.</description>
       <dc:creator>Zia ur-Rehman</dc:creator>
       <pubDate>Sat, 26 Dec 2026 22:27:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Islamabad (Pakistan)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Al Jazeera</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">News and News Media</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Censorship</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of the Press</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Shutdowns (Institutional)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Al Jazeera</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Al Jazeera English</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Baluchistan (Pakistan)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Islamabad (Pakistan)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Anjum Naveed/Associated Press</media:credit>
       <media:description>Pakistan’s information minister, Attaullah Tarar, in March. Mr. Tarar criticized Al Jazeera’s choice of terminology in its coverage of an attack on a mining project in Balochistan Province this month.</media:description>
+    </item>
+    <item>
+      <title>Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.</title>
+      <link>https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html" rel="standout"></atom:link>
+      <description>Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.</description>
+      <dc:creator>Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 15:33:20 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christians and Christianity</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Palestinians</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Holy Family Church (Gaza City, Gaza)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza City (Gaza Strip)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Omar Al-Qattaa/Agence France-Presse — Getty Images</media:credit>
+      <media:description>Palestinian Christians at a Christmas Mass last Sunday at the Holy Family Church in Gaza City.</media:description>
+    </item>
+    <item>
+      <title>In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow</title>
+      <link>https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html" rel="standout"></atom:link>
+      <description>In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.</description>
+      <dc:creator>Steven Lee Myers and Nanna Heitmann</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 14:20:05 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Fatalities)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rural Areas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Siberia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ulan-Ude (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Buryatia (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Zaigrayevo (Russia)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Mediazona (Web Site)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Meduza (Medusa Project SIA)</category>
+      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
+      <media:description>Cemeteries in Ulan-Ude, Russia, have swelled with graves of soldiers killed in the war in Ukraine.</media:description>
     </item>
     <item>
       <title>Rubio Finds in History a Blueprint for a New U.S. Imperialism</title>
@@ -402,17 +839,58 @@
       <atom:link href="https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html" rel="standout"></atom:link>
       <description>Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.</description>
       <dc:creator>Edward Wong</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 20:18:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philosophy</category>
+      <pubDate>Sat, 26 Dec 2026 20:18:07 +0000</pubDate>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Philosophy</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Greek Civilization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Athens (Greece)</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/des">Speeches and Statements</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rubio, Marco</category>
       <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Nietzsche, Friedrich</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Alamariu, Costin</category>
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg" width="1800"></media:content>
       <media:credit>Pool photo by Mark Schiefelbein</media:credit>
       <media:description>Mr. Rubio speaking on Pnyx hill, where ancient Athenians held democratic assemblies, with the Parthenon in the background, in Athens on Oct. 7.</media:description>
+    </item>
+    <item>
+      <title>Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?</title>
+      <link>https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html" rel="standout"></atom:link>
+      <description>Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.</description>
+      <dc:creator>Ségolène Le Stradic</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 05:01:09 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Bars and Nightclubs</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Smoking and Tobacco</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rural Areas</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Shutdowns (Institutional)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">France</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Le Pen, Marine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">La Chevallerais (France)</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Dmitry Kostyukov for The New York Times</media:credit>
+      <media:description>Anthony Marsais, the deputy mayor of La Chevallerais, unlocking a shuttered tabac in La Chevallerais in September. It’s one of thousands of such bars that have closed in recent years.</media:description>
+    </item>
+    <item>
+      <title>Russia Hammers Kyiv After Christmas Cease-Fire Ends</title>
+      <link>https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html</guid>
+      <atom:link href="https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html" rel="standout"></atom:link>
+      <description>The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.</description>
+      <dc:creator>Andrew E. Kramer and Lars Dolder</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 17:51:00 +0000</pubDate>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Missiles and Missile Defense Systems</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
+      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
+      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg" width="1800"></media:content>
+      <media:credit>Mykola Tymchenko/Agence France-Presse — Getty Images</media:credit>
+      <media:description>A resident removing fragments of a broken window after an air attack in Kyiv, the capital of Ukraine, on Saturday.</media:description>
     </item>
     <item>
       <title>At Least 19 Killed During Christmas Day Stampede in Nigeria</title>
@@ -691,475 +1169,6 @@
       <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg" width="1800"></media:content>
       <media:credit>Lam Yik Fei for The New York Times</media:credit>
       <media:description>TSMC’s offices in Hsinchu, northwestern Taiwan. The global chip giant makes the advanced semiconductors designed by Nvidia and other tech companies.</media:description>
-    </item>
-    <item>
-      <title>Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.</title>
-      <link>https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html" rel="standout"></atom:link>
-      <description>Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.</description>
-      <dc:creator>Anupreeta Das, Binod Ghimire and Lam Yik Fei</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 05:01:18 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Nepal-Tibet Floods (August 2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Humanitarian Aid</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Earthquakes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Developing Countries</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Global Warming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Disasters and Emergencies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nepal</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Shah, Balendra (Balen)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:description>Thousands left homeless by Nepal’s floods in August are trying to salvage what they can.</media:description>
-    </item>
-    <item>
-      <title>Photos: Christmas Celebrations Around the World</title>
-      <link>https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html" rel="standout"></atom:link>
-      <description>The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.</description>
-      <dc:creator>Keith Bedford</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 08:04:20 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Africa</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Alexandria (Va)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bucharest (Romania)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chile</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Colorado</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">West Bank</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Virginia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Venezuela</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Valparaiso (Chile)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Thailand</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Romania</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Potomac River</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Vladislav Nekrasov/Reuters</media:credit>
-      <media:description>Gathering for the lighting of the city’s main Christmas tree in Krasnoyarsk, Russia.</media:description>
-    </item>
-    <item>
-      <title>What Nepal’s Flood Survivors Need to Rebuild</title>
-      <link>https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html</guid>
-      <atom:link href="https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html" rel="standout"></atom:link>
-      <description>Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.</description>
-      <dc:creator>Anupreeta Das, Leila Medina, Rebecca Suner and Lam Yik Fei</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 13:23:44 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Floods</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Nepal</category>
-    </item>
-    <item>
-      <title>Pope Calls for Peace During Christmas Eve Mass</title>
-      <link>https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html" rel="standout"></atom:link>
-      <description>Pope Leo XIV addressed the faithful at St. Peter’s Basilica and expressed hope that the “peace of Christmas” could spread across the world.</description>
-      <dc:creator>Ishani Desai</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 01:34:38 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Popes</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Roman Catholic Church</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leo XIV</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Rome (Italy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Vatican City</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24xp-pope-speech-qbvl/24xp-pope-speech-qbvl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Alessandra Tarantino/Associated Press</media:credit>
-      <media:description>“On this holy night, it is so beautiful that we can all celebrate our faith together,” Pope Leo XIV said, in Italian, at the Christmas Eve Mass at the Vatican on Thursday.</media:description>
-    </item>
-    <item>
-      <title>Christmas Truce in Ukraine Mostly Holds, So Far</title>
-      <link>https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html" rel="standout"></atom:link>
-      <description>The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.</description>
-      <dc:creator>Andrew E. Kramer</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 18:10:23 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Peace Process</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">North Atlantic Treaty Organization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Zelensky, Volodymyr</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Putin, Vladimir V</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Reuters</media:credit>
-    </item>
-    <item>
-      <title>The Big Climate Stories You May Have Missed</title>
-      <link>https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html" rel="standout"></atom:link>
-      <description>Fracking wastewater, progression on fusion, corporate America’s broken climate pledges, and more news.</description>
-      <dc:creator>Claire Brown</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 17:27:07 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Water Pollution</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Oil (Petroleum) and Gasoline</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">El Nino Southern Oscillation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Regulation and Deregulation of Industry</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Beaches</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Surfing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Democratic Party</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Walmart Stores Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Gelles, David</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">California</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Malawi</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">San Clemente (Calif)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yakutia (Russia)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24cli-newsletter-overlooked-01-jgqb/24cli-newsletter-overlooked-01-jgqb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Josh Edelson/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Massive waves during a king tide event in Pacifica, Calif., in November.</media:description>
-    </item>
-    <item>
-      <title>Suicide Bombing Kills at Least 21 at Funeral in Pakistan</title>
-      <link>https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html" rel="standout"></atom:link>
-      <description>There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.</description>
-      <dc:creator>Zia ur-Rehman</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 17:44:40 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pakistan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Tehrik-e-Taliban</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Khyber-Pakhtunkhwa Province (Pakistan)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Funerals and Memorials</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24int-pakistan-bombing-new1-wcvg/24int-pakistan-bombing-new1-wcvg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Abdul Majeed/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Relatives identifying a victim’s body after a suicide bombing at a funeral in the Khyber Pakhtunkhwa province of Pakistan on Thursday.</media:description>
-    </item>
-    <item>
-      <title>In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding</title>
-      <link>https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html" rel="standout"></atom:link>
-      <description>Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.</description>
-      <dc:creator>Neil MacFarquhar</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 22:30:54 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War and Armed Conflicts</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Infrastructure (Public Works)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Persian Gulf War</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">US and Israeli Attack on Iran (2026)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Israel-Gaza War (2023- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">War Crimes, Genocide and Crimes Against Humanity</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iran</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Iraq</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Gaza Strip</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Israel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Yemen</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Hamas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Houthis</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Criminal Court</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Iraqi Army</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Islamic State in Iraq and Syria (ISIS)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Air Force</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Lebanon</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Arash Khamooshi/Polaris for The New York Times</media:credit>
-      <media:description>The B1 Bridge was under construction in Iran’s Alborz Province when it was targeted in an airstrike in April.</media:description>
-    </item>
-    <item>
-      <title>Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return</title>
-      <link>https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html" rel="standout"></atom:link>
-      <description>Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.</description>
-      <dc:creator>Saif Hasnat, Pranav Baskar and Hari Kumar</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 13:11:49 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Demonstrations, Protests and Riots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Extradition</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Fugitives</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Defense and Military Forces</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Bangladesh</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">India</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Wazed, Hasina</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bangladesh Awami League</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bangladesh Nationalist Party</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24int-bangladesh-hasina-vpcf/24int-bangladesh-hasina-vpcf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Punit Paranjpe/Agence France-Presse — Getty Images</media:credit>
-      <media:description>Indian Border Security Force personnel near a crossing between India and Bangladesh, this month.</media:description>
-    </item>
-    <item>
-      <title>The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On</title>
-      <link>https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html" rel="standout"></atom:link>
-      <description>A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.</description>
-      <dc:creator>Siobhán O’Grady and Yurii Shyvala</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 15:47:46 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Opera</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Dancing</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Classical Music</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Christmas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Russian Invasion of Ukraine (2022)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Civilian Casualties</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Leontovych, Mykola (1877-1921)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Kyiv (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Pokrovsk (Ukraine)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Ukraine</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Russia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Oleksandr Melnyk</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Shchedryk (Song)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">vis-photo</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/24/multimedia/24int-ukraine-christmas-ballet-promo/24int-ukraine-christmas-ballet-001-jphg-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Johanna-Maria Fritz for The New York Times</media:credit>
-    </item>
-    <item>
-      <title>Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught</title>
-      <link>https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html" rel="standout"></atom:link>
-      <description>The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.</description>
-      <dc:creator>Leo Sands</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 10:03:23 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Greek Civilization</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Alexander the Great</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Aristotle</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Archaeology and Anthropology</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Art</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rock and Stone</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Macedonia</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Thessaloniki (Greece)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23xp-mosaic1/23xp-mosaic1-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Greek Ministry of Culture</media:credit>
-      <media:description>A mosaic from the mid-fourth century B.C., made of thousands of tiny pebbles, was uncovered by archaeologists at Mieza in northern Greece.</media:description>
-    </item>
-    <item>
-      <title>How Trump Found a U.N. Partner for His Deportation Campaign</title>
-      <link>https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html" rel="standout"></atom:link>
-      <description>Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.</description>
-      <dc:creator>Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 15:36:06 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Third-Country Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deportation</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Illegal Immigration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Refugees and Displaced Persons</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Asylum, Right of</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">International Organization for Migration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Physicians for Human Rights</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United Nations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Central African Republic</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cameroon</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Congo, Democratic Republic of (Congo-Kinshasa)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Panama</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Claver-Carone, Mauricio J</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Dave Sanders for The New York Times</media:credit>
-      <media:description>President Trump at the United Nations General Assembly in September. Deportees told The New York Times that U.N. migration officials pressured them to return to their home countries.</media:description>
-    </item>
-    <item>
-      <title>The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer</title>
-      <link>https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html" rel="standout"></atom:link>
-      <description>Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.</description>
-      <dc:creator>Matina Stevis-Gridneff</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 10:00:21 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Video Recordings, Downloads and Streaming</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Television</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">International Trade and World Market</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Cohan, Sean H</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Bell Media Inc</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Crave (Streaming Service)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Heated Rivalry (TV Program)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Canada</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/22/multimedia/22int-canada-crave-top-hjpl/22int-canada-crave-top-hjpl-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Cole Burston for The New York Times</media:credit>
-      <media:description>Sean Cohan, Bell Media’s chief executive officer, said he was immediately curious when the job in Canada was proposed.</media:description>
-    </item>
-    <item>
-      <title>The Chilean Mining Town Swallowed Up by Its Own Success</title>
-      <link>https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html" rel="standout"></atom:link>
-      <description>Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.</description>
-      <dc:creator>John Bartlett and Cristóbal Olivares</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 10:00:12 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Mines and Mining</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Copper, Brass and Bronze</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Rock and Stone</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Domestic Migration</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chuquicamata (Chile)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Atacama Desert</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Chile</category>
-    </item>
-    <item>
-      <title>Trump Administration Pulls the Visas of Several Guatemalan Politicians</title>
-      <link>https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html" rel="standout"></atom:link>
-      <description>On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.</description>
-      <dc:creator>James Wagner and Jody García</dc:creator>
-      <pubDate>Thu, 24 Dec 2026 01:19:48 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Guatemala</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Visas</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Elections</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Torres, Sandra (1955- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">State Department</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Corruption (Institutional)</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23int-guatemala-visas-btlc/23int-guatemala-visas-btlc-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Daniele Volpe for The New York Times</media:credit>
-      <media:description>Sandra Torres, a former Guatemalan first lady, was the most prominent political figure denied a visa on Wednesday.</media:description>
-    </item>
-    <item>
-      <title>10 Historic Days</title>
-      <link>https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html" rel="standout"></atom:link>
-      <description>Historians and scholars debated which days of the past 175 years changed the world. These made the cut.</description>
-      <pubDate>Thu, 24 Dec 2026 06:42:04 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-open-access-from-nl</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Evolution (Biology)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Darwin, Charles Robert</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">New York Times Company</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Voting Rights Act (1965)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Communism (Theory and Philosophy)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Electric Light and Power</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hiroshima (Japan)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eastwood, Clint</category>
-    </item>
-    <item>
-      <title>As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward</title>
-      <link>https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html" rel="standout"></atom:link>
-      <description>With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.</description>
-      <dc:creator>Frances Robles</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 08:03:35 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Perez-Oliva Fraga, Oscar</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Cuba</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Embargoes and Sanctions</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Fidel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Castro, Raul</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Diaz-Canel Bermudez, Miguel</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Delcy (1969- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">United States</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Trump, Donald J</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez Castro, Raul Guillermo</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Politics and Government</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">United States International Relations</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Foreign Investments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Economic Conditions and Trends</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23int-cuba-castro-gtlz/23int-cuba-castro-gtlz-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Ramon Espinosa/Associated Press</media:credit>
-      <media:description>Oscar Perez-Oliva Fraga, right, walks past an image of Fidel Castro in Havana earlier this year.</media:description>
-    </item>
-    <item>
-      <title>Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder</title>
-      <link>https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html" rel="standout"></atom:link>
-      <description>After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.</description>
-      <dc:creator>Emiliano Rodríguez Mega</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 19:05:02 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Books and Literature</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of Speech and Expression</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Supreme Court of Mexico</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Rodriguez, Sergio-Jesus</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Mexico</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Jalisco (Mexico)</category>
-      <media:content height="1802" medium="image" url="https://static01.nyt.com/images/2026/12/23/world/23int-mexico-author/23int-mexico-author-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Li Mengxin/Xinhua, via Getty Images</media:credit>
-      <media:description>Sergio-Jesús Rodríguez’s vampire tale is set in Guadalajara, capital of Jalisco state in Mexico. Jalisco prosecutors said the novel, “Expediente Is34:14,” inspired a killing in Guadalajara last year.</media:description>
-    </item>
-    <item>
-      <title>How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map</title>
-      <link>https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html" rel="standout"></atom:link>
-      <description>Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.</description>
-      <dc:creator>Jason Horowitz</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 17:23:30 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Salas de los Infantes (Spain)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Spain</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_ttl">Good, the Bad and the Ugly, The (Movie)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Eastwood, Clint</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Movies</category>
-      <media:content height="1801" medium="image" url="https://static01.nyt.com/images/2026/12/23/world/23int-spain-clint-000001/23int-spain-clint-000001-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Vincent West/Reuters</media:credit>
-      <media:description>Sad Hill cemetery near Salas de los Infantes, Spain, in 2024. Part of the Clint Eastwood film “The Good, the Bad and the Ugly” was shot there.</media:description>
-    </item>
-    <item>
-      <title>Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99</title>
-      <link>https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html" rel="standout"></atom:link>
-      <description>As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”</description>
-      <dc:creator>Richard Goldstein</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 16:31:44 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Odachi, Kazuo (1926- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Pilots</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">World War II (1939-45)</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Japan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">United States Navy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Deaths (Obituaries)</category>
-      <media:content height="763" medium="image" url="https://static01.nyt.com/images/2026/12/25/world/23obit-odachi-print1/23obit-odachi-mediumSquareAt3X.jpg" width="763"></media:content>
-      <media:credit>Noriko Hayashi for The New York Times</media:credit>
-      <media:description>Kazuo Odachi as a teenage navy pilot in his uniform.</media:description>
-    </item>
-    <item>
-      <title>UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon</title>
-      <link>https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html" rel="standout"></atom:link>
-      <description>News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.</description>
-      <dc:creator>Tiffany May and Stephen Castle</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 14:35:45 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Political Prisoners</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Freedom of the Press</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">False Arrests, Convictions and Imprisonments</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lai, Jimmy</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Lai, Sebastien</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Hong Kong</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">internal-eafs</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23xp-lai-01-hzvf/23xp-lai-01-hzvf-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Vernon Yuen/Agence France-Presse — Getty Images</media:credit>
-      <media:description>The Hong Kong pro-democracy media mogul Jimmy Lai after he was arrested in 2020.</media:description>
-    </item>
-    <item>
-      <title>Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan</title>
-      <link>https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html</guid>
-      <atom:link href="https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html" rel="standout"></atom:link>
-      <description>Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.</description>
-      <dc:creator>Adam Goldman and Eric Schmitt</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 16:35:58 +0000</pubDate>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_per">Habibi, Mahmood Shah (1988- )</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_geo">Afghanistan</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/nyt_org">Taliban</category>
-      <category domain="http://www.nytimes.com/namespaces/keywords/des">Detainees</category>
-      <media:content height="1800" medium="image" url="https://static01.nyt.com/images/2026/12/23/multimedia/23int-taliban-1-jvgb/23int-taliban-1-jvgb-mediumSquareAt3X.jpg" width="1800"></media:content>
-      <media:credit>Tomas Munita for The New York Times</media:credit>
-      <media:description>Celebrations for the fifth anniversary of the Taliban’s return to power, in Afghanistan’s capital, Kabul, in August.</media:description>
     </item>
   </channel>
 </rss>
