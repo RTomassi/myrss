@@ -1,70 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
-<title>MYRSS Daily Digest</title>
+<title>MYRSS — Daily reader’s digest</title>
 <link>https://github.com/RTomassi/myrss</link>
-<description>30 December 2026: nine selections from the seven-day archive, feeds and Aftermath. One FTM article older than 48 hours to fill the holiday quota. No repeated links from the previous digest; longer-term history not verified. Feed snapshot approximately 13:30 UTC. Aftermath time assumes US Eastern time.</description>
-<pubDate>Wed, 30 Dec 2026 17:45:06 GMT</pubDate>
-<item>
-<title>New York Times | Russian strikes disrupt Ukraine before truce</title>
-<link>https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html</link>
-<description>RSS summary: At least nine Ukrainian regions reported major electricity outages as Russian attacks targeted heat and power supplies ahead of the truce.</description>
-<pubDate>Wed, 30 Dec 2026 13:02:18 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html</guid>
-</item>
-<item>
-<title>New York Times | France’s presidential race poses a test for European integration</title>
-<link>https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html</link>
-<description>RSS summary: Mark Landler examines how a potential Marine Le Pen presidency could challenge the integrated European project.</description>
-<pubDate>Wed, 30 Dec 2026 12:31:35 GMT</pubDate>
-<guid isPermaLink="true">https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html</guid>
-</item>
-<item>
-<title>de Volkskrant | Europe prepares to exclude Russian LNG</title>
-<link>https://www.volkskrant.nl/economie/russisch-vloeibaar-aardgas-vanaf-1-januari-niet-meer-welkom-in-europa-wat-zijn-de-gevolgen~b1b2ef31/</link>
-<description>RSS headline only: An examination of the consequences of restrictions on Russian liquefied natural gas from 1 January.</description>
-<pubDate>Tue, 29 Dec 2026 14:18:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/economie/russisch-vloeibaar-aardgas-vanaf-1-januari-niet-meer-welkom-in-europa-wat-zijn-de-gevolgen~b1b2ef31/</guid>
-</item>
-<item>
-<title>de Volkskrant | Fewer infants hospitalised with RSV</title>
-<link>https://www.volkskrant.nl/wetenschap/opnieuw-veel-minder-baby-s-met-rs-virus-in-het-ziekenhuis-gedenkwaardig-in-de-kindergeneeskunde~ba3830c5/</link>
-<description>RSS headline only: The newspaper reports another decline in infant hospital admissions associated with respiratory syncytial virus.</description>
-<pubDate>Wed, 30 Dec 2026 12:04:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.volkskrant.nl/wetenschap/opnieuw-veel-minder-baby-s-met-rs-virus-in-het-ziekenhuis-gedenkwaardig-in-de-kindergeneeskunde~ba3830c5/</guid>
-</item>
-<item>
-<title>Follow the Money | Revisiting fraudulent Caribbean tanker flags</title>
-<link>https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-olietankers-die-de-caribische-vlag-misbruikten</link>
-<description>RSS summary: FTM follows up its 2025 discovery of 92 tankers using flags of Aruba, Curaçao or Sint Maarten without those countries’ knowledge, asking whether the practice continues to facilitate sanctions evasion.</description>
-<pubDate>Wed, 30 Dec 2026 05:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-olietankers-die-de-caribische-vlag-misbruikten</guid>
-</item>
-<item>
-<title>Follow the Money | Fish-feed giants convicted over cartel activity</title>
-<link>https://www.ftm.nl/artikelen/visvoerreuzen-veroordeeld-voor-kartelvorming</link>
-<description>RSS headline only: FTM reports a cartel ruling involving major fish-feed producers. Older archive selection to fill the holiday-period quota.</description>
-<pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
-<guid isPermaLink="true">https://www.ftm.nl/artikelen/visvoerreuzen-veroordeeld-voor-kartelvorming</guid>
-</item>
-<item>
-<title>Reuters | Bangladesh launches nationwide security crackdown</title>
-<link>https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/</link>
-<description>Public article reporting: A nationwide operation follows deadly unrest over former prime minister Sheikh Hasina’s unsuccessful return from India, raising concerns about further repression of her party and worsening political divisions.</description>
-<pubDate>Wed, 30 Dec 2026 08:24:20 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/world/asia-pacific/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-india-2026-12-30/</guid>
-</item>
-<item>
-<title>Reuters | Turkey’s removal of Russian air defences could reshape US ties</title>
-<link>https://www.reuters.com/business/aerospace-defense/how-turkeys-disposal-its-russian-s-400-defence-systems-can-reshape-ties-with-us-2026-12-30/</link>
-<description>Public article reporting: Ankara says its Russian air-defence systems have left the country. Reuters explains how this could ease US sanctions and restrictions on defence procurement, although further legal steps remain and the destination is undisclosed.</description>
-<pubDate>Wed, 30 Dec 2026 11:09:50 GMT</pubDate>
-<guid isPermaLink="true">https://www.reuters.com/business/aerospace-defense/how-turkeys-disposal-its-russian-s-400-defence-systems-can-reshape-ties-with-us-2026-12-30/</guid>
-</item>
-<item>
-<title>Aftermath | Dissociating In The Water Temple</title>
-<link>https://aftermath.site/zelda-ocarina-remake/</link>
-<description>Wind-down, public article excerpt: Joshua Rivera revisits Ocarina of Time as an adult, reflecting on nostalgia and the uncanny persistence of muscle memory in the remake.</description>
-<pubDate>Tue, 29 Dec 2026 14:19:00 GMT</pubDate>
-<guid isPermaLink="true">https://aftermath.site/zelda-ocarina-remake/</guid>
-</item>
+<description>31 December 2026: eight world-affairs selections and one gaming wind-down. One older FTM selection; Aftermath duplication checked against previous edition only. RSS summaries and public reporting labelled individually.</description>
+<pubDate>Thu, 31 Dec 2026 17:15:57 GMT</pubDate>
+<item><title>New York Times | Ukraine’s counteroffensive in retrospect</title><link>https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</link><description>RSS summary: The Times examines Operation Whale, describing Ukraine’s largest counteroffensive in years as evidence of a shift in battlefield momentum.</description><pubDate>Thu, 31 Dec 2026 10:01:26 GMT</pubDate><guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</guid></item>
+<item><title>New York Times | Iran warns of renewed war</title><link>https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html</link><description>RSS summary: Foreign minister Abbas Araghchi says Iran is prepared for war amid reports that Trump is considering renewed military action.</description><pubDate>Thu, 31 Dec 2026 12:18:57 GMT</pubDate><guid isPermaLink="true">https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html</guid></item>
+<item><title>de Volkskrant | Cuba under economic pressure</title><link>https://www.volkskrant.nl/economie/trump-houdt-het-kwakkelende-cuba-in-een-economische-wurggreep~b707d9b8/</link><description>RSS headline only: The newspaper examines the Trump administration’s economic pressure on Cuba.</description><pubDate>Wed, 30 Dec 2026 18:01:00 GMT</pubDate><guid isPermaLink="true">https://www.volkskrant.nl/economie/trump-houdt-het-kwakkelende-cuba-in-een-economische-wurggreep~b707d9b8/</guid></item>
+<item><title>de Volkskrant | US copper tariffs</title><link>https://www.volkskrant.nl/economie/trump-begint-het-nieuwe-jaar-met-invoerheffing-van-15-procent-op-koper~ba5ffee8/</link><description>RSS headline only: Trump is starting the new year with a 15% import tariff on copper, the newspaper reports.</description><pubDate>Thu, 31 Dec 2026 11:24:00 GMT</pubDate><guid isPermaLink="true">https://www.volkskrant.nl/economie/trump-begint-het-nieuwe-jaar-met-invoerheffing-van-15-procent-op-koper~ba5ffee8/</guid></item>
+<item><title>Follow the Money | Rising youth-care expenditure</title><link>https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-jeugdzorg-miljarden</link><description>RSS summary: Dutch youth-care expenditure has tripled in five years, reaching €9.8 billion this year, which FTM reports is still insufficient.</description><pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate><guid isPermaLink="true">https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-jeugdzorg-miljarden</guid></item>
+<item><title>Follow the Money | Serbia’s independent broadcaster survives</title><link>https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-laatste-onafhankelijke-tv-zender-van-servie-die-bijna-ten-onder-ging</link><description>RSS summary: N1 has resisted pressure from an increasingly authoritarian government, but its future remains uncertain. Older selection to avoid repeating yesterday’s FTM article.</description><pubDate>Tue, 29 Dec 2026 05:00:00 GMT</pubDate><guid isPermaLink="true">https://www.ftm.nl/artikelen/hoe-is-het-nu-met-de-laatste-onafhankelijke-tv-zender-van-servie-die-bijna-ten-onder-ging</guid></item>
+<item><title>Reuters | Sudan rejects Ethiopian allegations of cross-border shelling</title><link>https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/</link><description>Public article reporting: Sudan denies Ethiopia’s accusation that its forces killed civilians in Metema. Both countries reject allegations of supporting armed groups across the border, raising concerns about regional escalation.</description><pubDate>Thu, 31 Dec 2026 09:08:16 GMT</pubDate><guid isPermaLink="true">https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/</guid></item>
+<item><title>Reuters | Xi expects Chinese growth of 4.6%</title><link>https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/</link><description>Public article reporting: Xi expects annual growth within Beijing’s target range, supported by exports despite weak domestic consumption and the property downturn. Official annual figures are expected on 18 January.</description><pubDate>Thu, 31 Dec 2026 10:27:27 GMT</pubDate><guid isPermaLink="true">https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/</guid></item>
+<item><title>Aftermath | Steam’s Pyrowave update to Remote Play chases latency at all costs</title><link>https://aftermath.site/pyrowave-steam-remote-play/</link><description>Wind-down, public article excerpt: Chris Person explores Steam’s beta Pyrowave codec and its potential for reducing latency when streaming PC games over wired local networks.</description><pubDate>Tue, 29 Sep 2026 15:13:00 GMT</pubDate><guid isPermaLink="true">https://aftermath.site/pyrowave-steam-remote-play/</guid></item>
 </channel></rss>
